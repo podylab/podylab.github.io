@@ -10,7 +10,7 @@
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=5de3cae6" />
+<link rel="stylesheet" href="../style.css?v=a14414d7" />
 </head>
 <body>
 <main class="wrap">
@@ -187,17 +187,28 @@
       <figure class="th-screen">
         <img class="on" data-d="pody-light" src="../../media/themes/pody-light-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप PoDy" />
         <img data-d="pody-dark" src="../../media/themes/pody-dark-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप PoDy" loading="lazy" />
-        <img data-d="pixel" src="../../media/themes/pixel-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप Minecraft" loading="lazy" />
-        <img data-d="dots" src="../../media/themes/dots-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप डॉट्स" loading="lazy" />
+        <img data-d="pixel-light" src="../../media/themes/pixel-light-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप Minecraft" loading="lazy" />
+        <img data-d="pixel-dark" src="../../media/themes/pixel-dark-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप Minecraft" loading="lazy" />
+        <img data-d="dots-light" src="../../media/themes/dots-light-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप ऑर्बिट" loading="lazy" />
+        <img data-d="dots-dark" src="../../media/themes/dots-dark-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप ऑर्बिट" loading="lazy" />
         <img data-d="analog-light" src="../../media/themes/analog-light-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप AnalogOS" loading="lazy" />
         <img data-d="analog-dark" src="../../media/themes/analog-dark-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप AnalogOS" loading="lazy" />
         <img data-d="retro-blue" src="../../media/themes/retro-blue-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप RetroOS" loading="lazy" />
         <img data-d="retro-olive" src="../../media/themes/retro-olive-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप RetroOS" loading="lazy" />
         <img data-d="retro-silver" src="../../media/themes/retro-silver-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप RetroOS" loading="lazy" />
-        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' three colours -->
+        <img data-d="retro-dark" src="../../media/themes/retro-dark-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' colours and its dark -->
         <div class="th-look" data-for="pody">
           <button type="button" data-d="pody-light" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
           <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="pixel" hidden>
+          <button type="button" data-d="pixel-light" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pixel-dark" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="dots" hidden>
+          <button type="button" data-d="dots-light" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="dots-dark" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
         <div class="th-look" data-for="analog" hidden>
           <button type="button" data-d="analog-light" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
@@ -207,6 +218,7 @@
           <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="नीली" title="नीली"><i></i></button>
           <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="ऑलिव" title="ऑलिव"><i></i></button>
           <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="सिल्वर" title="सिल्वर"><i></i></button>
+          <button type="button" data-d="retro-dark" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
       </figure>
       <!-- the themes, one row like a taskbar under the screen -->
@@ -214,7 +226,7 @@
         <span class="pick-thumb" aria-hidden="true"></span>
         <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
         <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
-        <button type="button" role="tab" data-th="dots" aria-selected="false">डॉट्स</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">ऑर्बिट</button>
         <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
         <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
       </div>
@@ -227,41 +239,27 @@
   </section>
 
 
-  <section>
+  <section id="build">
     <h2>अपना डेस्कटॉप खुद बनाएँ</h2>
     <p class="sub">द्वीप, डॉक और विजेट अलग-अलग चालू होते हैं। बस वही रखें जो चाहिए।</p>
-    <div class="mods-pick" role="group" aria-label="क्या चालू करें">
-      <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i></i>द्वीप</button>
-      <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i></i>डॉक</button>
-      <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i></i>विजेट</button>
-    </div>
-    <div class="desk tall mods" id="mods" aria-hidden="true">
-      <div class="screen">
-        <div data-part="widgets" class="d-widgets">
-          <div><div class="temp">+12°</div><div class="mut">बादल, बारिश नहीं</div></div>
-          <div><b>आज के काम</b><ul><li class="done">प्रिया को जवाब देना</li><li>बिल्ली का खाना ख़रीदना</li><li>15:00 बजे कॉल</li></ul></div>
-        </div>
-        <div data-part="island">
-          <div class="isl-cloud"><i></i><i></i><i></i><i></i><b data-clock>14:32</b></div>
-          <i class="d-pody char" data-c="auto"></i>
-        </div>
-        <div data-part="dock" class="d-dock">
-          <span class="run" data-name="फ़ाइल एक्सप्लोरर"><svg viewBox="0 0 40 40"><path d="M4 11a3 3 0 0 1 3-3h8.5l3 3H33a3 3 0 0 1 3 3v2H4z" fill="#e9a823"/><path d="M4 15h32v15a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" fill="#ffcf4d"/><rect x="11" y="23" width="18" height="10" rx="1.5" fill="#2f7fd8"/></svg></span>
-          <span class="run round" data-name="ब्राउज़र" style="background:radial-gradient(circle at 30% 25%,#7ff0c9,#1fa8c9 55%,#1a5fc4)"><svg viewBox="0 0 40 40"><path d="M9 25c2-9 13-13 20-8-6-1-11 3-11 9 0 3 2 5 5 6-7 1-13-1-14-7z" fill="#fff" opacity=".92"/></svg></span>
-          <span class="run round" data-name="मैसेंजर" style="background:linear-gradient(160deg,#4cc3f5,#1e88d0)"><svg viewBox="0 0 40 40"><path d="M9 19.5l20-8-3.5 17-6-4.5-3 3-.5-5.2 8.5-7.3-10.5 6.3z" fill="#fff"/></svg></span>
-          <span data-name="संगीत" style="background:linear-gradient(160deg,#ff7d97,#e0355f)"><svg viewBox="0 0 40 40"><path d="M16 27.5V12l13-3v15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="13" cy="27.5" r="3.6" fill="#fff"/><circle cx="26" cy="24.5" r="3.6" fill="#fff"/></svg></span>
-          <span data-name="मेल" style="background:linear-gradient(160deg,#5b9bff,#2b62d1)"><svg viewBox="0 0 40 40"><rect x="9" y="12" width="22" height="16" rx="2.5" fill="#fff"/><path d="M10 13.5l10 8 10-8" fill="none" stroke="#2b62d1" stroke-width="2"/></svg></span>
-          <span data-name="नोट्स" style="background:linear-gradient(160deg,#ffe07a,#f5b82e)"><svg viewBox="0 0 40 40"><path d="M12 14h16M12 20h16M12 26h10" stroke="#5b4300" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-          <b class="sep"></b>
-          <span class="run" data-name="टर्मिनल" style="background:linear-gradient(160deg,#3a4247,#1d2225)"><svg viewBox="0 0 40 40"><path d="M11 14l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 27h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-          <span data-name="फ़ोटो" style="background:linear-gradient(180deg,#8fd4ff,#d9f1ff)"><svg viewBox="0 0 40 40"><circle cx="27" cy="13" r="3.5" fill="#ffc53d"/><path d="M5 31l10-12 7 8 4-4 9 8z" fill="#3aa57a"/></svg></span>
-          <span class="run" data-name="सेटिंग्स" style="background:linear-gradient(160deg,#a5b1b8,#6c7a82)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="8.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="3.3 2.3"/><circle cx="20" cy="20" r="6" fill="none" stroke="#fff" stroke-width="2.6"/></svg></span>
-
-        </div>
-        <div class="d-taskbar"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="th">
+      <div class="ms-screen" id="mods" data-island="1" data-dock="1" data-widgets="1">
+        <img class="ms-full" src="../../media/mods/en/wall.webp" width="1600" height="900" alt="PoDee वाला डेस्कटॉप: आइलैंड, टास्कबार और विजेट" loading="lazy" />
+        <img class="ms-win" src="../../media/mods/winbar.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.708%;top:4.907%;width:19.271%;--i:0" src="../../media/mods/en/w-clock.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:80.625%;top:4.907%;width:16.562%;--i:1" src="../../media/mods/en/w-weather.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.5%;top:77.5%;width:21.458%;--i:2" src="../../media/mods/en/w-music.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-dock" src="../../media/mods/en/dock.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-isl" src="../../media/mods/en/island.webp" alt="" loading="lazy" />
       </div>
+      <div class="pick ms-pick" role="group" aria-label="क्या चालू करें">
+        <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i aria-hidden="true"></i>द्वीप</button>
+        <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i aria-hidden="true"></i>डॉक</button>
+        <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i aria-hidden="true"></i>विजेट</button>
+      </div>
+      <p class="th-cap ms-note" id="mods-note" aria-live="polite" data-n111="सब एक साथ: ऊपर द्वीप, नीचे डॉक, बगल में विजेट।" data-n110="द्वीप और डॉक, डेस्कटॉप साफ़।" data-n101="द्वीप और विजेट, नीचे वही पुराना टास्कबार।" data-n011="द्वीप नहीं: बस डॉक और विजेट।" data-n100="सिर्फ़ द्वीप। बाकी सब वही पुराना Windows।" data-n010="सिर्फ़ डॉक, खिड़कियों के प्रीव्यू के साथ।" data-n001="डेस्कटॉप पर सिर्फ़ विजेट।" data-n000="सब बंद: यह वही पुराना Windows है। शुरू करने के लिए कुछ चालू करें।">सब एक साथ: ऊपर द्वीप, नीचे डॉक, बगल में विजेट।</p>
     </div>
-    <p class="mods-note" id="mods-note" data-n111="सब एक साथ: ऊपर द्वीप, नीचे डॉक, बगल में विजेट।" data-n110="द्वीप और डॉक, डेस्कटॉप साफ़।" data-n101="द्वीप और विजेट, नीचे वही पुराना टास्कबार।" data-n011="द्वीप नहीं: बस डॉक और विजेट।" data-n100="सिर्फ़ द्वीप। बाकी सब वही पुराना Windows।" data-n010="सिर्फ़ डॉक, खिड़कियों के प्रीव्यू के साथ।" data-n001="डेस्कटॉप पर सिर्फ़ विजेट।" data-n000="सब बंद: यह वही पुराना Windows है। शुरू करने के लिए कुछ चालू करें।">सब एक साथ: ऊपर द्वीप, नीचे डॉक, बगल में विजेट।</p>
+
   </section>
 
   <section>
@@ -477,7 +475,7 @@
       <span class="pick-thumb" aria-hidden="true"></span>
       <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
       <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
-      <button type="button" role="tab" data-g="dots" aria-selected="false">डॉट्स</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">ऑर्बिट</button>
       <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
       <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
     </div>
@@ -589,7 +587,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "PoDy के लिए संदेश", "js.about_podoo": "PoDoo के बारे में", "js.all_podee_versions": "PoDee के सभी संस्करण", "js.back_to_top": "ऊपर जाएँ", "js.click": "क्लिक", "js.close": "बंद करें", "js.copied": "कॉपी हो गया", "js.copy_address": "पता कॉपी करें", "js.couldn_t_copy_select": "कॉपी नहीं हुआ, पता चुनें", "js.download_podee_and_i": "PoDee डाउनलोड करें और मैं आपकी स्क्रीन के ऊपर आ जाऊँगा", "js.downloads.few": "डाउनलोड", "js.downloads.many": "डाउनलोड", "js.downloads.one": "डाउनलोड", "js.downloads.other": "डाउनलोड", "js.good_even_better_when": "अच्छा हूँ। सहलाओ तो और भी अच्छा", "js.hi_glad_you_came": "नमस्ते! अच्छा लगा कि आप आए", "js.hi_i_m_pody": "नमस्ते, मैं PoDy हूँ। मुझे सहला सकते हैं", "js.i_like_you_too": "आप भी मुझे अच्छे लगते हैं", "js.i_live_at_the": "मैं आपकी स्क्रीन के ऊपर रहता हूँ और संगीत व समय दिखाता हूँ। मुझसे बात भी कर सकते हैं", "js.i_m_dizzy": "चक्कर आ रहा है…", "js.i_only_know_a": "मुझे अभी कम शब्द आते हैं। पूछिए मैं क्या कर सकता हूँ", "js.if_podee_helps_you": "अगर PoDee काम आता है, तो प्रोजेक्ट का साथ दे सकते हैं", "js.improve_together": "साथ मिलकर बेहतर बनाएँ", "js.language": "साइट की भाषा", "js.learn_more": "और जानें", "js.made_with_pody_the": "बादल PoDy के साथ बनाया गया", "js.message": "संदेश", "js.mute_pody": "PoDy को म्यूट करें", "js.net_bnb": "BNB Smart Chain (BEP-20): इस नेटवर्क पर BNB या USDT।", "js.net_btc": "Bitcoin नेटवर्क।", "js.net_doge": "Dogecoin नेटवर्क।", "js.net_eth": "Ethereum नेटवर्क (ERC-20): इस नेटवर्क पर ETH या USDT।", "js.net_ton": "TON नेटवर्क: Toncoin या USDT। टिप्पणी में अपनी इच्छा लिख सकते हैं।", "js.net_usdt": "सिर्फ़ TRC-20 (Tron) नेटवर्क। दूसरे नेटवर्क नहीं चलेंगे।", "js.next_track": "अगला गाना", "js.paused": "रुका हुआ", "js.playing": "चल रहा है", "js.podoo_is_out": "PoDoo आ गया: फ़ोन या टैबलेट आपके PC का रिमोट बन जाता है", "js.pody_the_cloud_pet": "बादल PoDy: सहलाइए और बात कीजिए", "js.previous_track": "पिछला गाना", "js.privacy": "गोपनीयता", "js.soon": "जल्द", "js.sound_off": "आवाज़ बंद", "js.sound_on": "आवाज़ चालू", "js.support": "सहयोग करें", "js.thank_you_here_s": "धन्यवाद! यह रहा सहयोग पेज", "js.thanks_for_stopping_by": "आने के लिए धन्यवाद। हर रकम मदद करती है", "js.that_tickles": "गुदगुदी हो रही है!", "js.the_address_is_coming": "पता जल्द आएगा", "js.the_download_podee_button": "«PoDee डाउनलोड करें» बटन होम पेज और PoDee पेज पर है", "js.the_form_will_work": "फ़ॉर्म जल्द ही काम करेगा", "js.track_1": "रात का सफ़र", "js.track_2": "शहर की रोशनी", "js.track_3": "भोर", "js.typed_text": "टाइप किया: {text}", "js.unmute_pody": "PoDy की आवाज़ चालू करें", "js.version_line": "{bits}-बिट Windows के लिए संस्करण {v} · <a href=\"{link}\">{other}-बिट चाहिए?<\/a>", "js.volume_n": "आवाज़ {n}%", "js.write_to_pody": "PoDy को लिखें…", "js.guides": "गाइड", "js.fixes": "सुधार", "js.report": "समस्या बताएँ", "js.download": "डाउनलोड करें", "js.menu": "मेनू", "js.notch": "PoDee: स्क्रीन के ऊपर एक द्वीप", "js.theme": "हल्की या गहरी थीम"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=f0aa30ad"></script>
+<script src="../site.js?v=a28821c3"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>

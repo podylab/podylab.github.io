@@ -390,7 +390,6 @@ h1, h2, h3 { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
 .isl-cloud i:nth-child(3) { width: 3.1em; height: 3.1em; left: 5.6em; top: -.3em; }
 .isl-cloud i:nth-child(4) { width: 8.6em; height: 2em; left: .3em; top: .8em; border-radius: 1em; }
 .isl-cloud b { position: absolute; inset: .55em 0 auto; text-align: center; font-weight: 800; color: #24312e; font-variant-numeric: tabular-nums; }
-.mods .d-pody { left: calc(50% + 5.4em); top: .9em; }
 
 /* the dock, like PoDee's: a light pill, the apps you keep, a line, a dot under the running ones */
 .d-dock { position: absolute; left: 50%; bottom: 3.3em; display: flex; align-items: center; gap: .5em; padding: .5em .75em .75em; transform: translateX(-50%);
@@ -421,15 +420,6 @@ h1, h2, h3 { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
 .d-widgets li.done::before { background: #7ed6be; border-color: #7ed6be; }
 
 /* the switches above the picture */
-.mods-pick { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-.mods-pick button { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
-.mods-pick button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.mods-pick button i { position: relative; width: 34px; height: 20px; border-radius: 10px; background: rgb(127 127 127 / .35); flex: none; }
-.mods-pick button i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 14px; height: 14px; border-radius: 50%; background: #fff; transition: transform .2s; }
-.mods-pick button[aria-pressed="true"] i { background: var(--accent2); }
-.mods-pick button[aria-pressed="true"] i::after { transform: translateX(14px); }
-.mods-note { color: var(--muted); font-size: 15px; margin: 12px 0 0; }
-@media (prefers-reduced-motion: reduce) { .mods-pick button i::after { transition: none; } }
 
 [hidden] { display: none !important; }
 .isl-term .top { display: flex; justify-content: space-between; gap: 1em; }
@@ -437,9 +427,6 @@ h1, h2, h3 { overflow-wrap: break-word; -webkit-hyphens: auto; hyphens: auto; }
 /* a narrow picture: PoDy steps aside where the island leaves no room, the closed island moves right of the widgets */
 @container (max-width: 560px) {
   .desk.stick .d-pody { display: none; }
-  .mods .d-widgets { width: 11em; }
-  .mods .isl-cloud { left: auto; right: 4.8em; margin: 0; }
-  .mods .d-pody { left: auto; right: .8em; }
   .desk.tall .screen { min-height: 25em; }
 }
 
@@ -855,8 +842,8 @@ nav.hdr-isl { height: 42px; padding: 0 6px; border-radius: 999px; }
 /* «Темы» and the wallpapers: the picture is the thing, the controls are small and sit on it or right under it.
    Motion only answers a click (transform and opacity only): the picked button's light slides over to it, a desktop
    fades in settling from a touch closer, a wallpaper card rises in; once, the screen comes up as it scrolls in. */
-:is(#themes, #walls) > :is(h2, .sub) { text-align: center; margin-left: auto; margin-right: auto; }
-:is(#themes, #walls) > .sub { max-width: 34em; }
+:is(#themes, #walls, #build) > :is(h2, .sub) { text-align: center; margin-left: auto; margin-right: auto; }
+:is(#themes, #walls, #build) > .sub { max-width: 34em; }
 
 /* the picker: one row, never two; a light behind the picked one that slides (translate + scaleX of a 100 px pill) */
 .pick { position: relative; display: flex; gap: 2px; margin: 0 auto; padding: 4px; width: max-content; max-width: 100%; overflow-x: auto; scrollbar-width: none; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
@@ -939,3 +926,36 @@ html.js .th-screen { transition: opacity .8s ease, transform 1s cubic-bezier(.2,
   .th-look, .th-cap, .wc.wc-in { animation: none; }
   html.js .th-screen.away { opacity: 1; transform: none; }
 }
+
+/* «Соберите свой рабочий стол»: a real PoDee desktop in layers. Each switch sends its part away the way it
+   lives on the screen: the island up past the top edge, the taskbar down past the bottom (and Windows' own
+   rises in its place), the widgets shrink away one after another. Transform and opacity only. */
+.ms-screen { position: relative; width: 100%; max-width: 1040px; aspect-ratio: 16 / 9; border: 10px solid #20282a; border-radius: 18px; overflow: hidden; background: #20282a; box-shadow: 0 0 0 1px rgb(255 255 255 / .08), var(--shadow); }
+.ms-screen img { position: absolute; display: block; max-width: none; }
+.ms-full { inset: 0; width: 100%; height: 100%; }
+.ms-isl, .ms-dock, .ms-win { transition: transform .62s cubic-bezier(.3, 1.2, .5, 1), opacity .4s ease; }
+.ms-w { height: auto; transform-origin: 50% 50%; transition: transform .5s cubic-bezier(.3, 1.35, .5, 1), opacity .35s ease; transition-delay: calc(var(--i, 0) * 70ms); }
+.ms-win { left: 0; bottom: 0; width: 100%; height: auto; transform: translateY(105%); }
+.ms-screen[data-island="0"] .ms-isl { transform: translateY(-14%); opacity: 0; }
+.ms-screen[data-dock="0"] .ms-dock { transform: translateY(12%); opacity: 0; }
+.ms-screen[data-dock="0"] .ms-win { transform: none; transition-delay: .18s; }
+.ms-screen[data-widgets="0"] .ms-w { transform: scale(.82); opacity: 0; }
+.ms-pick { margin-top: 20px; gap: 4px; }
+.ms-pick button { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px 8px 10px; color: var(--muted); transition: color .25s, background-color .25s; }
+.ms-pick button[aria-pressed="true"] { color: var(--text); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.ms-pick button i { position: relative; flex: none; width: 32px; height: 18px; border-radius: 9px; background: rgb(127 127 127 / .35); transition: background-color .25s; }
+.ms-pick button i::after { content: ""; position: absolute; left: 3px; top: 3px; width: 12px; height: 12px; border-radius: 50%; background: #fff; box-shadow: 0 1px 2px rgb(0 0 0 / .25); transition: transform .35s cubic-bezier(.3, 1.4, .5, 1); }
+.ms-pick button[aria-pressed="true"] i { background: var(--accent); }
+.ms-pick button[aria-pressed="true"] i::after { transform: translateX(14px); }
+.ms-note { animation: none; }
+.ms-note.swap { animation: th-fade .4s ease both; }
+@media (max-width: 640px) {
+  .ms-screen { border-width: 5px; border-radius: 10px; }
+  .ms-pick button { gap: 7px; padding: 7px 10px 7px 7px; font-size: 13px; }
+  .ms-pick button i { width: 26px; height: 15px; }
+  .ms-pick button i::after { width: 9px; height: 9px; }
+  .ms-pick button[aria-pressed="true"] i::after { transform: translateX(11px); }
+}
+.ms-pick.t1 button { padding-left: 6px; padding-right: 8px; gap: 6px; }
+.ms-pick.t2 button { font-size: 11.5px; }
+@media (prefers-reduced-motion: reduce) { .ms-isl, .ms-dock, .ms-win, .ms-w, .ms-pick button i::after { transition: none; } .ms-note.swap { animation: none; } }

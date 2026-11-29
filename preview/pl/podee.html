@@ -10,7 +10,7 @@
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=5de3cae6" />
+<link rel="stylesheet" href="../style.css?v=a14414d7" />
 </head>
 <body>
 <main class="wrap">
@@ -187,17 +187,28 @@
       <figure class="th-screen">
         <img class="on" data-d="pody-light" src="../../media/themes/pody-light-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie PoDy" />
         <img data-d="pody-dark" src="../../media/themes/pody-dark-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie PoDy" loading="lazy" />
-        <img data-d="pixel" src="../../media/themes/pixel-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie Minecraft" loading="lazy" />
-        <img data-d="dots" src="../../media/themes/dots-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie Kropki" loading="lazy" />
+        <img data-d="pixel-light" src="../../media/themes/pixel-light-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie Minecraft" loading="lazy" />
+        <img data-d="pixel-dark" src="../../media/themes/pixel-dark-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie Minecraft" loading="lazy" />
+        <img data-d="dots-light" src="../../media/themes/dots-light-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie Orbita" loading="lazy" />
+        <img data-d="dots-dark" src="../../media/themes/dots-dark-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie Orbita" loading="lazy" />
         <img data-d="analog-light" src="../../media/themes/analog-light-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie AnalogOS" loading="lazy" />
         <img data-d="analog-dark" src="../../media/themes/analog-dark-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie AnalogOS" loading="lazy" />
         <img data-d="retro-blue" src="../../media/themes/retro-blue-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie RetroOS" loading="lazy" />
         <img data-d="retro-olive" src="../../media/themes/retro-olive-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie RetroOS" loading="lazy" />
         <img data-d="retro-silver" src="../../media/themes/retro-silver-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie RetroOS" loading="lazy" />
-        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' three colours -->
+        <img data-d="retro-dark" src="../../media/themes/retro-dark-en.webp" width="1600" height="900" alt="Pulpit z PoDee w motywie RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' colours and its dark -->
         <div class="th-look" data-for="pody">
           <button type="button" data-d="pody-light" aria-pressed="true" aria-label="Jasny" title="Jasny"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
           <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="Ciemny" title="Ciemny"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="pixel" hidden>
+          <button type="button" data-d="pixel-light" aria-pressed="true" aria-label="Jasny" title="Jasny"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pixel-dark" aria-pressed="false" aria-label="Ciemny" title="Ciemny"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="dots" hidden>
+          <button type="button" data-d="dots-light" aria-pressed="true" aria-label="Jasny" title="Jasny"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="dots-dark" aria-pressed="false" aria-label="Ciemny" title="Ciemny"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
         <div class="th-look" data-for="analog" hidden>
           <button type="button" data-d="analog-light" aria-pressed="true" aria-label="Jasny" title="Jasny"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
@@ -207,6 +218,7 @@
           <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="Niebieski" title="Niebieski"><i></i></button>
           <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="Oliwkowy" title="Oliwkowy"><i></i></button>
           <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="Srebrny" title="Srebrny"><i></i></button>
+          <button type="button" data-d="retro-dark" aria-pressed="false" aria-label="Ciemny" title="Ciemny"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
       </figure>
       <!-- the themes, one row like a taskbar under the screen -->
@@ -214,7 +226,7 @@
         <span class="pick-thumb" aria-hidden="true"></span>
         <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
         <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
-        <button type="button" role="tab" data-th="dots" aria-selected="false">Kropki</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">Orbita</button>
         <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
         <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
       </div>
@@ -227,41 +239,27 @@
   </section>
 
 
-  <section>
+  <section id="build">
     <h2>Złóż swój pulpit</h2>
     <p class="sub">Wyspę, dock i widżety włącza się osobno. Zostaw tylko to, czego potrzebujesz.</p>
-    <div class="mods-pick" role="group" aria-label="Co włączyć">
-      <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i></i>Wyspa</button>
-      <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i></i>Dock</button>
-      <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i></i>Widżety</button>
-    </div>
-    <div class="desk tall mods" id="mods" aria-hidden="true">
-      <div class="screen">
-        <div data-part="widgets" class="d-widgets">
-          <div><div class="temp">+12°</div><div class="mut">Pochmurno, bez deszczu</div></div>
-          <div><b>Na dziś</b><ul><li class="done">Odpisać Ani</li><li>Kupić karmę dla kota</li><li>Rozmowa o 15:00</li></ul></div>
-        </div>
-        <div data-part="island">
-          <div class="isl-cloud"><i></i><i></i><i></i><i></i><b data-clock>14:32</b></div>
-          <i class="d-pody char" data-c="auto"></i>
-        </div>
-        <div data-part="dock" class="d-dock">
-          <span class="run" data-name="Eksplorator plików"><svg viewBox="0 0 40 40"><path d="M4 11a3 3 0 0 1 3-3h8.5l3 3H33a3 3 0 0 1 3 3v2H4z" fill="#e9a823"/><path d="M4 15h32v15a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" fill="#ffcf4d"/><rect x="11" y="23" width="18" height="10" rx="1.5" fill="#2f7fd8"/></svg></span>
-          <span class="run round" data-name="Przeglądarka" style="background:radial-gradient(circle at 30% 25%,#7ff0c9,#1fa8c9 55%,#1a5fc4)"><svg viewBox="0 0 40 40"><path d="M9 25c2-9 13-13 20-8-6-1-11 3-11 9 0 3 2 5 5 6-7 1-13-1-14-7z" fill="#fff" opacity=".92"/></svg></span>
-          <span class="run round" data-name="Komunikator" style="background:linear-gradient(160deg,#4cc3f5,#1e88d0)"><svg viewBox="0 0 40 40"><path d="M9 19.5l20-8-3.5 17-6-4.5-3 3-.5-5.2 8.5-7.3-10.5 6.3z" fill="#fff"/></svg></span>
-          <span data-name="Muzyka" style="background:linear-gradient(160deg,#ff7d97,#e0355f)"><svg viewBox="0 0 40 40"><path d="M16 27.5V12l13-3v15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="13" cy="27.5" r="3.6" fill="#fff"/><circle cx="26" cy="24.5" r="3.6" fill="#fff"/></svg></span>
-          <span data-name="Poczta" style="background:linear-gradient(160deg,#5b9bff,#2b62d1)"><svg viewBox="0 0 40 40"><rect x="9" y="12" width="22" height="16" rx="2.5" fill="#fff"/><path d="M10 13.5l10 8 10-8" fill="none" stroke="#2b62d1" stroke-width="2"/></svg></span>
-          <span data-name="Notatki" style="background:linear-gradient(160deg,#ffe07a,#f5b82e)"><svg viewBox="0 0 40 40"><path d="M12 14h16M12 20h16M12 26h10" stroke="#5b4300" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-          <b class="sep"></b>
-          <span class="run" data-name="Terminal" style="background:linear-gradient(160deg,#3a4247,#1d2225)"><svg viewBox="0 0 40 40"><path d="M11 14l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 27h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-          <span data-name="Zdjęcia" style="background:linear-gradient(180deg,#8fd4ff,#d9f1ff)"><svg viewBox="0 0 40 40"><circle cx="27" cy="13" r="3.5" fill="#ffc53d"/><path d="M5 31l10-12 7 8 4-4 9 8z" fill="#3aa57a"/></svg></span>
-          <span class="run" data-name="Ustawienia" style="background:linear-gradient(160deg,#a5b1b8,#6c7a82)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="8.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="3.3 2.3"/><circle cx="20" cy="20" r="6" fill="none" stroke="#fff" stroke-width="2.6"/></svg></span>
-
-        </div>
-        <div class="d-taskbar"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="th">
+      <div class="ms-screen" id="mods" data-island="1" data-dock="1" data-widgets="1">
+        <img class="ms-full" src="../../media/mods/en/wall.webp" width="1600" height="900" alt="Pulpit z PoDee: wyspa, pasek zadań i widżety" loading="lazy" />
+        <img class="ms-win" src="../../media/mods/winbar.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.708%;top:4.907%;width:19.271%;--i:0" src="../../media/mods/en/w-clock.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:80.625%;top:4.907%;width:16.562%;--i:1" src="../../media/mods/en/w-weather.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.5%;top:77.5%;width:21.458%;--i:2" src="../../media/mods/en/w-music.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-dock" src="../../media/mods/en/dock.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-isl" src="../../media/mods/en/island.webp" alt="" loading="lazy" />
       </div>
+      <div class="pick ms-pick" role="group" aria-label="Co włączyć">
+        <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i aria-hidden="true"></i>Wyspa</button>
+        <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i aria-hidden="true"></i>Dock</button>
+        <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i aria-hidden="true"></i>Widżety</button>
+      </div>
+      <p class="th-cap ms-note" id="mods-note" aria-live="polite" data-n111="Wszystko naraz: wyspa u góry, dock na dole, widżety z boku." data-n110="Wyspa i dock, pulpit czysty." data-n101="Wyspa i widżety, na dole zwykły pasek zadań." data-n011="Bez wyspy: tylko dock i widżety." data-n100="Tylko wyspa. Reszta to zwykły Windows." data-n010="Tylko dock, z podglądem okien." data-n001="Tylko widżety na pulpicie." data-n000="Wszystko wyłączone: to zwykły Windows. Włącz coś na początek.">Wszystko naraz: wyspa u góry, dock na dole, widżety z boku.</p>
     </div>
-    <p class="mods-note" id="mods-note" data-n111="Wszystko naraz: wyspa u góry, dock na dole, widżety z boku." data-n110="Wyspa i dock, pulpit czysty." data-n101="Wyspa i widżety, na dole zwykły pasek zadań." data-n011="Bez wyspy: tylko dock i widżety." data-n100="Tylko wyspa. Reszta to zwykły Windows." data-n010="Tylko dock, z podglądem okien." data-n001="Tylko widżety na pulpicie." data-n000="Wszystko wyłączone: to zwykły Windows. Włącz coś na początek.">Wszystko naraz: wyspa u góry, dock na dole, widżety z boku.</p>
+
   </section>
 
   <section>
@@ -477,7 +475,7 @@
       <span class="pick-thumb" aria-hidden="true"></span>
       <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
       <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
-      <button type="button" role="tab" data-g="dots" aria-selected="false">Kropki</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">Orbita</button>
       <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
       <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
     </div>
@@ -589,7 +587,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "Wiadomość dla PoDy", "js.about_podoo": "O PoDoo", "js.all_podee_versions": "Wszystkie wersje PoDee", "js.back_to_top": "Na górę", "js.click": "Klik", "js.close": "Zamknij", "js.copied": "Skopiowano", "js.copy_address": "Kopiuj adres", "js.couldn_t_copy_select": "Nie udało się skopiować, zaznacz adres", "js.download_podee_and_i": "Pobierz PoDee, a przeprowadzę się na górę twojego ekranu", "js.downloads.few": "pobrania", "js.downloads.many": "pobrań", "js.downloads.one": "pobranie", "js.downloads.other": "pobrania", "js.good_even_better_when": "Dobrze. A jeszcze lepiej, gdy ktoś mnie głaszcze", "js.hi_glad_you_came": "Cześć! Fajnie, że wpadłeś", "js.hi_i_m_pody": "Cześć, jestem PoDy. Możesz mnie pogłaskać", "js.i_like_you_too": "Ja też cię lubię", "js.i_live_at_the": "Mieszkam u góry twojego ekranu i pokazuję muzykę i godzinę. Możesz też ze mną pogadać", "js.i_m_dizzy": "Kręci mi się w głowie…", "js.i_only_know_a": "Znam dopiero kilka słów. Zapytaj, co umiem", "js.if_podee_helps_you": "Jeśli PoDee ci pomaga, możesz wesprzeć projekt", "js.improve_together": "Ulepszajmy razem", "js.language": "Język strony", "js.learn_more": "Więcej", "js.made_with_pody_the": "Zrobione z chmurką PoDy", "js.message": "wiadomość", "js.mute_pody": "Wycisz PoDy", "js.net_bnb": "BNB Smart Chain (BEP-20): BNB lub USDT w tej sieci.", "js.net_btc": "Sieć Bitcoin.", "js.net_doge": "Sieć Dogecoin.", "js.net_eth": "Sieć Ethereum (ERC-20): ETH lub USDT w tej sieci.", "js.net_ton": "Sieć TON: Toncoin lub USDT. W komentarzu możesz wpisać życzenie.", "js.net_usdt": "Tylko sieć TRC-20 (Tron). Inne sieci nie zadziałają.", "js.next_track": "Następny utwór", "js.paused": "Pauza", "js.playing": "Gra", "js.podoo_is_out": "PoDoo już jest: telefon albo tablet staje się pilotem do komputera", "js.pody_the_cloud_pet": "Chmurka PoDy: pogłaszcz ją i porozmawiaj", "js.previous_track": "Poprzedni utwór", "js.privacy": "Prywatność", "js.soon": "Wkrótce", "js.sound_off": "Dźwięk wyłączony", "js.sound_on": "Dźwięk włączony", "js.support": "Wesprzyj", "js.thank_you_here_s": "Dzięki! Oto strona wsparcia", "js.thanks_for_stopping_by": "Dzięki, że zajrzałeś. Każda kwota pomaga", "js.that_tickles": "Łaskocze!", "js.the_address_is_coming": "Adres pojawi się wkrótce", "js.the_download_podee_button": "Przycisk „Pobierz PoDee” jest na stronie głównej i na stronie PoDee", "js.the_form_will_work": "Formularz zacznie działać już niedługo", "js.track_1": "Nocna trasa", "js.track_2": "Światła miasta", "js.track_3": "Świt", "js.typed_text": "Wpisano: {text}", "js.unmute_pody": "Włącz dźwięk PoDy", "js.version_line": "Wersja {v} dla Windows {bits}-bit · <a href=\"{link}\">potrzebujesz {other}-bit?<\/a>", "js.volume_n": "Głośność {n}%", "js.write_to_pody": "Napisz do PoDy…", "js.guides": "Poradniki", "js.fixes": "Poprawki", "js.report": "Zgłoś problem", "js.download": "Pobierz", "js.menu": "Menu", "js.notch": "PoDee: wyspa u góry ekranu", "js.theme": "Jasny lub ciemny motyw"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=f0aa30ad"></script>
+<script src="../site.js?v=a28821c3"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=5de3cae6" />
+<link rel="stylesheet" href="../style.css?v=a14414d7" />
 </head>
 <body>
 <main class="wrap">
@@ -187,17 +187,28 @@
       <figure class="th-screen">
         <img class="on" data-d="pody-light" src="../../media/themes/pody-light-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 PoDy" />
         <img data-d="pody-dark" src="../../media/themes/pody-dark-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 PoDy" loading="lazy" />
-        <img data-d="pixel" src="../../media/themes/pixel-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 Minecraft" loading="lazy" />
-        <img data-d="dots" src="../../media/themes/dots-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 点阵" loading="lazy" />
+        <img data-d="pixel-light" src="../../media/themes/pixel-light-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 Minecraft" loading="lazy" />
+        <img data-d="pixel-dark" src="../../media/themes/pixel-dark-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 Minecraft" loading="lazy" />
+        <img data-d="dots-light" src="../../media/themes/dots-light-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 轨道" loading="lazy" />
+        <img data-d="dots-dark" src="../../media/themes/dots-dark-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 轨道" loading="lazy" />
         <img data-d="analog-light" src="../../media/themes/analog-light-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 AnalogOS" loading="lazy" />
         <img data-d="analog-dark" src="../../media/themes/analog-dark-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 AnalogOS" loading="lazy" />
         <img data-d="retro-blue" src="../../media/themes/retro-blue-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 RetroOS" loading="lazy" />
         <img data-d="retro-olive" src="../../media/themes/retro-olive-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 RetroOS" loading="lazy" />
         <img data-d="retro-silver" src="../../media/themes/retro-silver-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 RetroOS" loading="lazy" />
-        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' three colours -->
+        <img data-d="retro-dark" src="../../media/themes/retro-dark-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' colours and its dark -->
         <div class="th-look" data-for="pody">
           <button type="button" data-d="pody-light" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
           <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="pixel" hidden>
+          <button type="button" data-d="pixel-light" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pixel-dark" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="dots" hidden>
+          <button type="button" data-d="dots-light" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="dots-dark" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
         <div class="th-look" data-for="analog" hidden>
           <button type="button" data-d="analog-light" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
@@ -207,6 +218,7 @@
           <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="蓝色" title="蓝色"><i></i></button>
           <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="橄榄色" title="橄榄色"><i></i></button>
           <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="银色" title="银色"><i></i></button>
+          <button type="button" data-d="retro-dark" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
       </figure>
       <!-- the themes, one row like a taskbar under the screen -->
@@ -214,7 +226,7 @@
         <span class="pick-thumb" aria-hidden="true"></span>
         <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
         <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
-        <button type="button" role="tab" data-th="dots" aria-selected="false">点阵</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">轨道</button>
         <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
         <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
       </div>
@@ -227,41 +239,27 @@
   </section>
 
 
-  <section>
+  <section id="build">
     <h2>拼出你自己的桌面</h2>
     <p class="sub">小岛、程序坞和小组件可以分别打开。只留下你需要的。</p>
-    <div class="mods-pick" role="group" aria-label="打开什么">
-      <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i></i>小岛</button>
-      <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i></i>程序坞</button>
-      <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i></i>小组件</button>
-    </div>
-    <div class="desk tall mods" id="mods" aria-hidden="true">
-      <div class="screen">
-        <div data-part="widgets" class="d-widgets">
-          <div><div class="temp">+12°</div><div class="mut">多云，无雨</div></div>
-          <div><b>今日待办</b><ul><li class="done">回复小雨</li><li>买猫粮</li><li>15:00 通话</li></ul></div>
-        </div>
-        <div data-part="island">
-          <div class="isl-cloud"><i></i><i></i><i></i><i></i><b data-clock>14:32</b></div>
-          <i class="d-pody char" data-c="auto"></i>
-        </div>
-        <div data-part="dock" class="d-dock">
-          <span class="run" data-name="文件资源管理器"><svg viewBox="0 0 40 40"><path d="M4 11a3 3 0 0 1 3-3h8.5l3 3H33a3 3 0 0 1 3 3v2H4z" fill="#e9a823"/><path d="M4 15h32v15a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" fill="#ffcf4d"/><rect x="11" y="23" width="18" height="10" rx="1.5" fill="#2f7fd8"/></svg></span>
-          <span class="run round" data-name="浏览器" style="background:radial-gradient(circle at 30% 25%,#7ff0c9,#1fa8c9 55%,#1a5fc4)"><svg viewBox="0 0 40 40"><path d="M9 25c2-9 13-13 20-8-6-1-11 3-11 9 0 3 2 5 5 6-7 1-13-1-14-7z" fill="#fff" opacity=".92"/></svg></span>
-          <span class="run round" data-name="聊天软件" style="background:linear-gradient(160deg,#4cc3f5,#1e88d0)"><svg viewBox="0 0 40 40"><path d="M9 19.5l20-8-3.5 17-6-4.5-3 3-.5-5.2 8.5-7.3-10.5 6.3z" fill="#fff"/></svg></span>
-          <span data-name="音乐" style="background:linear-gradient(160deg,#ff7d97,#e0355f)"><svg viewBox="0 0 40 40"><path d="M16 27.5V12l13-3v15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="13" cy="27.5" r="3.6" fill="#fff"/><circle cx="26" cy="24.5" r="3.6" fill="#fff"/></svg></span>
-          <span data-name="邮件" style="background:linear-gradient(160deg,#5b9bff,#2b62d1)"><svg viewBox="0 0 40 40"><rect x="9" y="12" width="22" height="16" rx="2.5" fill="#fff"/><path d="M10 13.5l10 8 10-8" fill="none" stroke="#2b62d1" stroke-width="2"/></svg></span>
-          <span data-name="笔记" style="background:linear-gradient(160deg,#ffe07a,#f5b82e)"><svg viewBox="0 0 40 40"><path d="M12 14h16M12 20h16M12 26h10" stroke="#5b4300" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-          <b class="sep"></b>
-          <span class="run" data-name="终端" style="background:linear-gradient(160deg,#3a4247,#1d2225)"><svg viewBox="0 0 40 40"><path d="M11 14l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 27h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-          <span data-name="照片" style="background:linear-gradient(180deg,#8fd4ff,#d9f1ff)"><svg viewBox="0 0 40 40"><circle cx="27" cy="13" r="3.5" fill="#ffc53d"/><path d="M5 31l10-12 7 8 4-4 9 8z" fill="#3aa57a"/></svg></span>
-          <span class="run" data-name="设置" style="background:linear-gradient(160deg,#a5b1b8,#6c7a82)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="8.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="3.3 2.3"/><circle cx="20" cy="20" r="6" fill="none" stroke="#fff" stroke-width="2.6"/></svg></span>
-
-        </div>
-        <div class="d-taskbar"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="th">
+      <div class="ms-screen" id="mods" data-island="1" data-dock="1" data-widgets="1">
+        <img class="ms-full" src="../../media/mods/en/wall.webp" width="1600" height="900" alt="装有 PoDee 的桌面：岛、任务栏和小组件" loading="lazy" />
+        <img class="ms-win" src="../../media/mods/winbar.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.708%;top:4.907%;width:19.271%;--i:0" src="../../media/mods/en/w-clock.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:80.625%;top:4.907%;width:16.562%;--i:1" src="../../media/mods/en/w-weather.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.5%;top:77.5%;width:21.458%;--i:2" src="../../media/mods/en/w-music.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-dock" src="../../media/mods/en/dock.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-isl" src="../../media/mods/en/island.webp" alt="" loading="lazy" />
       </div>
+      <div class="pick ms-pick" role="group" aria-label="打开什么">
+        <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i aria-hidden="true"></i>小岛</button>
+        <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i aria-hidden="true"></i>程序坞</button>
+        <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i aria-hidden="true"></i>小组件</button>
+      </div>
+      <p class="th-cap ms-note" id="mods-note" aria-live="polite" data-n111="全都打开：上面小岛，下面程序坞，旁边小组件。" data-n110="小岛和程序坞，桌面干干净净。" data-n101="小岛和小组件，底部仍是平常的任务栏。" data-n011="没有小岛：只有程序坞和小组件。" data-n100="只有小岛，其余是平常的 Windows。" data-n010="只有程序坞，带窗口预览。" data-n001="桌面上只有小组件。" data-n000="全部关闭：这就是平常的 Windows。打开一个试试。">全都打开：上面小岛，下面程序坞，旁边小组件。</p>
     </div>
-    <p class="mods-note" id="mods-note" data-n111="全都打开：上面小岛，下面程序坞，旁边小组件。" data-n110="小岛和程序坞，桌面干干净净。" data-n101="小岛和小组件，底部仍是平常的任务栏。" data-n011="没有小岛：只有程序坞和小组件。" data-n100="只有小岛，其余是平常的 Windows。" data-n010="只有程序坞，带窗口预览。" data-n001="桌面上只有小组件。" data-n000="全部关闭：这就是平常的 Windows。打开一个试试。">全都打开：上面小岛，下面程序坞，旁边小组件。</p>
+
   </section>
 
   <section>
@@ -477,7 +475,7 @@
       <span class="pick-thumb" aria-hidden="true"></span>
       <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
       <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
-      <button type="button" role="tab" data-g="dots" aria-selected="false">点阵</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">轨道</button>
       <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
       <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
     </div>
@@ -589,7 +587,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "给 PoDy 的话", "js.about_podoo": "关于 PoDoo", "js.all_podee_versions": "PoDee 所有版本", "js.back_to_top": "回到顶部", "js.click": "点击", "js.close": "关闭", "js.copied": "已复制", "js.copy_address": "复制地址", "js.couldn_t_copy_select": "复制失败，请手动选中地址", "js.download_podee_and_i": "下载 PoDee，我就搬到你的屏幕顶上", "js.downloads.few": "次下载", "js.downloads.many": "次下载", "js.downloads.one": "次下载", "js.downloads.other": "次下载", "js.good_even_better_when": "挺好的。被摸摸会更好", "js.hi_glad_you_came": "你好！很高兴你来了", "js.hi_i_m_pody": "你好，我是 PoDy。可以摸摸我", "js.i_like_you_too": "我也喜欢你", "js.i_live_at_the": "我住在你的屏幕顶上，显示音乐和时间。你也可以和我聊天", "js.i_m_dizzy": "我头晕了…", "js.i_only_know_a": "我还只会几个词。问问我会做什么吧", "js.if_podee_helps_you": "如果 PoDee 帮到了你，可以支持这个项目", "js.improve_together": "一起改进", "js.language": "网站语言", "js.learn_more": "了解更多", "js.made_with_pody_the": "与小云朵 PoDy 一起制作", "js.message": "留言", "js.mute_pody": "让 PoDy 静音", "js.net_bnb": "BNB Smart Chain（BEP-20）：此网络上的 BNB 或 USDT。", "js.net_btc": "Bitcoin 网络。", "js.net_doge": "Dogecoin 网络。", "js.net_eth": "Ethereum 网络（ERC-20）：此网络上的 ETH 或 USDT。", "js.net_ton": "TON 网络：Toncoin 或 USDT。可以在备注里写下心愿。", "js.net_usdt": "仅限 TRC-20（Tron）网络，其他网络不行。", "js.next_track": "下一首", "js.paused": "已暂停", "js.playing": "正在播放", "js.podoo_is_out": "PoDoo 上线了：手机或平板变成电脑的遥控器", "js.pody_the_cloud_pet": "小云朵 PoDy：摸摸它，和它聊聊", "js.previous_track": "上一首", "js.privacy": "隐私", "js.soon": "即将推出", "js.sound_off": "声音已关", "js.sound_on": "声音已开", "js.support": "支持我们", "js.thank_you_here_s": "谢谢！这是支持页面", "js.thanks_for_stopping_by": "谢谢来访。多少都是帮助", "js.that_tickles": "好痒！", "js.the_address_is_coming": "地址很快就会放上来", "js.the_download_podee_button": "「下载 PoDee」按钮在首页和 PoDee 页面上", "js.the_form_will_work": "表单很快就能用了", "js.track_1": "夜路", "js.track_2": "城市灯火", "js.track_3": "黎明", "js.typed_text": "已输入：{text}", "js.unmute_pody": "取消 PoDy 静音", "js.version_line": "适用于 {bits} 位 Windows 的 {v} 版 · <a href=\"{link}\">需要 {other} 位版本？<\/a>", "js.volume_n": "音量 {n}%", "js.write_to_pody": "给 PoDy 写点什么…", "js.guides": "指南", "js.fixes": "修复", "js.report": "报告问题", "js.download": "下载", "js.menu": "菜单", "js.notch": "PoDee：屏幕顶部的小岛", "js.theme": "浅色或深色主题"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=f0aa30ad"></script>
+<script src="../site.js?v=a28821c3"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>

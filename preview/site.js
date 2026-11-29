@@ -361,14 +361,15 @@ if (isl && $("feats")) {
   });
   $("feats").addEventListener("pointerleave", (e) => e.pointerType === "mouse" && open("home"));
 }
-// ---- island, dock, widgets: each switch shows or hides its part of the picture ----
+// ---- island, dock, widgets: each switch sends its part of the real desktop away or brings it back ----
 const mods = $("mods");
 if (mods) {
-  const parts = ["island", "dock", "widgets"];
+  const parts = ["island", "dock", "widgets"], note = $("mods-note");
   const show = () => {
     const on = parts.map((p) => $("mod-" + p).getAttribute("aria-pressed") === "true");
-    parts.forEach((p, i) => (mods.querySelector(`[data-part="${p}"]`).hidden = !on[i]));
-    $("mods-note").textContent = $("mods-note").dataset["n" + on.map(Number).join("")];
+    parts.forEach((p, i) => (mods.dataset[p] = on[i] ? "1" : "0"));
+    note.textContent = note.dataset["n" + on.map(Number).join("")];
+    note.classList.remove("swap"); void note.offsetWidth; note.classList.add("swap");
   };
   parts.forEach((p) => {
     $("mod-" + p).onclick = (e) => {
@@ -376,7 +377,6 @@ if (mods) {
       show();
     };
   });
-  show();
 }
 // the tab icons on the island itself open their tab, like in the app
 document.querySelectorAll(".isl-tabs span[data-t]").forEach((t) => {

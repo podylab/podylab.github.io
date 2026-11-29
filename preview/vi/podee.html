@@ -10,7 +10,7 @@
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=5de3cae6" />
+<link rel="stylesheet" href="../style.css?v=a14414d7" />
 </head>
 <body>
 <main class="wrap">
@@ -187,17 +187,28 @@
       <figure class="th-screen">
         <img class="on" data-d="pody-light" src="../../media/themes/pody-light-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề PoDy" />
         <img data-d="pody-dark" src="../../media/themes/pody-dark-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề PoDy" loading="lazy" />
-        <img data-d="pixel" src="../../media/themes/pixel-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề Minecraft" loading="lazy" />
-        <img data-d="dots" src="../../media/themes/dots-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề Chấm" loading="lazy" />
+        <img data-d="pixel-light" src="../../media/themes/pixel-light-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề Minecraft" loading="lazy" />
+        <img data-d="pixel-dark" src="../../media/themes/pixel-dark-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề Minecraft" loading="lazy" />
+        <img data-d="dots-light" src="../../media/themes/dots-light-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề Quỹ đạo" loading="lazy" />
+        <img data-d="dots-dark" src="../../media/themes/dots-dark-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề Quỹ đạo" loading="lazy" />
         <img data-d="analog-light" src="../../media/themes/analog-light-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề AnalogOS" loading="lazy" />
         <img data-d="analog-dark" src="../../media/themes/analog-dark-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề AnalogOS" loading="lazy" />
         <img data-d="retro-blue" src="../../media/themes/retro-blue-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề RetroOS" loading="lazy" />
         <img data-d="retro-olive" src="../../media/themes/retro-olive-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề RetroOS" loading="lazy" />
         <img data-d="retro-silver" src="../../media/themes/retro-silver-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề RetroOS" loading="lazy" />
-        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' three colours -->
+        <img data-d="retro-dark" src="../../media/themes/retro-dark-en.webp" width="1600" height="900" alt="Màn hình có PoDee trong chủ đề RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' colours and its dark -->
         <div class="th-look" data-for="pody">
           <button type="button" data-d="pody-light" aria-pressed="true" aria-label="Sáng" title="Sáng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
           <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="Tối" title="Tối"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="pixel" hidden>
+          <button type="button" data-d="pixel-light" aria-pressed="true" aria-label="Sáng" title="Sáng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pixel-dark" aria-pressed="false" aria-label="Tối" title="Tối"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="dots" hidden>
+          <button type="button" data-d="dots-light" aria-pressed="true" aria-label="Sáng" title="Sáng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="dots-dark" aria-pressed="false" aria-label="Tối" title="Tối"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
         <div class="th-look" data-for="analog" hidden>
           <button type="button" data-d="analog-light" aria-pressed="true" aria-label="Sáng" title="Sáng"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
@@ -207,6 +218,7 @@
           <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="Xanh dương" title="Xanh dương"><i></i></button>
           <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="Ô liu" title="Ô liu"><i></i></button>
           <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="Bạc" title="Bạc"><i></i></button>
+          <button type="button" data-d="retro-dark" aria-pressed="false" aria-label="Tối" title="Tối"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
         </div>
       </figure>
       <!-- the themes, one row like a taskbar under the screen -->
@@ -214,7 +226,7 @@
         <span class="pick-thumb" aria-hidden="true"></span>
         <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
         <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
-        <button type="button" role="tab" data-th="dots" aria-selected="false">Chấm</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">Quỹ đạo</button>
         <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
         <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
       </div>
@@ -227,41 +239,27 @@
   </section>
 
 
-  <section>
+  <section id="build">
     <h2>Tự ráp desktop của bạn</h2>
     <p class="sub">Đảo, dock và widget bật riêng từng cái. Chỉ giữ thứ bạn cần.</p>
-    <div class="mods-pick" role="group" aria-label="Bật gì">
-      <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i></i>Đảo</button>
-      <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i></i>Dock</button>
-      <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i></i>Widget</button>
-    </div>
-    <div class="desk tall mods" id="mods" aria-hidden="true">
-      <div class="screen">
-        <div data-part="widgets" class="d-widgets">
-          <div><div class="temp">+12°</div><div class="mut">Nhiều mây, không mưa</div></div>
-          <div><b>Việc hôm nay</b><ul><li class="done">Trả lời Lan</li><li>Mua thức ăn cho mèo</li><li>Gọi lúc 15:00</li></ul></div>
-        </div>
-        <div data-part="island">
-          <div class="isl-cloud"><i></i><i></i><i></i><i></i><b data-clock>14:32</b></div>
-          <i class="d-pody char" data-c="auto"></i>
-        </div>
-        <div data-part="dock" class="d-dock">
-          <span class="run" data-name="File Explorer"><svg viewBox="0 0 40 40"><path d="M4 11a3 3 0 0 1 3-3h8.5l3 3H33a3 3 0 0 1 3 3v2H4z" fill="#e9a823"/><path d="M4 15h32v15a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" fill="#ffcf4d"/><rect x="11" y="23" width="18" height="10" rx="1.5" fill="#2f7fd8"/></svg></span>
-          <span class="run round" data-name="Trình duyệt" style="background:radial-gradient(circle at 30% 25%,#7ff0c9,#1fa8c9 55%,#1a5fc4)"><svg viewBox="0 0 40 40"><path d="M9 25c2-9 13-13 20-8-6-1-11 3-11 9 0 3 2 5 5 6-7 1-13-1-14-7z" fill="#fff" opacity=".92"/></svg></span>
-          <span class="run round" data-name="Nhắn tin" style="background:linear-gradient(160deg,#4cc3f5,#1e88d0)"><svg viewBox="0 0 40 40"><path d="M9 19.5l20-8-3.5 17-6-4.5-3 3-.5-5.2 8.5-7.3-10.5 6.3z" fill="#fff"/></svg></span>
-          <span data-name="Nhạc" style="background:linear-gradient(160deg,#ff7d97,#e0355f)"><svg viewBox="0 0 40 40"><path d="M16 27.5V12l13-3v15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="13" cy="27.5" r="3.6" fill="#fff"/><circle cx="26" cy="24.5" r="3.6" fill="#fff"/></svg></span>
-          <span data-name="Thư" style="background:linear-gradient(160deg,#5b9bff,#2b62d1)"><svg viewBox="0 0 40 40"><rect x="9" y="12" width="22" height="16" rx="2.5" fill="#fff"/><path d="M10 13.5l10 8 10-8" fill="none" stroke="#2b62d1" stroke-width="2"/></svg></span>
-          <span data-name="Ghi chú" style="background:linear-gradient(160deg,#ffe07a,#f5b82e)"><svg viewBox="0 0 40 40"><path d="M12 14h16M12 20h16M12 26h10" stroke="#5b4300" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-          <b class="sep"></b>
-          <span class="run" data-name="Terminal" style="background:linear-gradient(160deg,#3a4247,#1d2225)"><svg viewBox="0 0 40 40"><path d="M11 14l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 27h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-          <span data-name="Ảnh" style="background:linear-gradient(180deg,#8fd4ff,#d9f1ff)"><svg viewBox="0 0 40 40"><circle cx="27" cy="13" r="3.5" fill="#ffc53d"/><path d="M5 31l10-12 7 8 4-4 9 8z" fill="#3aa57a"/></svg></span>
-          <span class="run" data-name="Cài đặt" style="background:linear-gradient(160deg,#a5b1b8,#6c7a82)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="8.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="3.3 2.3"/><circle cx="20" cy="20" r="6" fill="none" stroke="#fff" stroke-width="2.6"/></svg></span>
-
-        </div>
-        <div class="d-taskbar"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="th">
+      <div class="ms-screen" id="mods" data-island="1" data-dock="1" data-widgets="1">
+        <img class="ms-full" src="../../media/mods/en/wall.webp" width="1600" height="900" alt="Màn hình có PoDee: đảo, thanh tác vụ và widget" loading="lazy" />
+        <img class="ms-win" src="../../media/mods/winbar.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.708%;top:4.907%;width:19.271%;--i:0" src="../../media/mods/en/w-clock.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:80.625%;top:4.907%;width:16.562%;--i:1" src="../../media/mods/en/w-weather.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.5%;top:77.5%;width:21.458%;--i:2" src="../../media/mods/en/w-music.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-dock" src="../../media/mods/en/dock.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-isl" src="../../media/mods/en/island.webp" alt="" loading="lazy" />
       </div>
+      <div class="pick ms-pick" role="group" aria-label="Bật gì">
+        <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i aria-hidden="true"></i>Đảo</button>
+        <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i aria-hidden="true"></i>Dock</button>
+        <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i aria-hidden="true"></i>Widget</button>
+      </div>
+      <p class="th-cap ms-note" id="mods-note" aria-live="polite" data-n111="Tất cả: đảo ở trên, dock ở dưới, widget bên cạnh." data-n110="Đảo và dock, desktop gọn gàng." data-n101="Đảo và widget, bên dưới vẫn là thanh tác vụ quen thuộc." data-n011="Không có đảo: chỉ dock và widget." data-n100="Chỉ có đảo. Phần còn lại là Windows quen thuộc." data-n010="Chỉ có dock, kèm xem trước cửa sổ." data-n001="Chỉ có widget trên desktop." data-n000="Tắt hết: đây là Windows quen thuộc. Bật thứ gì đó để bắt đầu.">Tất cả: đảo ở trên, dock ở dưới, widget bên cạnh.</p>
     </div>
-    <p class="mods-note" id="mods-note" data-n111="Tất cả: đảo ở trên, dock ở dưới, widget bên cạnh." data-n110="Đảo và dock, desktop gọn gàng." data-n101="Đảo và widget, bên dưới vẫn là thanh tác vụ quen thuộc." data-n011="Không có đảo: chỉ dock và widget." data-n100="Chỉ có đảo. Phần còn lại là Windows quen thuộc." data-n010="Chỉ có dock, kèm xem trước cửa sổ." data-n001="Chỉ có widget trên desktop." data-n000="Tắt hết: đây là Windows quen thuộc. Bật thứ gì đó để bắt đầu.">Tất cả: đảo ở trên, dock ở dưới, widget bên cạnh.</p>
+
   </section>
 
   <section>
@@ -477,7 +475,7 @@
       <span class="pick-thumb" aria-hidden="true"></span>
       <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
       <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
-      <button type="button" role="tab" data-g="dots" aria-selected="false">Chấm</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">Quỹ đạo</button>
       <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
       <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
     </div>
@@ -589,7 +587,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "Lời nhắn cho PoDy", "js.about_podoo": "Về PoDoo", "js.all_podee_versions": "Mọi phiên bản PoDee", "js.back_to_top": "Lên đầu trang", "js.click": "Nhấp", "js.close": "Đóng", "js.copied": "Đã sao chép", "js.copy_address": "Sao chép địa chỉ", "js.couldn_t_copy_select": "Không sao chép được, hãy chọn địa chỉ", "js.download_podee_and_i": "Tải PoDee và mình sẽ dọn lên đầu màn hình của bạn", "js.downloads.few": "lượt tải", "js.downloads.many": "lượt tải", "js.downloads.one": "lượt tải", "js.downloads.other": "lượt tải", "js.good_even_better_when": "Ổn lắm. Được vuốt ve thì còn vui hơn", "js.hi_glad_you_came": "Chào bạn! Vui vì bạn ghé", "js.hi_i_m_pody": "Chào, mình là PoDy. Bạn có thể vuốt mình", "js.i_like_you_too": "Mình cũng quý bạn", "js.i_live_at_the": "Mình sống trên đầu màn hình của bạn, hiện nhạc và giờ. Bạn cũng có thể trò chuyện với mình", "js.i_m_dizzy": "Mình chóng mặt quá…", "js.i_only_know_a": "Mình mới biết ít từ thôi. Hỏi xem mình làm được gì nhé", "js.if_podee_helps_you": "Nếu PoDee giúp ích cho bạn, bạn có thể ủng hộ dự án", "js.improve_together": "Cùng làm tốt hơn", "js.language": "Ngôn ngữ trang", "js.learn_more": "Tìm hiểu thêm", "js.made_with_pody_the": "Làm cùng mây PoDy", "js.message": "lời nhắn", "js.mute_pody": "Tắt tiếng PoDy", "js.net_bnb": "BNB Smart Chain (BEP-20): BNB hoặc USDT trên mạng này.", "js.net_btc": "Mạng Bitcoin.", "js.net_doge": "Mạng Dogecoin.", "js.net_eth": "Mạng Ethereum (ERC-20): ETH hoặc USDT trên mạng này.", "js.net_ton": "Mạng TON: Toncoin hoặc USDT. Bạn có thể ghi mong muốn vào phần bình luận.", "js.net_usdt": "Chỉ mạng TRC-20 (Tron). Mạng khác không dùng được.", "js.next_track": "Bài tiếp", "js.paused": "Đã tạm dừng", "js.playing": "Đang phát", "js.podoo_is_out": "PoDoo đã ra mắt: điện thoại hay máy tính bảng thành điều khiển cho PC", "js.pody_the_cloud_pet": "Mây PoDy: vuốt ve và trò chuyện cùng nó", "js.previous_track": "Bài trước", "js.privacy": "Quyền riêng tư", "js.soon": "Sắp có", "js.sound_off": "Đã tắt tiếng", "js.sound_on": "Đã bật tiếng", "js.support": "Ủng hộ", "js.thank_you_here_s": "Cảm ơn! Đây là trang ủng hộ", "js.thanks_for_stopping_by": "Cảm ơn bạn đã ghé. Bao nhiêu cũng quý", "js.that_tickles": "Nhột quá!", "js.the_address_is_coming": "Địa chỉ sẽ có sớm", "js.the_download_podee_button": "Nút «Tải PoDee» có ở trang chủ và trang PoDee", "js.the_form_will_work": "Biểu mẫu sắp hoạt động", "js.track_1": "Đường đêm", "js.track_2": "Đèn phố", "js.track_3": "Bình minh", "js.typed_text": "Đã gõ: {text}", "js.unmute_pody": "Bật tiếng PoDy", "js.version_line": "Phiên bản {v} cho Windows {bits}-bit · <a href=\"{link}\">cần bản {other}-bit?<\/a>", "js.volume_n": "Âm lượng {n}%", "js.write_to_pody": "Viết cho PoDy…", "js.guides": "Hướng dẫn", "js.fixes": "Sửa lỗi", "js.report": "Báo lỗi", "js.download": "Tải về", "js.menu": "Menu", "js.notch": "PoDee: hòn đảo trên đầu màn hình", "js.theme": "Giao diện sáng hoặc tối"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=f0aa30ad"></script>
+<script src="../site.js?v=a28821c3"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>
