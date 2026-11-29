@@ -361,14 +361,15 @@ if (isl && $("feats")) {
   });
   $("feats").addEventListener("pointerleave", (e) => e.pointerType === "mouse" && open("home"));
 }
-// ---- island, dock, widgets: each switch shows or hides its part of the picture ----
+// ---- island, dock, widgets: each switch sends its part of the real desktop away or brings it back ----
 const mods = $("mods");
 if (mods) {
-  const parts = ["island", "dock", "widgets"];
+  const parts = ["island", "dock", "widgets"], note = $("mods-note");
   const show = () => {
     const on = parts.map((p) => $("mod-" + p).getAttribute("aria-pressed") === "true");
-    parts.forEach((p, i) => (mods.querySelector(`[data-part="${p}"]`).hidden = !on[i]));
-    $("mods-note").textContent = $("mods-note").dataset["n" + on.map(Number).join("")];
+    parts.forEach((p, i) => (mods.dataset[p] = on[i] ? "1" : "0"));
+    note.textContent = note.dataset["n" + on.map(Number).join("")];
+    note.classList.remove("swap"); void note.offsetWidth; note.classList.add("swap");
   };
   parts.forEach((p) => {
     $("mod-" + p).onclick = (e) => {
@@ -376,7 +377,6 @@ if (mods) {
       show();
     };
   });
-  show();
 }
 // the tab icons on the island itself open their tab, like in the app
 document.querySelectorAll(".isl-tabs span[data-t]").forEach((t) => {
@@ -453,3 +453,91 @@ document.querySelectorAll("[data-gplay]").forEach((el) => {
     el.classList.add("soon");
   }
 });
+
+// «Темы» and the wallpapers. A picker (.pick): its light slides to the picked button. Themes: a theme in the row
+// under the screen, its look on the screen, each theme keeping the look last picked in it. Wallpapers: the row
+// filters the gallery (the shown cards rise in one after another), a pair's sun and moon swap the picture and
+// what the download gets.
+(() => {
+  document.documentElement.classList.add("js");
+  const slide = (pick) => {
+    const on = pick.querySelector('[aria-selected="true"]'), thumb = pick.querySelector(".pick-thumb");
+    if (!on || !thumb) return;
+    thumb.style.transform = `translateX(${on.offsetLeft}px) scaleX(${on.offsetWidth / 100})`;
+  };
+  const picks = [...document.querySelectorAll(".pick")];
+  const pickOne = (pick, btn) => {
+    pick.querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", String(b === btn)));
+    slide(pick);
+    const l = btn.offsetLeft - pick.clientWidth / 2 + btn.offsetWidth / 2;
+    pick.scrollTo({ left: l, behavior: "smooth" });
+  };
+  // one row always: if it does not fit, the buttons get tighter, then smaller
+  const fit = (pick) => {
+    pick.classList.remove("t1", "t2");
+    if (pick.scrollWidth > pick.clientWidth) pick.classList.add("t1");
+    if (pick.scrollWidth > pick.clientWidth) pick.classList.add("t2");
+  };
+  const settle = () => picks.forEach((p) => { fit(p); slide(p); });
+  settle();
+  document.fonts?.ready.then(() => { settle(); requestAnimationFrame(() => picks.forEach((p) => p.classList.add("ready"))); });
+  addEventListener("resize", settle);
+
+  const box = document.getElementById("themes");
+  if (box) {
+    const pick = box.querySelector(".pick");
+    const show = (d) => box.querySelectorAll(".th-screen img").forEach((i) => i.classList.toggle("on", i.dataset.d === d));
+    pick.querySelectorAll("button").forEach((tab) =>
+      tab.addEventListener("click", () => {
+        const th = tab.dataset.th;
+        pickOne(pick, tab);
+        box.querySelectorAll(".th-look, .th-cap").forEach((e) => (e.hidden = e.dataset.for !== th));
+        const look = box.querySelector(`.th-look[data-for="${th}"]`);
+        show(look ? look.querySelector('[aria-pressed="true"]').dataset.d : th);
+      }),
+    );
+    box.querySelectorAll(".th-look button").forEach((b) =>
+      b.addEventListener("click", () => {
+        b.parentElement.querySelectorAll("button").forEach((o) => o.setAttribute("aria-pressed", String(o === b)));
+        show(b.dataset.d);
+      }),
+    );
+    // once, as it scrolls in
+    const screen = box.querySelector(".th-screen");
+    if ("IntersectionObserver" in window && screen.getBoundingClientRect().top > innerHeight) {
+      screen.classList.add("away");
+      const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { screen.classList.remove("away"); io.disconnect(); } }, { threshold: 0.25 });
+      io.observe(screen);
+    }
+  }
+
+  const walls = document.getElementById("walls");
+  if (walls) {
+    const pick = walls.querySelector(".pick");
+    const cards = [...walls.querySelectorAll(".wc")];
+    pick.querySelectorAll("button").forEach((b) =>
+      b.addEventListener("click", () => {
+        pickOne(pick, b);
+        let n = 0;
+        cards.forEach((c) => {
+          const on = c.dataset.g === b.dataset.g;
+          c.hidden = !on;
+          c.classList.remove("wc-in");
+          if (on) { void c.offsetWidth; c.style.setProperty("--i", String(n++)); c.classList.add("wc-in"); }
+        });
+      }),
+    );
+    walls.querySelectorAll(".wc-tone button").forEach((btn, k) =>
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".wc"), dark = btn === btn.parentElement.lastElementChild;
+        btn.parentElement.querySelectorAll("button").forEach((o) => o.setAttribute("aria-pressed", String(o === btn)));
+        const [l, d] = card.querySelectorAll(".wc-pic img");
+        l.classList.toggle("on", !dark);
+        d.classList.toggle("on", dark);
+        const a = card.querySelector(".wc-get");
+        a.href = dark ? card.dataset.dk : card.dataset.l;
+        a.download = a.download.replace(/(-dark)?\.jpg$/, dark ? "-dark.jpg" : ".jpg");
+      }),
+    );
+  }
+})();

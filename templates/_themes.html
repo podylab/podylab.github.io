@@ -1,0 +1,57 @@
+<section id="themes">
+    <h2>{{th.title}}</h2>
+    <p class="sub">{{th.sub}}</p>
+    <div class="th">
+      <figure class="th-screen">
+        <img class="on" data-d="pody-light" src="{{up}}media/themes/pody-light-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_pody}}" />
+        <img data-d="pody-dark" src="{{up}}media/themes/pody-dark-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_pody}}" loading="lazy" />
+        <img data-d="pixel-light" src="{{up}}media/themes/pixel-light-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_pixel}}" loading="lazy" />
+        <img data-d="pixel-dark" src="{{up}}media/themes/pixel-dark-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_pixel}}" loading="lazy" />
+        <img data-d="dots-light" src="{{up}}media/themes/dots-light-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_dots}}" loading="lazy" />
+        <img data-d="dots-dark" src="{{up}}media/themes/dots-dark-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_dots}}" loading="lazy" />
+        <img data-d="analog-light" src="{{up}}media/themes/analog-light-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_analog}}" loading="lazy" />
+        <img data-d="analog-dark" src="{{up}}media/themes/analog-dark-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_analog}}" loading="lazy" />
+        <img data-d="retro-blue" src="{{up}}media/themes/retro-blue-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_retro}}" loading="lazy" />
+        <img data-d="retro-olive" src="{{up}}media/themes/retro-olive-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_retro}}" loading="lazy" />
+        <img data-d="retro-silver" src="{{up}}media/themes/retro-silver-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_retro}}" loading="lazy" />
+        <img data-d="retro-dark" src="{{up}}media/themes/retro-dark-{{th.img}}.webp" width="1600" height="900" alt="{{th.alt_retro}}" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' colours and its dark -->
+        <div class="th-look" data-for="pody">
+          <button type="button" data-d="pody-light" aria-pressed="true" aria-label="{{th.light}}" title="{{th.light}}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="{{th.dark}}" title="{{th.dark}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="pixel" hidden>
+          <button type="button" data-d="pixel-light" aria-pressed="true" aria-label="{{th.light}}" title="{{th.light}}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pixel-dark" aria-pressed="false" aria-label="{{th.dark}}" title="{{th.dark}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="dots" hidden>
+          <button type="button" data-d="dots-light" aria-pressed="true" aria-label="{{th.light}}" title="{{th.light}}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="dots-dark" aria-pressed="false" aria-label="{{th.dark}}" title="{{th.dark}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="analog" hidden>
+          <button type="button" data-d="analog-light" aria-pressed="true" aria-label="{{th.light}}" title="{{th.light}}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="analog-dark" aria-pressed="false" aria-label="{{th.dark}}" title="{{th.dark}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="retro" hidden>
+          <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="{{th.blue}}" title="{{th.blue}}"><i></i></button>
+          <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="{{th.olive}}" title="{{th.olive}}"><i></i></button>
+          <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="{{th.silver}}" title="{{th.silver}}"><i></i></button>
+          <button type="button" data-d="retro-dark" aria-pressed="false" aria-label="{{th.dark}}" title="{{th.dark}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+      </figure>
+      <!-- the themes, one row like a taskbar under the screen -->
+      <div class="pick th-pick" role="tablist" aria-label="{{th.title}}">
+        <span class="pick-thumb" aria-hidden="true"></span>
+        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
+        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">{{th.dots}}</button>
+        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
+        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
+      </div>
+      <p class="th-cap" data-for="pody">{{th.cap_pody}}</p>
+      <p class="th-cap" data-for="pixel" hidden>{{th.cap_pixel}}</p>
+      <p class="th-cap" data-for="dots" hidden>{{th.cap_dots}}</p>
+      <p class="th-cap" data-for="analog" hidden>{{th.cap_analog}}</p>
+      <p class="th-cap" data-for="retro" hidden>{{th.cap_retro}}</p>
+    </div>
+  </section>

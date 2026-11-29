@@ -10,7 +10,7 @@
 <link rel="icon" href="../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=03a85e37" />
+<link rel="stylesheet" href="../style.css?v=a14414d7" />
 <link rel="alternate" hreflang="ru" href="https://podylab.github.io/podee.html" />
 <link rel="alternate" hreflang="en" href="https://podylab.github.io/en/podee.html" />
 <link rel="alternate" hreflang="es" href="https://podylab.github.io/es/podee.html" />
@@ -198,41 +198,86 @@
     </div>
   </section>
 
-  <section>
+  <section id="themes">
+    <h2>Temalar</h2>
+    <p class="sub">Beş tema, çoğunun birden fazla görünümü var. Ada, görev çubuğu ve widget’lar birlikte değişir</p>
+    <div class="th">
+      <figure class="th-screen">
+        <img class="on" data-d="pody-light" src="../media/themes/pody-light-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü PoDy" />
+        <img data-d="pody-dark" src="../media/themes/pody-dark-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü PoDy" loading="lazy" />
+        <img data-d="pixel-light" src="../media/themes/pixel-light-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü Minecraft" loading="lazy" />
+        <img data-d="pixel-dark" src="../media/themes/pixel-dark-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü Minecraft" loading="lazy" />
+        <img data-d="dots-light" src="../media/themes/dots-light-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü Yörünge" loading="lazy" />
+        <img data-d="dots-dark" src="../media/themes/dots-dark-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü Yörünge" loading="lazy" />
+        <img data-d="analog-light" src="../media/themes/analog-light-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü AnalogOS" loading="lazy" />
+        <img data-d="analog-dark" src="../media/themes/analog-dark-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü AnalogOS" loading="lazy" />
+        <img data-d="retro-blue" src="../media/themes/retro-blue-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü RetroOS" loading="lazy" />
+        <img data-d="retro-olive" src="../media/themes/retro-olive-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü RetroOS" loading="lazy" />
+        <img data-d="retro-silver" src="../media/themes/retro-silver-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü RetroOS" loading="lazy" />
+        <img data-d="retro-dark" src="../media/themes/retro-dark-en.webp" width="1600" height="900" alt="Temada PoDee olan bir masaüstü RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' colours and its dark -->
+        <div class="th-look" data-for="pody">
+          <button type="button" data-d="pody-light" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="pixel" hidden>
+          <button type="button" data-d="pixel-light" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pixel-dark" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="dots" hidden>
+          <button type="button" data-d="dots-light" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="dots-dark" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="analog" hidden>
+          <button type="button" data-d="analog-light" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="analog-dark" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="retro" hidden>
+          <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="Mavi" title="Mavi"><i></i></button>
+          <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="Zeytin" title="Zeytin"><i></i></button>
+          <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="Gümüş" title="Gümüş"><i></i></button>
+          <button type="button" data-d="retro-dark" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+      </figure>
+      <!-- the themes, one row like a taskbar under the screen -->
+      <div class="pick th-pick" role="tablist" aria-label="Temalar">
+        <span class="pick-thumb" aria-hidden="true"></span>
+        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
+        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">Yörünge</button>
+        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
+        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
+      </div>
+      <p class="th-cap" data-for="pody">PoDee’nin kendi teması: açıkta bulut PoDy, koyuda kedi Barsik</p>
+      <p class="th-cap" data-for="pixel" hidden>Obsidyen bir ada, piksel widget’lar ve görev çubuğu</p>
+      <p class="th-cap" data-for="dots" hidden>Her şey noktalardan, bir skor tabelası gibi</p>
+      <p class="th-cap" data-for="analog" hidden>Üstte menü çubuğu, altta dock, buzlu cam</p>
+      <p class="th-cap" data-for="retro" hidden>Görev çubuğu, yeşil Başlat düğmesi ve o zamanın pencereleri</p>
+    </div>
+  </section>
+
+
+  <section id="build">
     <h2>Masaüstünü kendin kur</h2>
     <p class="sub">Ada, dock ve widget’lar ayrı ayrı açılır. Yalnızca ihtiyacın olanı tut.</p>
-    <div class="mods-pick" role="group" aria-label="Ne açılsın">
-      <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i></i>Ada</button>
-      <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i></i>Dock</button>
-      <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i></i>Widget’lar</button>
-    </div>
-    <div class="desk tall mods" id="mods" aria-hidden="true">
-      <div class="screen">
-        <div data-part="widgets" class="d-widgets">
-          <div><div class="temp">+12°</div><div class="mut">Bulutlu, yağmur yok</div></div>
-          <div><b>Bugünün işleri</b><ul><li class="done">Ayşe’ye cevap yaz</li><li>Kedi maması al</li><li>15:00’te görüşme</li></ul></div>
-        </div>
-        <div data-part="island">
-          <div class="isl-cloud"><i></i><i></i><i></i><i></i><b data-clock>14:32</b></div>
-          <i class="d-pody char" data-c="auto"></i>
-        </div>
-        <div data-part="dock" class="d-dock">
-          <span class="run" data-name="Dosya Gezgini"><svg viewBox="0 0 40 40"><path d="M4 11a3 3 0 0 1 3-3h8.5l3 3H33a3 3 0 0 1 3 3v2H4z" fill="#e9a823"/><path d="M4 15h32v15a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" fill="#ffcf4d"/><rect x="11" y="23" width="18" height="10" rx="1.5" fill="#2f7fd8"/></svg></span>
-          <span class="run round" data-name="Tarayıcı" style="background:radial-gradient(circle at 30% 25%,#7ff0c9,#1fa8c9 55%,#1a5fc4)"><svg viewBox="0 0 40 40"><path d="M9 25c2-9 13-13 20-8-6-1-11 3-11 9 0 3 2 5 5 6-7 1-13-1-14-7z" fill="#fff" opacity=".92"/></svg></span>
-          <span class="run round" data-name="Mesajlaşma" style="background:linear-gradient(160deg,#4cc3f5,#1e88d0)"><svg viewBox="0 0 40 40"><path d="M9 19.5l20-8-3.5 17-6-4.5-3 3-.5-5.2 8.5-7.3-10.5 6.3z" fill="#fff"/></svg></span>
-          <span data-name="Müzik" style="background:linear-gradient(160deg,#ff7d97,#e0355f)"><svg viewBox="0 0 40 40"><path d="M16 27.5V12l13-3v15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="13" cy="27.5" r="3.6" fill="#fff"/><circle cx="26" cy="24.5" r="3.6" fill="#fff"/></svg></span>
-          <span data-name="Posta" style="background:linear-gradient(160deg,#5b9bff,#2b62d1)"><svg viewBox="0 0 40 40"><rect x="9" y="12" width="22" height="16" rx="2.5" fill="#fff"/><path d="M10 13.5l10 8 10-8" fill="none" stroke="#2b62d1" stroke-width="2"/></svg></span>
-          <span data-name="Notlar" style="background:linear-gradient(160deg,#ffe07a,#f5b82e)"><svg viewBox="0 0 40 40"><path d="M12 14h16M12 20h16M12 26h10" stroke="#5b4300" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-          <b class="sep"></b>
-          <span class="run" data-name="Terminal" style="background:linear-gradient(160deg,#3a4247,#1d2225)"><svg viewBox="0 0 40 40"><path d="M11 14l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 27h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-          <span data-name="Fotoğraflar" style="background:linear-gradient(180deg,#8fd4ff,#d9f1ff)"><svg viewBox="0 0 40 40"><circle cx="27" cy="13" r="3.5" fill="#ffc53d"/><path d="M5 31l10-12 7 8 4-4 9 8z" fill="#3aa57a"/></svg></span>
-          <span class="run" data-name="Ayarlar" style="background:linear-gradient(160deg,#a5b1b8,#6c7a82)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="8.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="3.3 2.3"/><circle cx="20" cy="20" r="6" fill="none" stroke="#fff" stroke-width="2.6"/></svg></span>
-
-        </div>
-        <div class="d-taskbar"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="th">
+      <div class="ms-screen" id="mods" data-island="1" data-dock="1" data-widgets="1">
+        <img class="ms-full" src="../media/mods/en/wall.webp" width="1600" height="900" alt="PoDee’li bir masaüstü: ada, görev çubuğu ve widget’lar" loading="lazy" />
+        <img class="ms-win" src="../media/mods/winbar.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.708%;top:4.907%;width:19.271%;--i:0" src="../media/mods/en/w-clock.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:80.625%;top:4.907%;width:16.562%;--i:1" src="../media/mods/en/w-weather.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.5%;top:77.5%;width:21.458%;--i:2" src="../media/mods/en/w-music.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-dock" src="../media/mods/en/dock.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-isl" src="../media/mods/en/island.webp" alt="" loading="lazy" />
       </div>
+      <div class="pick ms-pick" role="group" aria-label="Ne açılsın">
+        <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i aria-hidden="true"></i>Ada</button>
+        <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i aria-hidden="true"></i>Dock</button>
+        <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i aria-hidden="true"></i>Widget’lar</button>
+      </div>
+      <p class="th-cap ms-note" id="mods-note" aria-live="polite" data-n111="Hepsi birden: üstte ada, altta dock, yanda widget’lar." data-n110="Ada ve dock, masaüstü boş." data-n101="Ada ve widget’lar, altta alışılmış görev çubuğu." data-n011="Ada yok: yalnızca dock ve widget’lar." data-n100="Yalnızca ada. Gerisi alışılmış Windows." data-n010="Yalnızca dock, pencere önizlemeleriyle." data-n001="Masaüstünde yalnızca widget’lar." data-n000="Her şey kapalı: alışılmış Windows. Başlamak için bir şey aç.">Hepsi birden: üstte ada, altta dock, yanda widget’lar.</p>
     </div>
-    <p class="mods-note" id="mods-note" data-n111="Hepsi birden: üstte ada, altta dock, yanda widget’lar." data-n110="Ada ve dock, masaüstü boş." data-n101="Ada ve widget’lar, altta alışılmış görev çubuğu." data-n011="Ada yok: yalnızca dock ve widget’lar." data-n100="Yalnızca ada. Gerisi alışılmış Windows." data-n010="Yalnızca dock, pencere önizlemeleriyle." data-n001="Masaüstünde yalnızca widget’lar." data-n000="Her şey kapalı: alışılmış Windows. Başlamak için bir şey aç.">Hepsi birden: üstte ada, altta dock, yanda widget’lar.</p>
+
   </section>
 
   <section>
@@ -325,18 +370,18 @@
 
 
   <section id="new">
-    <h2>New in 1.10</h2>
+    <h2>1.10’da yeni</h2>
     <p class="sub">Son sürümde gelenler. PoDee kendini günceller.</p>
     <div class="grid g3 news">
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17.5h19v3h-19zM4 19h3"/><path d="M12 4.5a5 5 0 0 1 5 5H7a5 5 0 0 1 5-5z"/></svg></div><h3>RetroOS theme</h3><p>A taskbar in the spirit of the early 2000s: a blue bar, a green “start”, a corner with the clock. Three color schemes and a dark variant.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v10h-17zM6.5 10.5h1M9.5 10.5h1M12.5 10.5h1M15.5 10.5h1M8 14.5h8"/></svg></div><h3>Your own hotkeys</h3><p>Change or turn off any shortcut, or all of them with one switch.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5h9v7h-9zM12.5 9.5h9v7h-9zM5 15.5h4M15 19.5h4"/></svg></div><h3>The island on every monitor</h3><p>Tick the screens in Settings, and each gets the full island. To-dos, the shelf, the clipboard, the timer and the chat are shared by every copy.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c3-2 5 2 8 0s5-2 8 0M4 12c3-2 5 2 8 0s5-2 8 0M4 18c3-2 5 2 8 0s5-2 8 0"/></svg></div><h3>Glass that bends</h3><p>In AnalogOS, Start and menus bend what's under them, windows too. Edges, fluted, waves or a magnifier.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17v2.5h-17zM6 19.5h12a1.5 1.5 0 0 0 1.5-1.5v-1.5h-15V18A1.5 1.5 0 0 0 6 19.5z"/></svg></div><h3>AnalogOS theme</h3><p>A menu bar on top, liquid glass below, big icons and new wallpapers. Light and dark.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 4.5 3.5 11l6 2 2 6.5z"/></svg></div><h3>Writes in messengers</h3><p>«Text Pete on Telegram»: the assistant finds the chat and sends once you press Send.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"/></svg></div><h3>Player with lyrics</h3><p>The cover, time, buttons and the song's words under them. The words hide and show with one button.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><h3>The «Orbit» theme</h3><p>In 1.8 the island, taskbar, widgets and even Settings are made of dots: a typeface of its own with Cyrillic, one accent colour, dark and light.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v8M7.2 6.3a7.5 7.5 0 1 0 9.6 0"/></svg></div><h3>Power screen</h3><p>In «Orbit» shut down, sleep and restart are picked on the whole screen in big letters, with the arrows or the mouse.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17.5h19v3h-19zM4 19h3"/><path d="M12 4.5a5 5 0 0 1 5 5H7a5 5 0 0 1 5-5z"/></svg></div><h3>RetroOS teması</h3><p>2000’lerin başı havasında bir görev çubuğu: mavi bir çubuk, yeşil bir “başlat”, saatli bir köşe. Üç renk şeması ve koyu bir seçenek.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v10h-17zM6.5 10.5h1M9.5 10.5h1M12.5 10.5h1M15.5 10.5h1M8 14.5h8"/></svg></div><h3>Kendi kısayollarınız</h3><p>Herhangi bir kısayolu değiştirin ya da kapatın, ya da hepsini tek anahtarla.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5h9v7h-9zM12.5 9.5h9v7h-9zM5 15.5h4M15 19.5h4"/></svg></div><h3>Her monitörde ada</h3><p>Ayarlar’da ekranları işaretleyin, her biri tam adayı alır. Yapılacaklar, raf, pano, zamanlayıcı ve sohbet tüm kopyalarda ortaktır.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c3-2 5 2 8 0s5-2 8 0M4 12c3-2 5 2 8 0s5-2 8 0M4 18c3-2 5 2 8 0s5-2 8 0"/></svg></div><h3>Bükülen cam</h3><p>AnalogOS’ta Başlat ve menüler altlarındakini büker, pencereleri de. Kenarlar, oluklu, dalgalar ya da büyüteç.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17v2.5h-17zM6 19.5h12a1.5 1.5 0 0 0 1.5-1.5v-1.5h-15V18A1.5 1.5 0 0 0 6 19.5z"/></svg></div><h3>AnalogOS teması</h3><p>Üstte menü çubuğu, altta sıvı cam, büyük simgeler ve yeni duvar kağıtları. Açık ve koyu.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 4.5 3.5 11l6 2 2 6.5z"/></svg></div><h3>Mesajlaşma uygulamalarında yazar</h3><p>“Telegram’da Ahmet’e yaz”: asistan sohbeti bulur ve siz Gönder’e basınca gönderir.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"/></svg></div><h3>Şarkı sözlü çalar</h3><p>Kapak, süre, düğmeler ve altlarında şarkının sözleri. Sözler tek düğmeyle gizlenir ve gösterilir.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><h3>“Yörünge” teması</h3><p>1.8’de ada, görev çubuğu, widget’lar ve hatta Ayarlar noktalardan oluşur: Kiril harfli kendi yazı tipi, tek vurgu rengi, koyu ve açık.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v8M7.2 6.3a7.5 7.5 0 1 0 9.6 0"/></svg></div><h3>Kapatma ekranı</h3><p>“Yörünge”de kapatma, uyku ve yeniden başlatma tüm ekranda büyük harflerle, ok tuşları ya da fareyle seçilir.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2.5h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="12.5" r="3.5"/></svg></div><h3>Ekran görüntüsü</h3><p>1.7'de PrtSc veya kendi tuşunuzla tüm ekranlar donar: bir bölüm seçin, işaretleyin ve iletin. Hiçbir şey yüklenmez.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></div><h3>Ada istediğiniz yerde</h3><p>1.6.2'de ada solda, ortada, sağda ya da üst kenarın herhangi bir yerinde durur. Görev çubuğuna da «Akış» görünümü geldi.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h10a1.5 1.5 0 0 1 1.5 1.5v6.5a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 3 12.5V6a1.5 1.5 0 0 1 1.5-1.5zM9.5 14v3M6.5 17h6M19 8h2v9h-5"/></svg></div><h3>İkinci monitör</h3><p>1.6.1'de widget'lar ve ada her ekrana gelir. Ayrıca şarkı sözü widget'ı, koyu cam ve tek dosyada tüm ayarlar.</p></div>
@@ -443,45 +488,102 @@
 
   <section id="walls">
     <h2>Ücretsiz duvar kâğıtları</h2>
-    <p class="sub">PoDee için kodla çizildi: ekranın üstü adaya boş kalır. Her biri 3840×2160.</p>
-    <div class="walls">
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/mint-small.jpg)" aria-hidden="true"><div class="sh notch light"><b data-clock>14:32</b></div><i class="ch char cloud" data-c="cloud" data-t="light"></i></div>
-        <figcaption><span><b>Nane</b>Klasik · cam · PoDy</span><a class="btn ghost" href="../media/wallpapers/mint.jpg" download="PoDee-mint.jpg">İndir</a></figcaption>
+    <p class="sub">PoDee temalarının duvar kağıtları ve site için çizilenler. Hepsi tam boyutta, çoğu açık ve koyu</p>
+    <div class="pick wall-pick" role="tablist" aria-label="Ücretsiz duvar kâğıtları">
+      <span class="pick-thumb" aria-hidden="true"></span>
+      <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
+      <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">Yörünge</button>
+      <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
+      <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
+    </div>
+    <div class="wgrid">
+      <figure class="wc" data-g="pody" hidden data-l="../media/wallpapers/podee/pody-clouds-light.jpg" data-dk="../media/wallpapers/podee/pody-clouds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/pody-clouds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/pody-clouds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Bulutlar</b><a class="wc-get" href="../media/wallpapers/podee/pody-clouds-light.jpg" download="PoDee-pody-clouds.jpg" aria-label="İndir Bulutlar" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/night-small.jpg)" aria-hidden="true"><div class="sh notch"><b data-clock>14:32</b></div><i class="ch char cat" data-c="cat" data-t="dark"></i></div>
-        <figcaption><span><b>Gece</b>Klasik · Barsik</span><a class="btn ghost" href="../media/wallpapers/night.jpg" download="PoDee-night.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-hills-light.jpg" data-dk="../media/wallpapers/podee/analog-hills-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-hills-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-hills-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Tepeler</b><a class="wc-get" href="../media/wallpapers/podee/analog-hills-light.jpg" download="PoDee-analog-hills.jpg" aria-label="İndir Tepeler" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/sand-small.jpg)" aria-hidden="true"><div class="sh capsule wide"><b data-clock>14:32</b><i class="char cat in" data-c="cat" data-t="inside"></i></div></div>
-        <figcaption><span><b>Kum</b>Kapsül · Barsik adanın içinde</span><a class="btn ghost" href="../media/wallpapers/sand.jpg" download="PoDee-sand.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-folds-light.jpg" data-dk="../media/wallpapers/podee/analog-folds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-folds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-folds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Kıvrımlar</b><a class="wc-get" href="../media/wallpapers/podee/analog-folds-light.jpg" download="PoDee-analog-folds.jpg" aria-label="İndir Kıvrımlar" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/peach-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dot" data-c="dot" data-t="dark"></i></div>
-        <figcaption><span><b>Şeftali</b>Kapsül · Nokta</span><a class="btn ghost" href="../media/wallpapers/peach.jpg" download="PoDee-peach.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-layers-light.jpg" data-dk="../media/wallpapers/podee/analog-layers-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-layers-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-layers-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Katmanlar</b><a class="wc-get" href="../media/wallpapers/podee/analog-layers-light.jpg" download="PoDee-analog-layers.jpg" aria-label="İndir Katmanlar" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/sky-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dotb" data-c="dotb" data-t="dark"></i></div>
-        <figcaption><span><b>Gökyüzü</b>Kapsül · Vurgulu nokta</span><a class="btn ghost" href="../media/wallpapers/sky.jpg" download="PoDee-sky.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-wave-light.jpg" data-dk="../media/wallpapers/podee/analog-wave-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-wave-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-wave-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Dalga</b><a class="wc-get" href="../media/wallpapers/podee/analog-wave-light.jpg" download="PoDee-analog-wave.jpg" aria-label="İndir Dalga" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/lavender-small.jpg)" aria-hidden="true"><div class="sh cloud light"><b data-clock>14:32</b></div><i class="ch char blob" data-c="blob" data-t="light"></i></div>
-        <figcaption><span><b>Lavanta</b>Bulut · Leke</span><a class="btn ghost" href="../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-dunes-light.jpg" data-dk="../media/wallpapers/podee/analog-dunes-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-dunes-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-dunes-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Kumullar</b><a class="wc-get" href="../media/wallpapers/podee/analog-dunes-light.jpg" download="PoDee-analog-dunes.jpg" aria-label="İndir Kumullar" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/end-small.jpg)" aria-hidden="true"><div class="sh notch pixel obsidian"><b data-clock>14:32</b></div><i class="ch char shade" data-c="shade" data-t="dark"></i></div>
-        <figcaption><span><b>End</b>Pikseller, obsidyen · Enderman</span><a class="btn ghost" href="../media/wallpapers/end.jpg" download="PoDee-end.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-fan-light.jpg" data-dk="../media/wallpapers/podee/analog-fan-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-fan-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-fan-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Yelpaze</b><a class="wc-get" href="../media/wallpapers/podee/analog-fan-light.jpg" download="PoDee-analog-fan.jpg" aria-label="İndir Yelpaze" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/snow-small.jpg)" aria-hidden="true"><div class="sh notch pixel snow"><b data-clock>14:32</b></div><i class="ch char ghast" data-c="ghast" data-t="light"></i></div>
-        <figcaption><span><b>Kar</b>Pikseller, kar · Ghast</span><a class="btn ghost" href="../media/wallpapers/snow.jpg" download="PoDee-snow.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../media/wallpapers/podee/dots-planet-light.jpg" data-dk="../media/wallpapers/podee/dots-planet-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/dots-planet-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/dots-planet-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Gezegen</b><a class="wc-get" href="../media/wallpapers/podee/dots-planet-light.jpg" download="PoDee-dots-planet.jpg" aria-label="İndir Gezegen" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/moss-small.jpg)" aria-hidden="true"><div class="sh notch pixel"><b data-clock>14:32</b></div><i class="ch char square" data-c="square" data-t="dark"></i></div>
-        <figcaption><span><b>Yosun</b>Pikseller, taş · Kare</span><a class="btn ghost" href="../media/wallpapers/moss.jpg" download="PoDee-moss.jpg">İndir</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../media/wallpapers/podee/dots-eclipse-light.jpg" data-dk="../media/wallpapers/podee/dots-eclipse-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/dots-eclipse-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/dots-eclipse-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Açık" title="Açık"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Koyu" title="Koyu"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Tutulma</b><a class="wc-get" href="../media/wallpapers/podee/dots-eclipse-light.jpg" download="PoDee-dots-eclipse.jpg" aria-label="İndir Tutulma" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/mc-aurora-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Kutup ışıkları</b><a class="wc-get" href="../media/wallpapers/podee/mc-aurora.jpg" download="PoDee-mc-aurora.jpg" aria-label="İndir Kutup ışıkları" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/mc-house-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Ev</b><a class="wc-get" href="../media/wallpapers/podee/mc-house.jpg" download="PoDee-mc-house.jpg" aria-label="İndir Ev" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/mc-lighthouse-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Deniz feneri</b><a class="wc-get" href="../media/wallpapers/podee/mc-lighthouse.jpg" download="PoDee-mc-lighthouse.jpg" aria-label="İndir Deniz feneri" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/mint-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Nane</b><a class="wc-get" href="../media/wallpapers/mint.jpg" download="PoDee-mint.jpg" aria-label="İndir Nane" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/sky-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Gökyüzü</b><a class="wc-get" href="../media/wallpapers/sky.jpg" download="PoDee-sky.jpg" aria-label="İndir Gökyüzü" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/peach-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Şeftali</b><a class="wc-get" href="../media/wallpapers/peach.jpg" download="PoDee-peach.jpg" aria-label="İndir Şeftali" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/lavender-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Lavanta</b><a class="wc-get" href="../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg" aria-label="İndir Lavanta" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/night-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Gece</b><a class="wc-get" href="../media/wallpapers/night.jpg" download="PoDee-night.jpg" aria-label="İndir Gece" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/sand-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Kum</b><a class="wc-get" href="../media/wallpapers/sand.jpg" download="PoDee-sand.jpg" aria-label="İndir Kum" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/end-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>End</b><a class="wc-get" href="../media/wallpapers/end.jpg" download="PoDee-end.jpg" aria-label="İndir End" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/snow-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Kar</b><a class="wc-get" href="../media/wallpapers/snow.jpg" download="PoDee-snow.jpg" aria-label="İndir Kar" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/moss-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Yosun</b><a class="wc-get" href="../media/wallpapers/moss.jpg" download="PoDee-moss.jpg" aria-label="İndir Yosun" title="İndir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
     </div>
+    <p class="wcredit">Bulut fotoğrafı: Lance Vanlewen, CC BY-SA 4.0</p>
   </section>
 
 
@@ -503,7 +605,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "PoDy’ye bir mesaj", "js.about_podoo": "PoDoo hakkında", "js.all_podee_versions": "Tüm PoDee sürümleri", "js.back_to_top": "Başa dön", "js.click": "Tık", "js.close": "Kapat", "js.copied": "Kopyalandı", "js.copy_address": "Adresi kopyala", "js.couldn_t_copy_select": "Kopyalanamadı, adresi seç", "js.download_podee_and_i": "PoDee’yi indir, ekranının üstüne taşınayım", "js.downloads.few": "indirme", "js.downloads.many": "indirme", "js.downloads.one": "indirme", "js.downloads.other": "indirme", "js.good_even_better_when": "İyiyim. Okşanınca daha da iyi", "js.hi_glad_you_came": "Merhaba! Gelmene sevindim", "js.hi_i_m_pody": "Merhaba, ben PoDy. Beni okşayabilirsin", "js.i_like_you_too": "Ben de seni sevdim", "js.i_live_at_the": "Ekranının üstünde yaşıyorum, müziği ve saati gösteriyorum. Benimle konuşabilirsin de", "js.i_m_dizzy": "Başım döndü…", "js.i_only_know_a": "Henüz az kelime biliyorum. Neler yapabildiğimi sor", "js.if_podee_helps_you": "PoDee işine yarıyorsa projeye destek olabilirsin", "js.improve_together": "Birlikte geliştirelim", "js.language": "Site dili", "js.learn_more": "Daha fazla", "js.made_with_pody_the": "Bulut PoDy ile yapıldı", "js.message": "mesaj", "js.mute_pody": "PoDy’nin sesini kapat", "js.net_bnb": "BNB Smart Chain (BEP-20): bu ağda BNB veya USDT.", "js.net_btc": "Bitcoin ağı.", "js.net_doge": "Dogecoin ağı.", "js.net_eth": "Ethereum ağı (ERC-20): bu ağda ETH veya USDT.", "js.net_ton": "TON ağı: Toncoin veya USDT. Açıklamaya bir dilek yazabilirsin.", "js.net_usdt": "Yalnızca TRC-20 ağı (Tron). Diğer ağlar olmaz.", "js.next_track": "Sonraki parça", "js.paused": "Duraklatıldı", "js.playing": "Çalıyor", "js.podoo_is_out": "PoDoo çıktı: bir telefon ya da tablet bilgisayarının kumandası olur", "js.pody_the_cloud_pet": "Bulut PoDy: okşa ve onunla konuş", "js.previous_track": "Önceki parça", "js.privacy": "Gizlilik", "js.soon": "Yakında", "js.sound_off": "Ses kapalı", "js.sound_on": "Ses açık", "js.support": "Destek ol", "js.thank_you_here_s": "Teşekkürler! İşte destek sayfası", "js.thanks_for_stopping_by": "Uğradığın için teşekkürler. Her tutar işe yarar", "js.that_tickles": "Gıdıklanıyorum!", "js.the_address_is_coming": "Adres yakında burada", "js.the_download_podee_button": "«PoDee’yi indir» düğmesi ana sayfada ve PoDee sayfasında", "js.the_form_will_work": "Form çok yakında çalışacak", "js.track_1": "Gece yolu", "js.track_2": "Şehir ışıkları", "js.track_3": "Şafak", "js.typed_text": "Yazılan: {text}", "js.unmute_pody": "PoDy’nin sesini aç", "js.version_line": "{bits} bit Windows için sürüm {v} · <a href=\"{link}\">{other} bit mi lazım?<\/a>", "js.volume_n": "Ses %{n}", "js.write_to_pody": "PoDy’ye yaz…", "js.guides": "Kılavuzlar", "js.fixes": "Düzeltmeler", "js.report": "Sorun bildir", "js.download": "İndir", "js.menu": "Menü", "js.notch": "PoDee: ekranın üstünde bir ada", "js.theme": "Açık veya koyu tema"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=57a562e8"></script>
+<script src="../site.js?v=a28821c3"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>

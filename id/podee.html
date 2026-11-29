@@ -10,7 +10,7 @@
 <link rel="icon" href="../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=03a85e37" />
+<link rel="stylesheet" href="../style.css?v=a14414d7" />
 <link rel="alternate" hreflang="ru" href="https://podylab.github.io/podee.html" />
 <link rel="alternate" hreflang="en" href="https://podylab.github.io/en/podee.html" />
 <link rel="alternate" hreflang="es" href="https://podylab.github.io/es/podee.html" />
@@ -198,41 +198,86 @@
     </div>
   </section>
 
-  <section>
+  <section id="themes">
+    <h2>Tema</h2>
+    <p class="sub">Lima tema, banyak yang punya lebih dari satu tampilan. Pulau, taskbar, dan widget berubah bersama</p>
+    <div class="th">
+      <figure class="th-screen">
+        <img class="on" data-d="pody-light" src="../media/themes/pody-light-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema PoDy" />
+        <img data-d="pody-dark" src="../media/themes/pody-dark-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema PoDy" loading="lazy" />
+        <img data-d="pixel-light" src="../media/themes/pixel-light-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema Minecraft" loading="lazy" />
+        <img data-d="pixel-dark" src="../media/themes/pixel-dark-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema Minecraft" loading="lazy" />
+        <img data-d="dots-light" src="../media/themes/dots-light-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema Orbit" loading="lazy" />
+        <img data-d="dots-dark" src="../media/themes/dots-dark-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema Orbit" loading="lazy" />
+        <img data-d="analog-light" src="../media/themes/analog-light-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema AnalogOS" loading="lazy" />
+        <img data-d="analog-dark" src="../media/themes/analog-dark-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema AnalogOS" loading="lazy" />
+        <img data-d="retro-blue" src="../media/themes/retro-blue-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema RetroOS" loading="lazy" />
+        <img data-d="retro-olive" src="../media/themes/retro-olive-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema RetroOS" loading="lazy" />
+        <img data-d="retro-silver" src="../media/themes/retro-silver-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema RetroOS" loading="lazy" />
+        <img data-d="retro-dark" src="../media/themes/retro-dark-en.webp" width="1600" height="900" alt="Desktop dengan PoDee dalam tema RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' colours and its dark -->
+        <div class="th-look" data-for="pody">
+          <button type="button" data-d="pody-light" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="pixel" hidden>
+          <button type="button" data-d="pixel-light" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pixel-dark" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="dots" hidden>
+          <button type="button" data-d="dots-light" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="dots-dark" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="analog" hidden>
+          <button type="button" data-d="analog-light" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="analog-dark" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="retro" hidden>
+          <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="Biru" title="Biru"><i></i></button>
+          <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="Zaitun" title="Zaitun"><i></i></button>
+          <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="Perak" title="Perak"><i></i></button>
+          <button type="button" data-d="retro-dark" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+      </figure>
+      <!-- the themes, one row like a taskbar under the screen -->
+      <div class="pick th-pick" role="tablist" aria-label="Tema">
+        <span class="pick-thumb" aria-hidden="true"></span>
+        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
+        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">Orbit</button>
+        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
+        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
+      </div>
+      <p class="th-cap" data-for="pody">Tema milik PoDee: awan PoDy di terang, kucing Barsik di gelap</p>
+      <p class="th-cap" data-for="pixel" hidden>Pulau obsidian, widget dan taskbar piksel</p>
+      <p class="th-cap" data-for="dots" hidden>Semua dari titik, seperti papan skor</p>
+      <p class="th-cap" data-for="analog" hidden>Bilah menu di atas, dock di bawah, kaca buram</p>
+      <p class="th-cap" data-for="retro" hidden>Taskbar, tombol Start hijau, dan jendela dari masa itu</p>
+    </div>
+  </section>
+
+
+  <section id="build">
     <h2>Susun desktopmu sendiri</h2>
     <p class="sub">Pulau, dock, dan widget dinyalakan terpisah. Pakai hanya yang kamu perlukan.</p>
-    <div class="mods-pick" role="group" aria-label="Yang dinyalakan">
-      <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i></i>Pulau</button>
-      <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i></i>Dock</button>
-      <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i></i>Widget</button>
-    </div>
-    <div class="desk tall mods" id="mods" aria-hidden="true">
-      <div class="screen">
-        <div data-part="widgets" class="d-widgets">
-          <div><div class="temp">+12°</div><div class="mut">Berawan, tidak hujan</div></div>
-          <div><b>Tugas hari ini</b><ul><li class="done">Balas Rina</li><li>Beli makanan kucing</li><li>Telepon jam 15.00</li></ul></div>
-        </div>
-        <div data-part="island">
-          <div class="isl-cloud"><i></i><i></i><i></i><i></i><b data-clock>14:32</b></div>
-          <i class="d-pody char" data-c="auto"></i>
-        </div>
-        <div data-part="dock" class="d-dock">
-          <span class="run" data-name="File Explorer"><svg viewBox="0 0 40 40"><path d="M4 11a3 3 0 0 1 3-3h8.5l3 3H33a3 3 0 0 1 3 3v2H4z" fill="#e9a823"/><path d="M4 15h32v15a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3z" fill="#ffcf4d"/><rect x="11" y="23" width="18" height="10" rx="1.5" fill="#2f7fd8"/></svg></span>
-          <span class="run round" data-name="Browser" style="background:radial-gradient(circle at 30% 25%,#7ff0c9,#1fa8c9 55%,#1a5fc4)"><svg viewBox="0 0 40 40"><path d="M9 25c2-9 13-13 20-8-6-1-11 3-11 9 0 3 2 5 5 6-7 1-13-1-14-7z" fill="#fff" opacity=".92"/></svg></span>
-          <span class="run round" data-name="Pesan" style="background:linear-gradient(160deg,#4cc3f5,#1e88d0)"><svg viewBox="0 0 40 40"><path d="M9 19.5l20-8-3.5 17-6-4.5-3 3-.5-5.2 8.5-7.3-10.5 6.3z" fill="#fff"/></svg></span>
-          <span data-name="Musik" style="background:linear-gradient(160deg,#ff7d97,#e0355f)"><svg viewBox="0 0 40 40"><path d="M16 27.5V12l13-3v15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/><circle cx="13" cy="27.5" r="3.6" fill="#fff"/><circle cx="26" cy="24.5" r="3.6" fill="#fff"/></svg></span>
-          <span data-name="Email" style="background:linear-gradient(160deg,#5b9bff,#2b62d1)"><svg viewBox="0 0 40 40"><rect x="9" y="12" width="22" height="16" rx="2.5" fill="#fff"/><path d="M10 13.5l10 8 10-8" fill="none" stroke="#2b62d1" stroke-width="2"/></svg></span>
-          <span data-name="Catatan" style="background:linear-gradient(160deg,#ffe07a,#f5b82e)"><svg viewBox="0 0 40 40"><path d="M12 14h16M12 20h16M12 26h10" stroke="#5b4300" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-          <b class="sep"></b>
-          <span class="run" data-name="Terminal" style="background:linear-gradient(160deg,#3a4247,#1d2225)"><svg viewBox="0 0 40 40"><path d="M11 14l6 5.5-6 5.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 27h9" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg></span>
-          <span data-name="Foto" style="background:linear-gradient(180deg,#8fd4ff,#d9f1ff)"><svg viewBox="0 0 40 40"><circle cx="27" cy="13" r="3.5" fill="#ffc53d"/><path d="M5 31l10-12 7 8 4-4 9 8z" fill="#3aa57a"/></svg></span>
-          <span class="run" data-name="Pengaturan" style="background:linear-gradient(160deg,#a5b1b8,#6c7a82)"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="8.5" fill="none" stroke="#fff" stroke-width="4.5" stroke-dasharray="3.3 2.3"/><circle cx="20" cy="20" r="6" fill="none" stroke="#fff" stroke-width="2.6"/></svg></span>
-
-        </div>
-        <div class="d-taskbar"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="th">
+      <div class="ms-screen" id="mods" data-island="1" data-dock="1" data-widgets="1">
+        <img class="ms-full" src="../media/mods/en/wall.webp" width="1600" height="900" alt="Desktop dengan PoDee: pulau, taskbar, dan widget" loading="lazy" />
+        <img class="ms-win" src="../media/mods/winbar.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.708%;top:4.907%;width:19.271%;--i:0" src="../media/mods/en/w-clock.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:80.625%;top:4.907%;width:16.562%;--i:1" src="../media/mods/en/w-weather.webp" alt="" loading="lazy" />
+        <img class="ms-w" style="left:2.5%;top:77.5%;width:21.458%;--i:2" src="../media/mods/en/w-music.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-dock" src="../media/mods/en/dock.webp" alt="" loading="lazy" />
+        <img class="ms-full ms-isl" src="../media/mods/en/island.webp" alt="" loading="lazy" />
       </div>
+      <div class="pick ms-pick" role="group" aria-label="Yang dinyalakan">
+        <button type="button" id="mod-island" data-mod="island" aria-pressed="true"><i aria-hidden="true"></i>Pulau</button>
+        <button type="button" id="mod-dock" data-mod="dock" aria-pressed="true"><i aria-hidden="true"></i>Dock</button>
+        <button type="button" id="mod-widgets" data-mod="widgets" aria-pressed="true"><i aria-hidden="true"></i>Widget</button>
+      </div>
+      <p class="th-cap ms-note" id="mods-note" aria-live="polite" data-n111="Semuanya: pulau di atas, dock di bawah, widget di samping." data-n110="Pulau dan dock, desktop tetap lega." data-n101="Pulau dan widget, dengan taskbar biasa di bawah." data-n011="Tanpa pulau: hanya dock dan widget." data-n100="Hanya pulau. Sisanya Windows biasa." data-n010="Hanya dock, dengan pratinjau jendela." data-n001="Hanya widget di desktop." data-n000="Semua mati: ini Windows biasa. Nyalakan sesuatu untuk mulai.">Semuanya: pulau di atas, dock di bawah, widget di samping.</p>
     </div>
-    <p class="mods-note" id="mods-note" data-n111="Semuanya: pulau di atas, dock di bawah, widget di samping." data-n110="Pulau dan dock, desktop tetap lega." data-n101="Pulau dan widget, dengan taskbar biasa di bawah." data-n011="Tanpa pulau: hanya dock dan widget." data-n100="Hanya pulau. Sisanya Windows biasa." data-n010="Hanya dock, dengan pratinjau jendela." data-n001="Hanya widget di desktop." data-n000="Semua mati: ini Windows biasa. Nyalakan sesuatu untuk mulai.">Semuanya: pulau di atas, dock di bawah, widget di samping.</p>
+
   </section>
 
   <section>
@@ -325,18 +370,18 @@
 
 
   <section id="new">
-    <h2>New in 1.10</h2>
+    <h2>Baru di 1.10</h2>
     <p class="sub">Yang datang di versi terbaru. PoDee memperbarui diri sendiri.</p>
     <div class="grid g3 news">
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17.5h19v3h-19zM4 19h3"/><path d="M12 4.5a5 5 0 0 1 5 5H7a5 5 0 0 1 5-5z"/></svg></div><h3>RetroOS theme</h3><p>A taskbar in the spirit of the early 2000s: a blue bar, a green “start”, a corner with the clock. Three color schemes and a dark variant.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v10h-17zM6.5 10.5h1M9.5 10.5h1M12.5 10.5h1M15.5 10.5h1M8 14.5h8"/></svg></div><h3>Your own hotkeys</h3><p>Change or turn off any shortcut, or all of them with one switch.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5h9v7h-9zM12.5 9.5h9v7h-9zM5 15.5h4M15 19.5h4"/></svg></div><h3>The island on every monitor</h3><p>Tick the screens in Settings, and each gets the full island. To-dos, the shelf, the clipboard, the timer and the chat are shared by every copy.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c3-2 5 2 8 0s5-2 8 0M4 12c3-2 5 2 8 0s5-2 8 0M4 18c3-2 5 2 8 0s5-2 8 0"/></svg></div><h3>Glass that bends</h3><p>In AnalogOS, Start and menus bend what's under them, windows too. Edges, fluted, waves or a magnifier.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17v2.5h-17zM6 19.5h12a1.5 1.5 0 0 0 1.5-1.5v-1.5h-15V18A1.5 1.5 0 0 0 6 19.5z"/></svg></div><h3>AnalogOS theme</h3><p>A menu bar on top, liquid glass below, big icons and new wallpapers. Light and dark.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 4.5 3.5 11l6 2 2 6.5z"/></svg></div><h3>Writes in messengers</h3><p>«Text Pete on Telegram»: the assistant finds the chat and sends once you press Send.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"/></svg></div><h3>Player with lyrics</h3><p>The cover, time, buttons and the song's words under them. The words hide and show with one button.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><h3>The «Orbit» theme</h3><p>In 1.8 the island, taskbar, widgets and even Settings are made of dots: a typeface of its own with Cyrillic, one accent colour, dark and light.</p></div>
-      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v8M7.2 6.3a7.5 7.5 0 1 0 9.6 0"/></svg></div><h3>Power screen</h3><p>In «Orbit» shut down, sleep and restart are picked on the whole screen in big letters, with the arrows or the mouse.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17.5h19v3h-19zM4 19h3"/><path d="M12 4.5a5 5 0 0 1 5 5H7a5 5 0 0 1 5-5z"/></svg></div><h3>Tema RetroOS</h3><p>Taskbar bergaya awal 2000-an: bilah biru, “start” hijau, sudut dengan jam. Tiga skema warna dan varian gelap.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5h17v10h-17zM6.5 10.5h1M9.5 10.5h1M12.5 10.5h1M15.5 10.5h1M8 14.5h8"/></svg></div><h3>Pintasan sendiri</h3><p>Ubah atau matikan pintasan mana pun, atau semuanya dengan satu sakelar.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 5.5h9v7h-9zM12.5 9.5h9v7h-9zM5 15.5h4M15 19.5h4"/></svg></div><h3>Pulau di setiap monitor</h3><p>Centang layar di Pengaturan, dan masing-masing mendapat pulau lengkap. Tugas, rak, papan klip, timer, dan obrolan dipakai bersama oleh semua salinan.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6c3-2 5 2 8 0s5-2 8 0M4 12c3-2 5 2 8 0s5-2 8 0M4 18c3-2 5 2 8 0s5-2 8 0"/></svg></div><h3>Kaca yang melengkung</h3><p>Di AnalogOS, Start dan menu melengkungkan apa yang ada di bawahnya, termasuk jendela. Tepi, beralur, gelombang, atau kaca pembesar.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 4.5h17v2.5h-17zM6 19.5h12a1.5 1.5 0 0 0 1.5-1.5v-1.5h-15V18A1.5 1.5 0 0 0 6 19.5z"/></svg></div><h3>Tema AnalogOS</h3><p>Bilah menu di atas, kaca cair di bawah, ikon besar, dan wallpaper baru. Terang dan gelap.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 4.5 3.5 11l6 2 2 6.5z"/></svg></div><h3>Menulis di aplikasi pesan</h3><p>“Kirim ke Budi di Telegram”: asisten menemukan obrolan dan mengirim begitu Anda menekan Kirim.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z"/></svg></div><h3>Pemutar dengan lirik</h3><p>Sampul, waktu, tombol, dan lirik lagu di bawahnya. Lirik disembunyikan dan ditampilkan dengan satu tombol.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="18" cy="6" r="1.6"/><circle cx="6" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="18" cy="12" r="1.6"/><circle cx="6" cy="18" r="1.6"/><circle cx="12" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg></div><h3>Tema “Orbit”</h3><p>Di 1.8 pulau, taskbar, widget, bahkan Pengaturan terbuat dari titik: font sendiri dengan huruf Sirilik, satu warna aksen, gelap dan terang.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v8M7.2 6.3a7.5 7.5 0 1 0 9.6 0"/></svg></div><h3>Layar mati</h3><p>Di “Orbit”, matikan, tidur, dan mulai ulang dipilih di seluruh layar dengan huruf besar, memakai tombol panah atau mouse.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2.5h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="12.5" r="3.5"/></svg></div><h3>Tangkapan layar</h3><p>Di 1.7 semua layar membeku dengan PrtSc atau tombol pilihan Anda: pilih bagian, beri tanda, lalu teruskan. Tidak ada yang diunggah.</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg></div><h3>Pulau di tempat yang Anda mau</h3><p>Di 1.6.2 pulau bisa di kiri, tengah, kanan, atau di mana saja di sepanjang tepi atas. Dan bilah tugas mendapat tampilan «Aliran».</p></div>
       <div class="card"><div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 4.5h10a1.5 1.5 0 0 1 1.5 1.5v6.5a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 3 12.5V6a1.5 1.5 0 0 1 1.5-1.5zM9.5 14v3M6.5 17h6M19 8h2v9h-5"/></svg></div><h3>Monitor kedua</h3><p>Di 1.6.1 widget dan pulau bisa di layar mana pun. Ditambah widget lirik, kaca gelap, dan semua pengaturan dalam satu berkas.</p></div>
@@ -443,45 +488,102 @@
 
   <section id="walls">
     <h2>Wallpaper gratis</h2>
-    <p class="sub">Digambar dengan kode untuk PoDee: bagian atas layar tetap kosong untuk pulau. Masing-masing 3840×2160.</p>
-    <div class="walls">
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/mint-small.jpg)" aria-hidden="true"><div class="sh notch light"><b data-clock>14:32</b></div><i class="ch char cloud" data-c="cloud" data-t="light"></i></div>
-        <figcaption><span><b>Mint</b>Klasik · kaca · PoDy</span><a class="btn ghost" href="../media/wallpapers/mint.jpg" download="PoDee-mint.jpg">Unduh</a></figcaption>
+    <p class="sub">Wallpaper dari tema PoDee dan yang digambar untuk situs. Semua ukuran penuh, banyak yang terang dan gelap</p>
+    <div class="pick wall-pick" role="tablist" aria-label="Wallpaper gratis">
+      <span class="pick-thumb" aria-hidden="true"></span>
+      <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
+      <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">Orbit</button>
+      <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
+      <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
+    </div>
+    <div class="wgrid">
+      <figure class="wc" data-g="pody" hidden data-l="../media/wallpapers/podee/pody-clouds-light.jpg" data-dk="../media/wallpapers/podee/pody-clouds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/pody-clouds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/pody-clouds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Awan</b><a class="wc-get" href="../media/wallpapers/podee/pody-clouds-light.jpg" download="PoDee-pody-clouds.jpg" aria-label="Unduh Awan" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/night-small.jpg)" aria-hidden="true"><div class="sh notch"><b data-clock>14:32</b></div><i class="ch char cat" data-c="cat" data-t="dark"></i></div>
-        <figcaption><span><b>Malam</b>Klasik · Barsik</span><a class="btn ghost" href="../media/wallpapers/night.jpg" download="PoDee-night.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-hills-light.jpg" data-dk="../media/wallpapers/podee/analog-hills-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-hills-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-hills-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Bukit</b><a class="wc-get" href="../media/wallpapers/podee/analog-hills-light.jpg" download="PoDee-analog-hills.jpg" aria-label="Unduh Bukit" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/sand-small.jpg)" aria-hidden="true"><div class="sh capsule wide"><b data-clock>14:32</b><i class="char cat in" data-c="cat" data-t="inside"></i></div></div>
-        <figcaption><span><b>Pasir</b>Kapsul · Barsik di dalam pulau</span><a class="btn ghost" href="../media/wallpapers/sand.jpg" download="PoDee-sand.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-folds-light.jpg" data-dk="../media/wallpapers/podee/analog-folds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-folds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-folds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Lipatan</b><a class="wc-get" href="../media/wallpapers/podee/analog-folds-light.jpg" download="PoDee-analog-folds.jpg" aria-label="Unduh Lipatan" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/peach-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dot" data-c="dot" data-t="dark"></i></div>
-        <figcaption><span><b>Persik</b>Kapsul · Titik</span><a class="btn ghost" href="../media/wallpapers/peach.jpg" download="PoDee-peach.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-layers-light.jpg" data-dk="../media/wallpapers/podee/analog-layers-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-layers-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-layers-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Lapisan</b><a class="wc-get" href="../media/wallpapers/podee/analog-layers-light.jpg" download="PoDee-analog-layers.jpg" aria-label="Unduh Lapisan" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/sky-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dotb" data-c="dotb" data-t="dark"></i></div>
-        <figcaption><span><b>Langit</b>Kapsul · Titik dengan sorotan</span><a class="btn ghost" href="../media/wallpapers/sky.jpg" download="PoDee-sky.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-wave-light.jpg" data-dk="../media/wallpapers/podee/analog-wave-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-wave-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-wave-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Gelombang</b><a class="wc-get" href="../media/wallpapers/podee/analog-wave-light.jpg" download="PoDee-analog-wave.jpg" aria-label="Unduh Gelombang" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/lavender-small.jpg)" aria-hidden="true"><div class="sh cloud light"><b data-clock>14:32</b></div><i class="ch char blob" data-c="blob" data-t="light"></i></div>
-        <figcaption><span><b>Lavender</b>Awan · Bintik</span><a class="btn ghost" href="../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-dunes-light.jpg" data-dk="../media/wallpapers/podee/analog-dunes-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-dunes-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-dunes-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Bukit pasir</b><a class="wc-get" href="../media/wallpapers/podee/analog-dunes-light.jpg" download="PoDee-analog-dunes.jpg" aria-label="Unduh Bukit pasir" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/end-small.jpg)" aria-hidden="true"><div class="sh notch pixel obsidian"><b data-clock>14:32</b></div><i class="ch char shade" data-c="shade" data-t="dark"></i></div>
-        <figcaption><span><b>End</b>Piksel, obsidian · Enderman</span><a class="btn ghost" href="../media/wallpapers/end.jpg" download="PoDee-end.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../media/wallpapers/podee/analog-fan-light.jpg" data-dk="../media/wallpapers/podee/analog-fan-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/analog-fan-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/analog-fan-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Kipas</b><a class="wc-get" href="../media/wallpapers/podee/analog-fan-light.jpg" download="PoDee-analog-fan.jpg" aria-label="Unduh Kipas" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/snow-small.jpg)" aria-hidden="true"><div class="sh notch pixel snow"><b data-clock>14:32</b></div><i class="ch char ghast" data-c="ghast" data-t="light"></i></div>
-        <figcaption><span><b>Salju</b>Piksel, salju · Ghast</span><a class="btn ghost" href="../media/wallpapers/snow.jpg" download="PoDee-snow.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../media/wallpapers/podee/dots-planet-light.jpg" data-dk="../media/wallpapers/podee/dots-planet-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/dots-planet-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/dots-planet-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Planet</b><a class="wc-get" href="../media/wallpapers/podee/dots-planet-light.jpg" download="PoDee-dots-planet.jpg" aria-label="Unduh Planet" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../media/wallpapers/moss-small.jpg)" aria-hidden="true"><div class="sh notch pixel"><b data-clock>14:32</b></div><i class="ch char square" data-c="square" data-t="dark"></i></div>
-        <figcaption><span><b>Lumut</b>Piksel, batu · Kotak</span><a class="btn ghost" href="../media/wallpapers/moss.jpg" download="PoDee-moss.jpg">Unduh</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../media/wallpapers/podee/dots-eclipse-light.jpg" data-dk="../media/wallpapers/podee/dots-eclipse-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/dots-eclipse-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../media/wallpapers/podee/dots-eclipse-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Terang" title="Terang"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Gelap" title="Gelap"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Gerhana</b><a class="wc-get" href="../media/wallpapers/podee/dots-eclipse-light.jpg" download="PoDee-dots-eclipse.jpg" aria-label="Unduh Gerhana" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/mc-aurora-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Aurora</b><a class="wc-get" href="../media/wallpapers/podee/mc-aurora.jpg" download="PoDee-mc-aurora.jpg" aria-label="Unduh Aurora" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/mc-house-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Rumah kecil</b><a class="wc-get" href="../media/wallpapers/podee/mc-house.jpg" download="PoDee-mc-house.jpg" aria-label="Unduh Rumah kecil" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/podee/mc-lighthouse-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Mercusuar</b><a class="wc-get" href="../media/wallpapers/podee/mc-lighthouse.jpg" download="PoDee-mc-lighthouse.jpg" aria-label="Unduh Mercusuar" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/mint-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Mint</b><a class="wc-get" href="../media/wallpapers/mint.jpg" download="PoDee-mint.jpg" aria-label="Unduh Mint" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/sky-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Langit</b><a class="wc-get" href="../media/wallpapers/sky.jpg" download="PoDee-sky.jpg" aria-label="Unduh Langit" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/peach-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Persik</b><a class="wc-get" href="../media/wallpapers/peach.jpg" download="PoDee-peach.jpg" aria-label="Unduh Persik" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/lavender-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Lavender</b><a class="wc-get" href="../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg" aria-label="Unduh Lavender" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/night-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Malam</b><a class="wc-get" href="../media/wallpapers/night.jpg" download="PoDee-night.jpg" aria-label="Unduh Malam" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/sand-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Pasir</b><a class="wc-get" href="../media/wallpapers/sand.jpg" download="PoDee-sand.jpg" aria-label="Unduh Pasir" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/end-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>End</b><a class="wc-get" href="../media/wallpapers/end.jpg" download="PoDee-end.jpg" aria-label="Unduh End" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/snow-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Salju</b><a class="wc-get" href="../media/wallpapers/snow.jpg" download="PoDee-snow.jpg" aria-label="Unduh Salju" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../media/wallpapers/moss-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Lumut</b><a class="wc-get" href="../media/wallpapers/moss.jpg" download="PoDee-moss.jpg" aria-label="Unduh Lumut" title="Unduh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
     </div>
+    <p class="wcredit">Foto awan: Lance Vanlewen, CC BY-SA 4.0</p>
   </section>
 
 
@@ -503,7 +605,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "Pesan untuk PoDy", "js.about_podoo": "Tentang PoDoo", "js.all_podee_versions": "Semua versi PoDee", "js.back_to_top": "Kembali ke atas", "js.click": "Klik", "js.close": "Tutup", "js.copied": "Tersalin", "js.copy_address": "Salin alamat", "js.couldn_t_copy_select": "Gagal menyalin, pilih alamatnya", "js.download_podee_and_i": "Unduh PoDee, dan aku pindah ke atas layarmu", "js.downloads.few": "unduhan", "js.downloads.many": "unduhan", "js.downloads.one": "unduhan", "js.downloads.other": "unduhan", "js.good_even_better_when": "Baik. Lebih baik lagi kalau dielus", "js.hi_glad_you_came": "Hai! Senang kamu mampir", "js.hi_i_m_pody": "Hai, aku PoDy. Boleh dielus", "js.i_like_you_too": "Aku juga suka kamu", "js.i_live_at_the": "Aku tinggal di atas layarmu dan menampilkan musik dan jam. Kamu juga bisa ngobrol denganku", "js.i_m_dizzy": "Aku pusing…", "js.i_only_know_a": "Aku baru tahu sedikit kata. Tanya apa yang bisa kulakukan", "js.if_podee_helps_you": "Kalau PoDee membantumu, kamu bisa mendukung proyeknya", "js.improve_together": "Kembangkan bersama", "js.language": "Bahasa situs", "js.learn_more": "Selengkapnya", "js.made_with_pody_the": "Dibuat bersama awan PoDy", "js.message": "pesan", "js.mute_pody": "Bisukan PoDy", "js.net_bnb": "BNB Smart Chain (BEP-20): BNB atau USDT di jaringan ini.", "js.net_btc": "Jaringan Bitcoin.", "js.net_doge": "Jaringan Dogecoin.", "js.net_eth": "Jaringan Ethereum (ERC-20): ETH atau USDT di jaringan ini.", "js.net_ton": "Jaringan TON: Toncoin atau USDT. Di komentar kamu bisa menulis keinginan.", "js.net_usdt": "Hanya jaringan TRC-20 (Tron). Jaringan lain tidak bisa.", "js.next_track": "Lagu berikutnya", "js.paused": "Dijeda", "js.playing": "Diputar", "js.podoo_is_out": "PoDoo sudah rilis: ponsel atau tablet jadi remote PC kamu", "js.pody_the_cloud_pet": "Awan PoDy: elus dan ajak ngobrol", "js.previous_track": "Lagu sebelumnya", "js.privacy": "Privasi", "js.soon": "Segera", "js.sound_off": "Suara mati", "js.sound_on": "Suara nyala", "js.support": "Dukung", "js.thank_you_here_s": "Terima kasih! Ini halaman dukungannya", "js.thanks_for_stopping_by": "Terima kasih sudah mampir. Berapa pun membantu", "js.that_tickles": "Geli!", "js.the_address_is_coming": "Alamatnya segera hadir", "js.the_download_podee_button": "Tombol «Unduh PoDee» ada di beranda dan di halaman PoDee", "js.the_form_will_work": "Formulirnya akan segera berfungsi", "js.track_1": "Jalan malam", "js.track_2": "Lampu kota", "js.track_3": "Fajar", "js.typed_text": "Diketik: {text}", "js.unmute_pody": "Nyalakan suara PoDy", "js.version_line": "Versi {v} untuk Windows {bits}-bit · <a href=\"{link}\">perlu yang {other}-bit?<\/a>", "js.volume_n": "Volume {n}%", "js.write_to_pody": "Tulis ke PoDy…", "js.guides": "Panduan", "js.fixes": "Perbaikan", "js.report": "Laporkan masalah", "js.download": "Unduh", "js.menu": "Menu", "js.notch": "PoDee: pulau di bagian atas layar", "js.theme": "Tema terang atau gelap"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=57a562e8"></script>
+<script src="../site.js?v=a28821c3"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>
