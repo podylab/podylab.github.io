@@ -18,7 +18,7 @@ body { background: var(--bg); color: var(--text); font: 500 16px/1.55 Nunito, sy
 main { max-width: 1120px; margin: 0 auto; padding: 40px 16px 64px; }
 .top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
 h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font-weight: 800; }
-.sub { color: var(--muted); margin: 0 0 24px; max-width: 62ch; }
+.sub { color: var(--muted); margin: 0 0 24px; max-width: 64ch; }
 .theme { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; display: grid; place-items: center; }
 .theme svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 .theme .moon { display: none; }
@@ -29,27 +29,44 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .pick button { position: relative; z-index: 1; border: 0; background: none; color: var(--muted); font: inherit; font-weight: 700; padding: 8px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; transition: color .25s; }
 .pick button[aria-selected="true"] { color: var(--on); }
 .stage:focus { outline: none; }
-.pick button:focus-visible, .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:is(.pick button, .seg button, .sw, .press, select):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .pick-thumb { position: absolute; left: 0; top: 4px; bottom: 4px; width: 100px; border-radius: 999px; background: var(--accent); transform-origin: 0 0; transition: transform .45s cubic-bezier(.3, 1.25, .5, 1); }
 
 .stage { position: relative; width: 100%; aspect-ratio: 16 / 9; border: 10px solid var(--frame); border-radius: 18px; overflow: hidden; background: var(--frame); box-shadow: 0 30px 60px -30px rgb(0 0 0 / .5); touch-action: none; user-select: none; -webkit-user-select: none; }
 .world { position: absolute; left: 0; top: 0; width: 1600px; height: 900px; transform-origin: 0 0; transition: transform .8s cubic-bezier(.32, .72, 0, 1); }
 .world.now { transition: none; }
-.below { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin-top: 16px; min-height: 40px; }
-.chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.chip { border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-size: 14px; font-weight: 700; padding: 6px 14px; border-radius: 999px; cursor: pointer; transition: background-color .2s, color .2s; }
-.chip[aria-pressed="true"] { background: var(--accent); color: var(--on); border-color: transparent; }
-.hint { color: var(--muted); font-size: 14px; }
-.corners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; width: 100%; }
+
+/* the settings under the screen, like PoDee's «Настройки → Модули» */
+.hintrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 14px; min-height: 34px; }
+.hint { color: var(--muted); font-size: 15px; }
+.hint.flash { animation: hflash .6s; }
+@keyframes hflash { 30% { opacity: .2; } }
+.press { border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-size: 14px; font-weight: 700; padding: 5px 14px; border-radius: 999px; cursor: pointer; }
+.set { margin-top: 12px; padding: 4px 18px; border-radius: 16px; background: var(--card); border: 1px solid var(--line); }
+.srow { display: flex; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 12px 0; border-top: 1px solid var(--line); transition: opacity .25s; }
+.srow:first-child { border-top: 0; }
+.srow .lbl { font-weight: 700; }
+.srow .lbl small { display: block; font-weight: 500; font-size: 13.5px; color: var(--muted); }
+.set.off .srow:not(.main) { opacity: .4; pointer-events: none; }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 3px; border-radius: 14px; background: var(--bg); }
+.seg button { border: 0; background: none; color: var(--muted); font: inherit; font-size: 14px; font-weight: 700; padding: 5px 12px; border-radius: 11px; cursor: pointer; transition: background-color .2s, color .2s; }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--on); }
+.sw { flex: none; position: relative; width: 44px; height: 26px; border-radius: 13px; border: 0; background: rgb(127 127 127 / .35); cursor: pointer; transition: background-color .25s; }
+.sw::after { content: ""; position: absolute; left: 3px; top: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .3); transition: transform .3s cubic-bezier(.3, 1.4, .5, 1); }
+.sw[aria-checked="true"] { background: var(--accent); }
+.sw[aria-checked="true"]::after { transform: translateX(18px); }
+.corners { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 14px; flex: 1; max-width: 560px; }
 .corners label { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted); }
-.corners select { flex: 1; min-width: 0; font: inherit; font-size: 14px; font-weight: 700; color: var(--text); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 6px 8px; }
-.cap { margin: 14px 0 0; max-width: 70ch; }
+.corners select { flex: 1; min-width: 0; font: inherit; font-size: 14px; font-weight: 700; color: var(--text); background: var(--bg); border: 0; border-radius: 10px; padding: 6px 8px; }
+.cap { margin: 16px 0 0; max-width: 70ch; }
 .note { margin: 40px 0 0; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 @media (max-width: 640px) {
   main { padding-top: 24px; }
   .stage { border-width: 5px; border-radius: 10px; }
   .pick button { padding: 7px 11px; font-size: 13.5px; }
+  .srow { flex-wrap: wrap; }
   .corners { grid-template-columns: 1fr; }
+  .set { padding: 2px 14px; }
 }
 
 /* ---------- inside the screen: PoDee's look, 1 px here = 1 px of a 1600-wide screenshot ---------- */
@@ -65,8 +82,8 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .part { position: absolute; inset: 0; visibility: hidden; opacity: 0; transition: opacity .3s, visibility 0s .3s; pointer-events: none; }
 .part.on { visibility: visible; opacity: 1; transition: opacity .3s; }
 :where(.part.on > *) { pointer-events: auto; }
+[hidden] { display: none !important; }
 
-/* a panel like the island's, grown out of the pill or out of a taskbar block */
 .pnl { position: absolute; background: var(--s); border-radius: 18px; box-shadow: 0 0 0 1px var(--ln), 0 12px 28px rgb(0 0 0 / .22); opacity: 0; transform: translateY(-6px) scale(.32, .1); transform-origin: 50% 0; transition: transform .55s cubic-bezier(.34, 1.45, .5, 1), opacity .22s; pointer-events: none; }
 .pnl.from-bottom { transform-origin: 50% 100%; transform: translateY(6px) scale(.2, .1); }
 .pnl.on { opacity: 1; transform: none; pointer-events: auto; }
@@ -75,12 +92,14 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .row { display: flex; align-items: center; gap: 8px; }
 .mut { color: var(--mut); }
 .ttl { font-weight: 700; font-size: 12px; }
+.wt { position: absolute; left: 50%; padding: 7px 14px; border-radius: 999px; background: var(--s); box-shadow: 0 0 0 1px var(--ln), 0 8px 20px rgb(0 0 0 / .25); font-weight: 600; font-size: 11px; white-space: nowrap; opacity: 0; transform: translate(-50%, 8px); transition: opacity .25s, transform .35s cubic-bezier(.3, 1.4, .5, 1); pointer-events: none !important; z-index: 6; }
+.wt.on { opacity: 1; transform: translate(-50%, 0); }
 
 /* 1. per-app volume */
 .mix { width: 420px; padding: 12px 14px 10px; }
 .mix .head { justify-content: space-between; margin-bottom: 8px; }
-.dev svg { width: 10px; height: 10px; }
 .dev { white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; border-radius: 999px; background: var(--s2); }
+.dev svg { width: 10px; height: 10px; }
 .mrow { display: grid; grid-template-columns: 22px 1fr 26px 128px 22px; align-items: center; gap: 9px; padding: 6px 4px; border-radius: 10px; transition: opacity .25s; }
 .mrow.master { grid-template-columns: 22px 1fr 128px 22px; padding-bottom: 9px; margin-bottom: 4px; border-bottom: 1px solid var(--ln); border-radius: 0; }
 .mrow img, .mrow .ic { width: 22px; height: 22px; }
@@ -89,18 +108,19 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .mrow small { display: block; color: var(--mut); font-size: 9px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .mrow.off { opacity: .45; }
 .meter { display: flex; align-items: flex-end; gap: 2px; height: 14px; }
+.nometer .meter { visibility: hidden; }
 .meter i { width: 3px; height: 14px; border-radius: 2px; background: var(--ac); transform-origin: 50% 100%; transform: scaleY(.1); transition: transform .12s linear; }
 .sl { position: relative; height: 16px; cursor: pointer; touch-action: none; }
 .sl::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 4px; border-radius: 2px; background: var(--s2); box-shadow: inset 0 0 0 1px var(--ln); }
-.sl .fill { position: absolute; left: 0; top: 6px; width: 100%; height: 4px; border-radius: 2px; background: var(--ac); transform-origin: 0 0; }
-.sl .knob { position: absolute; left: -6px; top: 2px; width: 12px; height: 12px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .35); }
+.sl .fill { position: absolute; left: 0; top: 6px; width: 100%; height: 4px; border-radius: 2px; background: var(--ac); transform-origin: 0 0; transition: transform .15s; }
+.sl .knob { position: absolute; left: -6px; top: 2px; width: 12px; height: 12px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgb(0 0 0 / .35); transition: transform .15s; }
 .mute svg, .spk svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .mute { width: 22px; height: 22px; border-radius: 6px; display: grid; place-items: center; color: var(--mut); }
 .mute:hover { background: var(--s2); }
 .mrow.off .mute { color: #d9534f; }
 
-/* 2. look inside a file with Space */
-.win { position: absolute; left: 400px; top: 150px; width: 800px; height: 470px; background: var(--w-bg); color: var(--w-fg); border-radius: 8px; box-shadow: 0 0 0 1px var(--w-ln), 0 16px 40px rgb(0 0 0 / .3); overflow: hidden; font-family: "Segoe UI", system-ui, sans-serif; transition: transform .6s cubic-bezier(.32, .72, 0, 1), opacity .4s; }
+/* 2. look inside a file */
+.win { position: absolute; left: 400px; top: 150px; width: 800px; height: 470px; background: var(--w-bg); color: var(--w-fg); border-radius: 8px; box-shadow: 0 0 0 1px var(--w-ln), 0 16px 40px rgb(0 0 0 / .3); overflow: hidden; font-family: "Segoe UI", system-ui, sans-serif; }
 .win .bar { height: 32px; display: flex; align-items: center; gap: 8px; padding: 0 0 0 10px; background: var(--w-side); }
 .win .bar .tab { display: flex; align-items: center; gap: 6px; height: 26px; margin-top: 6px; padding: 0 12px; border-radius: 7px 7px 0 0; background: var(--w-bg); font-size: 10px; }
 .win .bar .tab img { width: 13px; height: 13px; }
@@ -116,16 +136,19 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .file { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px 4px; border-radius: 6px; cursor: pointer; text-align: center; font-size: 9.5px; }
 .file:hover { background: color-mix(in srgb, var(--w-sel) 45%, transparent); }
 .file.sel { background: var(--w-sel); }
+.dfile { position: absolute; width: 86px; color: #fff; text-shadow: 0 1px 3px rgb(0 0 0 / .7); }
+.dfile:hover { background: rgb(255 255 255 / .15); }
+.dfile.sel { background: rgb(120 170 230 / .45); }
 .thumb { width: 74px; height: 66px; display: grid; place-items: center; }
 .thumb img { max-width: 74px; max-height: 60px; border-radius: 3px; box-shadow: 0 1px 3px rgb(0 0 0 / .3); }
-.doc { position: relative; width: 46px; height: 58px; border-radius: 4px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / .12), 0 2px 4px rgb(0 0 0 / .15); }
-.doc b { position: absolute; left: -6px; bottom: 8px; padding: 1px 4px; border-radius: 3px; color: #fff; font-size: 8px; font-weight: 700; background: var(--c, #567); }
+.doc { position: relative; display: block; width: 46px; height: 58px; border-radius: 4px; background: #fff; box-shadow: 0 0 0 1px rgb(0 0 0 / .12), 0 2px 4px rgb(0 0 0 / .15); }
+.doc b { position: absolute; left: -6px; bottom: 8px; padding: 1px 4px; border-radius: 3px; color: #fff; font-size: 8px; font-weight: 700; background: var(--c, #567); text-shadow: none; }
 .doc::before { content: ""; position: absolute; left: 9px; right: 9px; top: 10px; height: 22px; background: repeating-linear-gradient(#c9ced1 0 2px, transparent 2px 6px); }
-.fold { width: 64px; height: 50px; position: relative; }
+.fold { display: block; width: 64px; height: 50px; position: relative; }
 .fold::before { content: ""; position: absolute; left: 0; top: 0; width: 26px; height: 10px; border-radius: 3px 6px 0 0; background: #e9a92a; }
 .fold::after { content: ""; position: absolute; left: 0; right: 0; top: 6px; bottom: 0; border-radius: 3px 5px 5px 5px; background: linear-gradient(#ffd25a, #f6be3c); }
-.ql { position: absolute; left: 500px; top: 205px; width: 600px; height: 390px; background: var(--s); border-radius: 16px; box-shadow: 0 0 0 1px var(--ln), 0 24px 60px rgb(0 0 0 / .35); overflow: hidden; display: flex; flex-direction: column; opacity: 0; pointer-events: none; transition: transform .5s cubic-bezier(.32, .72, 0, 1), opacity .3s; }
-.ql.on { opacity: 1; pointer-events: auto; }
+.ql { position: absolute; left: 500px; top: 205px; width: 600px; height: 390px; background: var(--s); border-radius: 16px; box-shadow: 0 0 0 1px var(--ln), 0 24px 60px rgb(0 0 0 / .35); overflow: hidden; display: flex; flex-direction: column; opacity: 0; pointer-events: none !important; transition: transform .5s cubic-bezier(.32, .72, 0, 1), opacity .3s; z-index: 3; }
+.ql.on { opacity: 1; pointer-events: auto !important; }
 .ql.isl { left: 540px; top: 6px; width: 520px; height: 330px; border-radius: 22px; transform-origin: 50% 0; }
 .ql .qh { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-bottom: 1px solid var(--ln); }
 .ql .qh .ttl { flex: 1; }
@@ -136,7 +159,7 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .qb pre, .qb .txt { margin: 0; padding: 14px 18px; font: 10.5px/1.6 Consolas, "Cascadia Mono", monospace; white-space: pre; overflow: hidden; height: 100%; }
 .qb .txt { font-family: "Segoe UI", system-ui, sans-serif; font-size: 11.5px; white-space: normal; }
 .qb .txt li { margin: 3px 0; }
-.qb .k { color: #c678dd; } .qb .s { color: #2aa87a; } .qb .f { color: #3b8eea; } .qb .c { color: var(--mut); }
+.k { color: #c678dd; } .s { color: #2aa87a; } .f { color: #3b8eea; } .c { color: var(--mut); }
 .qb .fgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 16px; }
 .qb .fgrid div { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 9px; color: var(--mut); }
 .qb .fgrid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
@@ -164,20 +187,28 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .chat p { margin: 0; max-width: 62%; padding: 7px 11px; border-radius: 12px; background: var(--w-side); font-size: 10.5px; }
 .chat p.me { align-self: flex-end; background: #d9f2e9; color: #172024; }
 .fw.vs pre { margin: 0; padding: 12px 16px; font: 10.5px/1.7 Consolas, monospace; }
-.glow { position: absolute; width: 300px; height: 300px; opacity: 0; pointer-events: none; }
+.glow { position: absolute; width: 300px; height: 300px; opacity: 0; pointer-events: none !important; }
 .glow.tl { left: -150px; top: -150px; } .glow.tr { right: -150px; top: -150px; } .glow.bl { left: -150px; bottom: -150px; } .glow.br { right: -150px; bottom: -150px; }
 .glow::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--ac) 75%, transparent), transparent); }
 .glow.go { animation: glow .9s ease-out; }
 @keyframes glow { 0% { opacity: 0; transform: scale(.4); } 25% { opacity: 1; } 100% { opacity: 0; transform: scale(1.15); } }
-.ctag { position: absolute; padding: 5px 12px; border-radius: 999px; background: var(--s); box-shadow: 0 0 0 1px var(--ln), 0 6px 16px rgb(0 0 0 / .2); font-weight: 600; font-size: 11px; opacity: 0; transform: scale(.7); transition: opacity .25s, transform .35s cubic-bezier(.3, 1.5, .5, 1); pointer-events: none; }
+.cring { position: absolute; width: 34px; height: 34px; border-radius: 50%; background: var(--s); box-shadow: inset 0 0 0 2px var(--ac), 0 4px 12px rgb(0 0 0 / .25); opacity: 0; transform: scale(.6); transition: opacity .15s, transform .25s cubic-bezier(.3, 1.5, .5, 1); pointer-events: none !important; }
+.cring i { position: absolute; inset: 6px; border-radius: 50%; background: var(--ac); transform: scale(0); }
+.cring.go { opacity: 1; transform: none; }
+.cring.go i { transform: scale(1); transition: transform var(--d, 1s) linear; }
+.cring.tl { left: 12px; top: 12px; } .cring.tr { right: 12px; top: 12px; } .cring.bl { left: 12px; bottom: 12px; } .cring.br { right: 12px; bottom: 12px; }
+.ctag { position: absolute; padding: 5px 12px; border-radius: 999px; background: var(--s); box-shadow: 0 0 0 1px var(--ln), 0 6px 16px rgb(0 0 0 / .2); font-weight: 600; font-size: 11px; opacity: 0; transform: scale(.7); transition: opacity .25s, transform .35s cubic-bezier(.3, 1.5, .5, 1); pointer-events: none !important; }
 .ctag.on { opacity: 1; transform: none; }
-.lock, .black { position: absolute; inset: 0; opacity: 0; pointer-events: none; transition: opacity .5s; }
+.lock, .black, .flashw { position: absolute; inset: 0; opacity: 0; pointer-events: none !important; transition: opacity .5s; }
 .lock { background: rgb(8 14 18 / .45); color: #fff; display: flex; flex-direction: column; align-items: center; padding-top: 170px; }
 .lock b { font: 300 120px/1 "Segoe UI Variable Display", "Segoe UI", system-ui; }
 .lock span { font-size: 18px; margin-top: 8px; }
 .lock small { position: absolute; bottom: 70px; font-size: 12px; opacity: .8; }
 .black { background: #000; transition: opacity .8s; }
-.lock.on, .black.on { opacity: 1; pointer-events: auto; }
+.lock.on, .black.on { opacity: 1; pointer-events: auto !important; }
+.flashw { background: #fff; transition: none; }
+.flashw.go { animation: fl .6s ease-out; }
+@keyframes fl { 0% { opacity: .85; } 100% { opacity: 0; } }
 .isum { width: 360px; padding: 14px 16px; left: 620px; top: 6px; }
 .isum .t { font: 300 40px/1 "Segoe UI Variable Display", "Segoe UI", system-ui; }
 .isum .np { margin-top: 12px; padding: 8px; border-radius: 12px; background: var(--s2); }
@@ -187,40 +218,40 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .dl-tile { position: absolute; left: 807px; top: 850px; width: 37px; height: 36px; border-radius: 9px; background: var(--tile); display: grid; place-items: center; cursor: pointer; transition: transform .2s; }
 .dl-tile:active { transform: scale(.92); }
 .dl-tile svg { width: 18px; height: 18px; fill: none; stroke: var(--fg); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-.dl-tile em { position: absolute; right: -3px; top: -3px; min-width: 13px; height: 13px; padding: 0 3px; border-radius: 7px; background: var(--ac); color: #0b2a22; font: 700 8px/13px "Segoe UI", system-ui; text-align: center; }
-.dl-card { position: absolute; left: 803px; top: 828px; width: 44px; z-index: 2; cursor: grab; opacity: 0; transform: scale(.3); pointer-events: none; transition: transform .5s cubic-bezier(.3, 1.3, .5, 1), opacity .25s; transition-delay: calc(var(--i) * 35ms); touch-action: none; }
+.dl-tile em { position: absolute; right: -3px; top: -3px; min-width: 13px; height: 13px; padding: 0 3px; border-radius: 7px; background: var(--ac); color: #0b2a22; font: 700 8px/13px "Segoe UI", system-ui; text-align: center; font-style: normal; }
+.dl-card { position: absolute; left: 803px; top: 828px; width: 44px; z-index: 2; cursor: grab; opacity: 0; transform: scale(.3); transform-origin: 0 0; pointer-events: none !important; transition: transform .5s cubic-bezier(.3, 1.3, .5, 1), opacity .25s; transition-delay: calc(var(--i) * 30ms); touch-action: none; }
 .dl-card .th { width: 44px; height: 44px; border-radius: 8px; overflow: hidden; display: grid; place-items: center; background: var(--s); box-shadow: 0 0 0 1px var(--ln), 0 4px 10px rgb(0 0 0 / .25); }
 .dl-card .th img { width: 100%; height: 100%; object-fit: cover; }
 .dl-card .th .doc { transform: scale(.6); }
 .dl-card .nm { position: absolute; right: 52px; top: 13px; padding: 2px 8px; border-radius: 999px; background: var(--s); box-shadow: 0 0 0 1px var(--ln); font-size: 9.5px; white-space: nowrap; }
-.dl.on .dl-card { opacity: 1; pointer-events: auto; transform: translate(var(--x), var(--y)) rotate(var(--r)); }
-.dl.grid .dl-card .nm { position: static; display: block; margin-top: 3px; padding: 0; background: none; box-shadow: none; text-align: center; font-size: 8.5px; width: 60px; margin-left: -8px; overflow: hidden; text-overflow: ellipsis; }
+.dl.on .dl-card { opacity: 1; pointer-events: auto !important; transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(var(--k)); }
+.dl.grid .dl-card .nm { position: static; display: block; margin-top: 3px; padding: 0; background: none; box-shadow: none; text-align: center; font-size: 8.5px; width: 76px; margin-left: -16px; overflow: hidden; text-overflow: ellipsis; }
+.dl.list .dl-card .nm { right: auto; left: 54px; top: 50%; transform: translateY(-50%); padding: 0; background: none; box-shadow: none; font-size: calc(10px / var(--k)); }
 .dl-card.drag { transition: none; cursor: grabbing; z-index: 5; }
 .dl-card.drag .nm { opacity: 0; }
 .dl-card.gone { transition: transform .35s ease-in, opacity .3s; opacity: 0 !important; }
-.dl-pan { left: 671px; width: 310px; height: 222px; bottom: 58px; padding: 10px 12px; }
+.dl-pan { bottom: 58px; padding: 10px 12px; }
 .dl-pan .head { justify-content: space-between; }
 .dl-pan .head span { color: var(--ac); font-weight: 600; }
-.ring { position: absolute; width: 44px; height: 44px; border-radius: 12px; box-shadow: 0 0 0 2.5px var(--ac), 0 0 18px color-mix(in srgb, var(--ac) 60%, transparent); opacity: 0; transform: scale(.8); transition: opacity .15s, transform .25s cubic-bezier(.3, 1.6, .5, 1); pointer-events: none; }
+.ring { position: absolute; width: 44px; height: 44px; border-radius: 12px; box-shadow: 0 0 0 2.5px var(--ac), 0 0 18px color-mix(in srgb, var(--ac) 60%, transparent); opacity: 0; transform: scale(.8); transition: opacity .15s, transform .25s cubic-bezier(.3, 1.6, .5, 1); pointer-events: none !important; }
 .ring.on { opacity: 1; transform: scale(1); }
 .ring.pulse { animation: pulse .5s; }
 @keyframes pulse { 0% { opacity: 1; transform: scale(1); } 100% { opacity: 0; transform: scale(1.5); } }
-.toast { position: absolute; left: 50%; top: 790px; padding: 7px 14px; border-radius: 999px; background: var(--s); box-shadow: 0 0 0 1px var(--ln), 0 8px 20px rgb(0 0 0 / .25); font-weight: 600; font-size: 11px; white-space: nowrap; opacity: 0; transform: translate(-50%, 8px); transition: opacity .25s, transform .35s cubic-bezier(.3, 1.4, .5, 1); pointer-events: none; }
-.toast.on { opacity: 1; transform: translate(-50%, 0); }
 
 /* 5. all apps */
-.apps { position: absolute; inset: 0; background: rgb(236 242 240 / .86); opacity: 0; transform: scale(1.04); transition: opacity .35s, transform .5s cubic-bezier(.32, .72, 0, 1); pointer-events: none; }
+.apps { position: absolute; inset: 0; background: rgb(236 242 240 / .86); opacity: 0; transform: scale(1.04); transition: opacity .35s, transform .5s cubic-bezier(.32, .72, 0, 1); pointer-events: none !important; }
 .world[data-t="dark"] .apps { background: rgb(10 14 16 / .86); }
-.apps.on { opacity: 1; transform: none; pointer-events: auto; }
+.apps.on { opacity: 1; transform: none; pointer-events: auto !important; }
 .search { position: absolute; left: 650px; top: 90px; width: 300px; height: 30px; border-radius: 999px; background: var(--s); box-shadow: 0 0 0 1px var(--ln); display: flex; align-items: center; gap: 8px; padding: 0 12px; }
 .search svg { width: 13px; height: 13px; fill: none; stroke: var(--mut); stroke-width: 2; }
-.search input { flex: 1; border: 0; outline: 0; background: none; font: inherit; font-size: 11.5px; color: var(--fg); }
+.search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: inherit; font-size: 11.5px; color: var(--fg); }
 .agrid { position: absolute; left: 404px; top: 170px; width: 792px; height: 560px; }
 .app { position: absolute; left: 0; top: 0; width: 132px; height: 116px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding-top: 10px; cursor: grab; transition: transform .45s cubic-bezier(.32, .72, 0, 1), opacity .3s; touch-action: none; }
+.nofold .app { cursor: pointer; }
 .app .sq { position: relative; width: 64px; height: 64px; border-radius: 16px; display: grid; place-items: center; transition: transform .25s cubic-bezier(.3, 1.6, .5, 1), box-shadow .2s; }
 .app .sq > img { width: 60px; height: 60px; }
 .app .sq > svg { width: 34px; height: 34px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.app .sq.c { background: var(--g); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .15), 0 3px 8px rgb(0 0 0 / .18); }
+.sq.c, .mini.c { background: var(--g); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .15), 0 3px 8px rgb(0 0 0 / .18); }
 .app span { font-size: 10.5px; max-width: 120px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .app.hide { opacity: 0; pointer-events: none; }
 .app.drag { transition: none; z-index: 4; cursor: grabbing; }
@@ -233,10 +264,22 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
 .fpan .head { justify-content: space-between; margin-bottom: 10px; }
 .fpan .head b { font-size: 15px; font-weight: 600; outline: 0; border-radius: 6px; padding: 2px 6px; }
 .fpan .head b:focus { box-shadow: 0 0 0 1.5px var(--ac); }
-.fpan .head button { padding: 4px 10px; border-radius: 999px; background: var(--s2); font-weight: 600; }
+.fpan .head button, .alist .fx { padding: 4px 10px; border-radius: 999px; background: var(--s2); font-weight: 600; }
 .fpan .fl { display: flex; flex-wrap: wrap; gap: 6px 0; }
 .fpan .app { position: static; width: 110px; height: auto; cursor: default; transition: none; }
-@media (prefers-reduced-motion: reduce) { .world, .pnl, .ql, .win, .fw, .dl-card, .app, .ctag, .pick-thumb { transition-duration: .01s !important; } .glow.go, .ring.pulse { animation: none; } }
+.alist { left: 610px; top: 6px; width: 380px; padding: 12px 12px 10px; }
+.alist .search { position: static; width: auto; height: 26px; margin-bottom: 8px; }
+.alist .rows { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
+.alist .ar { display: flex; align-items: center; gap: 7px; padding: 4px 6px; border-radius: 8px; cursor: pointer; font-size: 10.5px; white-space: nowrap; overflow: hidden; }
+.alist .ar:hover { background: var(--s2); }
+.alist .ar.sub { padding-left: 22px; }
+.alist .ar em { margin-left: auto; font-style: normal; color: var(--mut); }
+.mini { width: 18px; height: 18px; border-radius: 5px; flex: none; display: grid; place-items: center; }
+.mini > svg { width: 12px; height: 12px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+img.mini { object-fit: contain; }
+.mini.fq { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; padding: 2px; background: var(--s2); }
+.mini.fq > * { width: 6px; height: 6px; border-radius: 2px; }
+@media (prefers-reduced-motion: reduce) { .world, .pnl, .ql, .fw, .dl-card, .app, .ctag, .pick-thumb, .sw::after { transition-duration: .01s !important; } .glow.go, .ring.pulse, .flashw.go { animation: none; } }
 </style>
 </head>
 <body>
@@ -244,7 +287,7 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
   <div class="top">
     <div>
       <h1>Пять идей для PoDee</h1>
-      <p class="sub">Подсмотрены в PearUI и нарисованы поверх настоящего рабочего стола PoDee. Всё нажимается: двигайте ползунки, жмите пробел, тащите файлы и значки</p>
+      <p class="sub">Подсмотрены в PearUI и нарисованы поверх настоящего рабочего стола PoDee. Под экраном настройки, как будут в программе, и стоят они так, как будет по умолчанию: всё, что срабатывает само, выключено. Включайте и пробуйте</p>
     </div>
     <button class="theme" id="theme" type="button" aria-label="Светлая или тёмная">
       <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg>
@@ -273,9 +316,10 @@ h1 { font-size: clamp(26px, 4vw, 36px); line-height: 1.15; margin: 0 0 8px; font
       <div class="part" id="p-ap"></div>
     </div>
   </div>
-  <div class="below" id="below"></div>
+  <div class="hintrow"><span class="hint" id="hint"></span><span id="act"></span></div>
+  <div class="set" id="set"></div>
   <p class="cap" id="cap"></p>
-  <p class="note">В PoDee каждая из этих вещей будет отдельным модулем: выключили в «Настройки → Модули», и её нет, фоновой работы тоже нет. Это прототипы, а не снимки программы: в PoDee пока ничего из этого нет</p>
+  <p class="note">В PoDee каждая из этих вещей будет отдельным модулем: выключили, и её нет, фоновой работы тоже нет. Ничего не срабатывает в играх и в полноэкранных окнах, пока вы сами это не разрешите. Это прототипы, а не снимки программы: в PoDee пока ничего из этого нет</p>
 </main>
 <script>
 (() => {
@@ -287,6 +331,15 @@ const stage = $("#stage"), world = $("#world");
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 // a picture dragged by the browser itself would cancel our own dragging
 world.addEventListener("dragstart", (e) => e.preventDefault());
+
+// the settings of every idea, as PoDee would ship them: whatever acts by itself starts off
+const S = {
+  mix: { on: true, from: "island", who: "playing", meters: true, wheel: true },
+  ql: { on: false, key: "space", at: "center", where: "explorer" },
+  hc: { on: false, tl: "none", tr: "none", bl: "none", br: "none", how: "d03", ring: true },
+  dl: { on: false, view: "fan", n: 6, drag: true, badge: true },
+  ap: { on: false, open: "start", view: "grid", folders: true, search: true },
+};
 
 // ---------- light and dark: the page and the desktop together ----------
 const root = document.documentElement;
@@ -316,7 +369,6 @@ const aim = (cx, cy, z, now) => {
   world.style.transform = `translate(${tx}px, ${ty}px) scale(${s})`;
 };
 new ResizeObserver(() => aim(cam.cx, cam.cy, cam.z, true)).observe(stage);
-// a point of the page in the world's pixels
 const toWorld = (e) => { const r = stage.getBoundingClientRect(); return { x: (e.clientX - r.left - stage.clientLeft - cam.tx) / cam.s, y: (e.clientY - r.top - stage.clientTop - cam.ty) / cam.s }; };
 const hot = (parent, x, y, w, h, fn, label) => {
   const b = document.createElement("button");
@@ -327,6 +379,10 @@ const hot = (parent, x, y, w, h, fn, label) => {
 const svg = (d, vb = "0 0 24 24") => `<svg viewBox="${vb}" aria-hidden="true">${d}</svg>`;
 const SPK = svg('<path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>');
 const SPK_OFF = svg('<path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/>');
+// a short line on the screen itself
+const wtoast = (part, y) => { const t = document.createElement("div"); t.className = "wt"; t.style.top = y + "px"; part.append(t);
+  return (text) => { t.textContent = text; t.classList.add("on"); clearTimeout(t.h); t.h = setTimeout(() => t.classList.remove("on"), 1600); }; };
+const flashHint = () => { const h = $("#hint"); h.classList.remove("flash"); void h.offsetWidth; h.classList.add("flash"); };
 
 // the dock's tiles, measured on the screenshot: [x of the left edge, name, what it does with a file]
 const TILES = [[540, "explorer", "Показать в Проводнике"], [581, "edge", "Открыть в Edge"], [623, "chrome", "Открыть в Chrome"], [665, "telegram", "Отправить в Telegram"], [715, "code", "Открыть в VS Code"], [757, "steam", "Открыть в Steam"]];
@@ -345,18 +401,24 @@ pMix.innerHTML = `<div class="pnl mix" id="mix"><div class="in">
   <div class="row head"><span class="ttl">Звук</span><span class="dev">Динамики Realtek ${svg('<path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2"/>')}</span></div>
   <div class="mrow master"><span class="ic spk">${SPK}</span><span><b>Все звуки</b></span>${slider(0.8)}<span class="mut" style="text-align:right">80</span></div>
   ${MIX.map((a, i) => `<div class="mrow" data-i="${i}"><img src="${ICON(a.ic)}" alt="" /><span><b>${a.n}</b><small>${a.s}</small></span><span class="meter">${"<i></i>".repeat(5)}</span>${slider(a.v)}<button class="mute" type="button" aria-label="Выключить звук ${a.n}">${SPK}</button></div>`).join("")}
-</div></div>
-<div class="ring" id="vol-ring" style="left:927px;top:846px;width:84px;height:44px"></div>`;
+</div></div>`;
 const mix = $("#mix");
+const mixToast = wtoast(pMix, 800);
 let mixAt = "island";
 const placeMix = () => {
   mix.classList.toggle("from-bottom", mixAt === "dock");
   Object.assign(mix.style, mixAt === "dock" ? { left: "758px", top: "auto", bottom: "58px" } : { left: "590px", top: "6px", bottom: "auto" });
 };
+const mixOpen = (at) => {
+  if (!S.mix.on) return flashHint();
+  if (mix.classList.contains("on") && mixAt === at) return mix.classList.remove("on");
+  const was = mix.classList.contains("on");
+  mix.classList.remove("on");
+  setTimeout(() => { mixAt = at; placeMix(); aim(...IDEAS.mix.cam()); mix.classList.add("on"); }, was ? 300 : 0);
+};
 placeMix();
-hot(pMix, 751, 0, 108, 32, () => mixAt === "island" && mix.classList.toggle("on"), "Открыть остров");
-hot(pMix, 931, 850, 76, 36, () => mixAt === "dock" && mix.classList.toggle("on"), "Звук на панели задач");
-// dragging a slider: its own on-screen box says where the pointer is, whatever the camera does
+hot(pMix, 751, 0, 108, 32, () => (S.mix.from !== "dock" ? mixOpen("island") : flashHint()), "Остров");
+const volHot = hot(pMix, 931, 850, 76, 36, () => (S.mix.from !== "island" ? mixOpen("dock") : flashHint()), "Звук на панели задач");
 const setSl = (sl, v) => {
   v = Math.max(0, Math.min(1, v));
   sl.querySelector(".fill").style.transform = `scaleX(${v})`;
@@ -366,6 +428,14 @@ const setSl = (sl, v) => {
   if (row.classList.contains("master")) row.lastElementChild.textContent = Math.round(v * 100);
   else MIX[row.dataset.i].v = v;
 };
+// the wheel over the sound icons changes the program on screen (Chrome here)
+volHot.addEventListener("wheel", (e) => {
+  if (!S.mix.on || !S.mix.wheel) return;
+  e.preventDefault();
+  const sl = $('.mrow[data-i="0"] .sl', mix);
+  setSl(sl, MIX[0].v + (e.deltaY < 0 ? 0.05 : -0.05));
+  mixToast(`Chrome: ${Math.round(MIX[0].v * 100)} %`);
+}, { passive: false });
 $$(".sl", mix).forEach((sl) => {
   const go = (e) => { const r = sl.getBoundingClientRect(); setSl(sl, (e.clientX - r.left) / r.width); };
   sl.addEventListener("pointerdown", (e) => { e.stopPropagation(); sl.setPointerCapture(e.pointerId); go(e); sl.onpointermove = go; });
@@ -373,7 +443,6 @@ $$(".sl", mix).forEach((sl) => {
   sl.addEventListener("keydown", (e) => { const d = e.key === "ArrowRight" ? 0.05 : e.key === "ArrowLeft" ? -0.05 : 0; if (d) { e.preventDefault(); setSl(sl, +sl.getAttribute("aria-valuenow") / 100 + d); } });
 });
 $$(".mute", mix).forEach((b) => (b.onclick = () => { const row = b.closest(".mrow"); const off = row.classList.toggle("off"); b.innerHTML = off ? SPK_OFF : SPK; }));
-// the level meters, only while this idea is on screen
 let meterT = 0;
 const meters = () => {
   $$(".mrow[data-i]", mix).forEach((row) => {
@@ -381,8 +450,15 @@ const meters = () => {
     $$(".meter i", row).forEach((bar, k) => { const lv = on ? (0.25 + Math.random() * 0.75) * (0.35 + a.v * 0.65) * (1 - k * 0.12) : 0.08; bar.style.transform = `scaleY(${Math.max(0.08, lv)})`; });
   });
 };
+const mixApply = () => {
+  $$(".mrow[data-i]", mix).forEach((row) => (row.hidden = S.mix.who === "playing" && MIX[row.dataset.i].quiet));
+  mix.classList.toggle("nometer", !S.mix.meters);
+  if (!S.mix.on) mix.classList.remove("on");
+  else if (S.mix.from === "dock" && mixAt === "island" && mix.classList.contains("on")) mixOpen("dock");
+  else if (S.mix.from === "island" && mixAt === "dock" && mix.classList.contains("on")) mixOpen("island");
+};
 
-// ======================= 2. look inside a file with Space =======================
+// ======================= 2. look inside a file =======================
 const FILES = [
   { n: "Дом у леса.jpg", t: "img", src: IMG + "mc-house.webp", app: "Фото" },
   { n: "Холмы.jpg", t: "img", src: IMG + "analog-hills-light.webp", app: "Фото" },
@@ -393,17 +469,22 @@ const FILES = [
   { n: "Голосовое.mp3", t: "aud", ext: "MP3", c: "#8e5bd6", app: "Музыка" },
   { n: "Сатурн.png", t: "img", src: IMG + "dots-planet-dark.webp", app: "Фото" },
 ];
+const DESK = [5, 1];
 const thumbOf = (f) => f.t === "img" ? `<img src="${f.src}" alt="" />` : f.t === "dir" ? `<i class="fold"></i>` : `<i class="doc" style="--c:${f.c}"><b>${f.ext}</b></i>`;
 const pQl = $("#p-ql");
-pQl.innerHTML = `<div class="win" id="ex">
+pQl.innerHTML = `${DESK.map((fi, k) => `<div class="file dfile" data-src="desk" data-k="${k}" style="left:262px;top:${190 + k * 118}px"><span class="thumb">${thumbOf(FILES[fi])}</span><span>${FILES[fi].n}</span></div>`).join("")}
+<div class="win" id="ex">
   <div class="bar"><span class="tab"><img src="${ICON("explorer")}" alt="" />Загрузки</span><span class="ctl"><i>&#x2013;</i><i>&#x25A1;</i><i>&#x2715;</i></span></div>
   <div class="tool"><span>&#x2190;</span><span>&#x2192;</span><span>&#x2191;</span><span class="addr">Этот компьютер › Загрузки</span></div>
   <div class="body"><div class="side"><div>Главная</div><div>Рабочий стол</div><div class="sel">Загрузки</div><div>Документы</div><div>Изображения</div><div>Музыка</div></div>
-  <div class="files">${FILES.map((f, i) => `<div class="file" data-i="${i}"><span class="thumb">${thumbOf(f)}</span><span>${f.n}</span></div>`).join("")}</div></div>
+  <div class="files">${FILES.map((f, i) => `<div class="file" data-src="ex" data-k="${i}"><span class="thumb">${thumbOf(f)}</span><span>${f.n}</span></div>`).join("")}</div></div>
 </div>
 <div class="ql" id="ql"><div class="qh"><span class="ttl"></span><button class="chipw" type="button"></button></div><div class="qb"></div></div>`;
 const ql = $("#ql");
-let qlSel = 0, qlOpen = false, qlAt = "center";
+const qlToast = wtoast(pQl, 640);
+let sel = { src: "ex", k: 0 }, qlOpen = false;
+const fileOf = () => FILES[sel.src === "ex" ? sel.k : DESK[sel.k]];
+const selEl = () => $(`.file[data-src="${sel.src}"][data-k="${sel.k}"]`, pQl);
 const CODE = `<span class="k">import</span> { invoke } <span class="k">from</span> <span class="s">"@tauri-apps/api/core"</span>;
 
 <span class="c">// the island opens where the pointer is</span>
@@ -417,12 +498,12 @@ const bodyOf = (f) => {
   if (f.t === "code") return `<pre>${CODE}</pre>`;
   if (f.t === "txt") return `<div class="txt"><ul><li>Молоко</li><li>Хлеб, чёрный</li><li>Корм Барсику</li><li>Яблоки, 1 кг</li><li>Батарейки AA</li></ul></div>`;
   if (f.t === "dir") return `<div class="fgrid">${["mc-house", "analog-hills-light", "dots-planet-dark", "pody-clouds-light"].map((s, k) => `<div><img src="${IMG}${s}.webp" alt="" />IMG_04${12 + k}.jpg</div>`).join("")}</div>`;
-  if (f.t === "pdf") return `<div class="page"><h4>Посадочный талон</h4><div>Алматы → Стамбул</div><div class="big">KC 911</div><div>Место 14A · Выход 7 · 08:40</div><div class="code"></div></div>`;
+  if (f.t === "pdf") return `<div class="page"><h4>Посадочный талон</h4><div>Алматы → Стамбул</div><div class="big">KC 911</div><div>Место 14A, выход 7, 08:40</div><div class="code"></div></div>`;
   const bars = Array.from({ length: 48 }, (_, k) => `<i style="height:${12 + Math.round(Math.abs(Math.sin(k * 1.7) * 40 + Math.sin(k * 0.45) * 18))}px"${k < 13 ? ' class="p"' : ""}></i>`).join("");
   return `<div class="aud"><div class="wave">${bars}</div><button class="play" type="button" aria-label="Слушать">${svg('<path d="M8 5v14l11-7z"/>')}</button><span class="mut">0:12 / 0:48</span></div>`;
 };
 const fillQl = (swap) => {
-  const f = FILES[qlSel], qb = $(".qb", ql);
+  const f = fileOf(), qb = $(".qb", ql);
   $(".ttl", ql).textContent = f.n;
   $(".chipw", ql).textContent = "Открыть: " + f.app;
   if (swap && !reduce) { qb.classList.add("swap"); void qb.offsetWidth; }
@@ -431,16 +512,21 @@ const fillQl = (swap) => {
   const play = $(".play", qb);
   if (play) play.onclick = () => { let k = 13; const bars = $$(".wave i", qb); clearInterval(play.t); play.t = setInterval(() => { if (k >= bars.length || !qlOpen) return clearInterval(play.t); bars[k++].classList.add("p"); }, 90); };
 };
-const selFile = (i) => { qlSel = (i + FILES.length) % FILES.length; $$(".file", pQl).forEach((el, k) => el.classList.toggle("sel", k === qlSel)); };
+const setSel = (src, k) => {
+  const n = src === "ex" ? FILES.length : DESK.length;
+  sel = { src, k: (k + n) % n };
+  $$(".file", pQl).forEach((el) => el.classList.toggle("sel", el.dataset.src === sel.src && +el.dataset.k === sel.k));
+};
 // the card grows out of the file it shows (or out of the island) and goes back into it
 const fromFile = () => {
-  if (qlAt === "island") return "translateY(-8px) scale(.25, .1)";
-  const a = $$(".file", pQl)[qlSel].querySelector(".thumb").getBoundingClientRect(), b = ql.getBoundingClientRect();
+  if (S.ql.at === "island") return "translateY(-8px) scale(.25, .1)";
+  const a = selEl().querySelector(".thumb").getBoundingClientRect(), b = ql.getBoundingClientRect();
   if (!b.width) return "scale(.2)";
   return `translate(${(a.left + a.width / 2 - b.left - b.width / 2) / cam.s}px, ${(a.top + a.height / 2 - b.top - b.height / 2) / cam.s}px) scale(${a.width / b.width})`;
 };
 const openQl = (on) => {
   if (on === qlOpen) return;
+  if (on && sel.src === "desk" && S.ql.where === "explorer") { qlToast("На рабочем столе просмотр выключен в настройках"); return; }
   qlOpen = on;
   if (on) {
     fillQl();
@@ -448,13 +534,19 @@ const openQl = (on) => {
     ql.style.transition = ""; ql.classList.add("on"); ql.style.transform = "none";
   } else { ql.style.transform = fromFile(); ql.classList.remove("on"); }
 };
-const placeQl = () => { ql.classList.toggle("isl", qlAt === "island"); };
+const KEYS = { space: "пробел", ctrl: "Ctrl + пробел", alt: "Alt + пробел" };
+const keyOk = (e) => e.code === "Space" && (S.ql.key === "space" ? !e.ctrlKey && !e.altKey : S.ql.key === "ctrl" ? e.ctrlKey : e.altKey);
+const qlPress = () => { if (!S.ql.on) return flashHint(); openQl(!qlOpen); };
 $$(".file", pQl).forEach((el) => {
-  el.onclick = () => { selFile(+el.dataset.i); if (qlOpen) fillQl(true); stage.focus({ preventScroll: true }); };
-  el.ondblclick = () => openQl(!qlOpen);
+  el.onclick = () => { setSel(el.dataset.src, +el.dataset.k); if (qlOpen) { if (sel.src === "desk" && S.ql.where === "explorer") openQl(false); else fillQl(true); } stage.focus({ preventScroll: true }); };
 });
 ql.addEventListener("click", (e) => e.stopPropagation());
-selFile(0);
+setSel("ex", 0);
+const qlApply = (k) => {
+  if (!S.ql.on) openQl(false);
+  if (k === "at") { const was = qlOpen; openQl(false); setTimeout(() => { ql.classList.toggle("isl", S.ql.at === "island"); if (was) openQl(true); }, 380); }
+  if (k === "where" && qlOpen && sel.src === "desk" && S.ql.where === "explorer") openQl(false);
+};
 
 // ======================= 3. hot corners =======================
 const pHc = $("#p-hc");
@@ -462,103 +554,143 @@ pHc.innerHTML = `<div id="wins">
   <div class="fw tg"><div class="bar"><img src="${ICON("telegram")}" alt="" />Telegram</div><div class="chat"><p>Привет! Скинешь фото с выходных?</p><p class="me">Сейчас, только найду</p><p>И билеты не забудь</p><p class="me">Уже в загрузках</p></div></div>
   <div class="fw vs"><div class="bar"><img src="${ICON("code")}" alt="" />island.ts — Visual Studio Code</div><pre>${CODE}</pre></div>
 </div>
-${["tl", "tr", "bl", "br"].map((c) => `<div class="glow ${c}"></div><div class="ctag" data-c="${c}"></div>`).join("")}
+${["tl", "tr", "bl", "br"].map((c) => `<div class="glow ${c}"></div><div class="cring ${c}"><i></i></div><div class="ctag" data-c="${c}"></div>`).join("")}
 <div class="pnl isum" id="isum"><div class="in"><div class="t">14:15</div><div class="mut">Воскресенье, 29 ноября</div><div class="row np"><i></i><span><b>Warm Evening</b><br /><span class="mut">Pody Lab</span></span></div></div></div>
+<div class="flashw" id="flashw"></div>
 <div class="lock" id="lock"><b>14:15</b><span>Воскресенье, 29 ноября</span><small>Нажмите, чтобы войти</small></div>
 <div class="black" id="black"></div>`;
-const TAGPOS = { tl: "left:34px;top:30px", tr: "right:34px;top:40px", bl: "left:34px;bottom:70px", br: "right:34px;bottom:70px" };
+const TAGPOS = { tl: "left:56px;top:20px", tr: "right:56px;top:40px", bl: "left:56px;bottom:22px", br: "right:56px;bottom:22px" };
 $$(".ctag", pHc).forEach((t) => (t.style.cssText = TAGPOS[t.dataset.c]));
-const ACTS = { none: "Ничего", desk: "Показать стол", isl: "Открыть остров", lock: "Заблокировать", off: "Выключить экран" };
-const corners = { tl: "desk", tr: "isl", bl: "lock", br: "off" };
+const ACTS = { none: "Ничего", desk: "Показать стол", isl: "Открыть остров", media: "Музыка: пауза и дальше", shot: "Снимок экрана", lock: "Заблокировать", off: "Погасить экран" };
+const SHARP = ["lock", "off"];
+let playing = true;
 const doAct = (c) => {
-  const a = corners[c];
-  if (a === "none") return;
+  const a = S.hc[c];
   const g = $(`.glow.${c}`, pHc); g.classList.remove("go"); void g.offsetWidth; g.classList.add("go");
-  const t = $(`.ctag[data-c="${c}"]`, pHc); t.textContent = ACTS[a]; t.classList.add("on"); clearTimeout(t.h); t.h = setTimeout(() => t.classList.remove("on"), 1200);
+  let tag = ACTS[a];
   if (a === "desk") $("#wins").classList.toggle("away");
   if (a === "isl") $("#isum").classList.toggle("on");
+  if (a === "media") { playing = !playing; tag = playing ? "Играет дальше" : "Пауза"; }
+  if (a === "shot") { const f = $("#flashw"); f.classList.remove("go"); void f.offsetWidth; f.classList.add("go"); tag = "Снимок сохранён"; }
   if (a === "lock") $("#lock").classList.add("on");
   if (a === "off") { $("#black").classList.add("on"); $("#black").wake = Date.now() + 700; }
+  const t = $(`.ctag[data-c="${c}"]`, pHc); t.textContent = tag; t.classList.add("on"); clearTimeout(t.h); t.h = setTimeout(() => t.classList.remove("on"), 1300);
 };
 $("#lock").onclick = () => $("#lock").classList.remove("on");
 let inCorner = null, cornerT = 0;
+const ringOff = () => $$(".cring", pHc).forEach((r) => r.classList.remove("go"));
 const cornerAt = (p) => { const e = 34; const h = p.x < e ? "l" : p.x > 1600 - e ? "r" : ""; const v = p.y < e ? "t" : p.y > 900 - e ? "b" : ""; return h && v ? v + h : null; };
 const onCornerMove = (e) => {
   if (cur !== "hc") return;
   const bl = $("#black"); if (bl.classList.contains("on") && Date.now() > bl.wake) bl.classList.remove("on");
-  const c = cornerAt(toWorld(e));
+  let c = cornerAt(toWorld(e));
+  if (c && (!S.hc.on || S.hc[c] === "none" || (S.hc.how === "ctrl" && !e.ctrlKey))) c = null;
   if (c === inCorner) return;
-  inCorner = c; clearTimeout(cornerT);
-  if (c) cornerT = setTimeout(() => doAct(c), e.pointerType === "mouse" ? 120 : 0);
+  inCorner = c; clearTimeout(cornerT); ringOff();
+  if (!c) return;
+  let d = { now: 0, d03: 300, d1: 1000, ctrl: 0 }[S.hc.how];
+  if (S.hc.ring && SHARP.includes(S.hc[c])) d = Math.max(d, 1000);
+  if (e.pointerType !== "mouse") d = Math.min(d, 600);
+  if (!d) return doAct(c);
+  // a filling dot in the corner: leave before it fills, and nothing happens
+  const r = $(`.cring.${c}`, pHc); r.style.setProperty("--d", d + "ms"); void r.offsetWidth; r.classList.add("go");
+  cornerT = setTimeout(() => { ringOff(); doAct(c); }, d);
 };
 stage.addEventListener("pointermove", onCornerMove);
 stage.addEventListener("pointerdown", onCornerMove);
-stage.addEventListener("pointerleave", () => { inCorner = null; clearTimeout(cornerT); });
+stage.addEventListener("pointerleave", () => { inCorner = null; clearTimeout(cornerT); ringOff(); });
+const hcReset = () => { $("#lock").classList.remove("on"); $("#black").classList.remove("on"); $("#isum").classList.remove("on"); $("#wins").classList.remove("away"); };
 
 // ======================= 4. downloads on the taskbar =======================
 const DL = [
-  { n: "Билеты.pdf", t: "pdf", ext: "PDF", c: "#d64541" },
+  { n: "Билеты.pdf", ext: "PDF", c: "#d64541" },
   { n: "Дом у леса.jpg", src: IMG + "mc-house.webp" },
   { n: "PoDee_1.10.7_x64.exe", src: ICON("pody"), pad: 1 },
-  { n: "Голосовое.mp3", t: "aud", ext: "MP3", c: "#8e5bd6" },
-  { n: "Отчёт.docx", t: "doc", ext: "DOC", c: "#2b5fb3" },
+  { n: "Голосовое.mp3", ext: "MP3", c: "#8e5bd6" },
+  { n: "Отчёт.docx", ext: "DOC", c: "#2b5fb3" },
   { n: "Холмы.jpg", src: IMG + "analog-hills-light.webp" },
+  { n: "Сатурн.png", src: IMG + "dots-planet-dark.webp" },
+  { n: "Договор.pdf", ext: "PDF", c: "#d64541" },
+  { n: "Облака.jpg", src: IMG + "pody-clouds-light.webp" },
+  { n: "Таблица.xlsx", ext: "XLS", c: "#1f8a4c" },
+  { n: "Архив.zip", ext: "ZIP", c: "#8a6d3b" },
+  { n: "Заметки.txt", ext: "TXT", c: "#5b7083" },
 ];
 const pDl = $("#p-dl");
 pDl.innerHTML = `<div class="pnl from-bottom dl-pan" id="dlpan"><div class="in"><div class="row head"><span class="ttl">Загрузки</span><span>Открыть папку</span></div></div></div>
 <div class="dl" id="dl">${DL.map((f, i) => `<div class="dl-card" data-i="${i}" style="--i:${i}"><div class="th">${f.src ? `<img src="${f.src}" alt=""${f.pad ? ' style="object-fit:contain;padding:5px"' : ""} />` : `<i class="doc" style="--c:${f.c}"><b>${f.ext}</b></i>`}</div><span class="nm">${f.n}</span></div>`).join("")}</div>
-<button class="dl-tile" id="dltile" type="button" aria-label="Загрузки">${svg('<path d="M12 4v10M7.5 9.5L12 14l4.5-4.5M5 15v3.5h14V15"/>')}<em>${DL.length}</em></button>
-<div class="ring" id="dlring"></div><div class="toast" id="dltoast"></div>`;
-const dl = $("#dl"), dlpan = $("#dlpan");
-let dlAt = "fan";
-// where each card stands: a fan curving up and to the right, or a 3x2 grid in a panel
+<button class="dl-tile" id="dltile" type="button" aria-label="Загрузки">${svg('<path d="M12 4v10M7.5 9.5L12 14l4.5-4.5M5 15v3.5h14V15"/>')}<em>3</em></button>
+<div class="ring" id="dlring"></div>`;
+const dl = $("#dl"), dlpan = $("#dlpan"), dlToast = wtoast(pDl, 790);
+let dlTop = 500;
+// where each card stands: a fan curving up and to the right, a grid or a list in a panel
 const layDl = () => {
-  dl.classList.toggle("grid", dlAt === "grid");
+  const n = S.dl.n, v = S.dl.view;
+  dl.classList.toggle("grid", v === "grid"); dl.classList.toggle("list", v === "list");
+  let ph = 0, pl = 0, pw = 0;
+  if (v === "grid") { ph = Math.ceil(n / 3) * 84 + 42; pw = 310; pl = 826 - pw / 2; }
+  if (v === "list") { ph = n * (n <= 6 ? 46 : n <= 9 ? 36 : 30) + 42; pw = 250; pl = 826 - pw / 2; }
+  const pt = 842 - ph;
+  if (ph) Object.assign(dlpan.style, { left: pl + "px", width: pw + "px", height: ph + "px" });
+  const step = n <= 6 ? 52 : n <= 9 ? 40 : 31, fk = n <= 6 ? 1 : n <= 9 ? 0.82 : 0.66;
+  const rowH = n <= 6 ? 46 : n <= 9 ? 36 : 30;
   $$(".dl-card", dl).forEach((c, i) => {
-    let x, y, r;
-    if (dlAt === "fan") { x = Math.round(i * i * 3.2 + i * 2); y = -36 - i * 52; r = i * 2.2 + "deg"; }
-    else { x = -126 + (i % 3) * 86 + 18; y = -186 + Math.floor(i / 3) * 84 + 10 + 22; r = "0deg"; }
-    c.style.setProperty("--x", x + "px"); c.style.setProperty("--y", y + "px"); c.style.setProperty("--r", r);
+    c.hidden = i >= n;
+    let x, y, r = 0, k = 1;
+    if (v === "fan") { x = Math.round((i * i * 3.2 + i * 2) * (6 / n)); y = -36 - i * step; r = i * 2.2 * (6 / n); k = fk; }
+    else if (v === "grid") { x = pl + 14 + 26 + (i % 3) * 96 - 803; y = pt + 34 + Math.floor(i / 3) * 84 - 828; }
+    else { k = (rowH - 6) / 44; x = pl + 12 - 803; y = pt + 36 + i * rowH - 828; }
+    c.style.setProperty("--x", x + "px"); c.style.setProperty("--y", y + "px"); c.style.setProperty("--r", r + "deg"); c.style.setProperty("--k", k);
   });
+  dlTop = v === "fan" ? 828 - 36 - (n - 1) * step - 6 : pt - 6;
 };
-layDl();
-const dlOpen = (on) => { dl.classList.toggle("on", on); dlpan.classList.toggle("on", on && dlAt === "grid"); };
+const dlCam = () => { const z = Math.min(2, 900 / (920 - dlTop)); return [800, 900 - 450 / z, z]; };
+const dlOpen = (on) => { dl.classList.toggle("on", on); dlpan.classList.toggle("on", on && S.dl.view !== "fan"); };
 $("#dltile").onclick = () => dlOpen(!dl.classList.contains("on"));
-// a card dragged onto a program's tile opens with it
-const ring = $("#dlring"), toast = $("#dltoast");
+const ring = $("#dlring");
 const tileAt = (p) => TILES.find(([x]) => p.x > x - 6 && p.x < x + TW + 6 && p.y > TY - 14 && p.y < TY + TW + 10);
 $$(".dl-card", dl).forEach((c) => {
   let start = null, over = null;
   c.addEventListener("pointerdown", (e) => {
     if (!dl.classList.contains("on")) return;
     e.stopPropagation(); c.setPointerCapture(e.pointerId);
-    const p = toWorld(e); start = { p, x: parseFloat(c.style.getPropertyValue("--x")), y: parseFloat(c.style.getPropertyValue("--y")) };
+    if (!S.dl.drag) { start = { click: true }; return; }
+    start = { p: toWorld(e), x: parseFloat(c.style.getPropertyValue("--x")), y: parseFloat(c.style.getPropertyValue("--y")) };
     c.classList.add("drag");
   });
   c.addEventListener("pointermove", (e) => {
-    if (!start) return;
+    if (!start || start.click) return;
     const p = toWorld(e);
     c.style.transform = `translate(${start.x + p.x - start.p.x}px, ${start.y + p.y - start.p.y}px) scale(.9)`;
     over = tileAt(p);
-    if (over) { Object.assign(ring.style, { left: over[0] - 4 + "px", top: TY - 4 + "px" }); ring.classList.add("on"); toast.textContent = over[2]; toast.classList.add("on"); }
-    else { ring.classList.remove("on"); toast.classList.remove("on"); }
+    if (over) { Object.assign(ring.style, { left: over[0] - 4 + "px", top: TY - 4 + "px" }); ring.classList.add("on"); dlToast(over[2]); }
+    else ring.classList.remove("on");
   });
   const end = () => {
     if (!start) return;
+    const f = DL[c.dataset.i];
+    if (start.click) { start = null; dlToast(`Открыт ${f.n}`); return; }
     start = null; c.classList.remove("drag");
     if (over) {
-      const f = DL[c.dataset.i], to = over;
-      c.classList.add("gone"); c.style.transform = `translate(${to[0] - 803 + 18 - 22}px, ${TY - 828 + 18 - 22}px) scale(.2)`;
+      const to = over;
+      c.classList.add("gone"); c.style.transform = `translate(${to[0] + 18 - 803 - 4}px, ${TY + 18 - 828 - 4}px) scale(.2)`;
       ring.classList.remove("on"); void ring.offsetWidth; ring.classList.add("pulse");
-      toast.textContent = `${f.n}: ${to[2][0].toLowerCase()}${to[2].slice(1)}`; toast.classList.add("on");
-      setTimeout(() => { ring.classList.remove("pulse"); c.classList.remove("gone"); c.style.transform = ""; toast.classList.remove("on"); }, 1500);
+      dlToast(`${f.n}: ${to[2][0].toLowerCase()}${to[2].slice(1)}`);
+      setTimeout(() => { ring.classList.remove("pulse"); c.classList.remove("gone"); c.style.transform = ""; }, 1500);
     } else c.style.transform = "";
     over = null;
   };
   c.addEventListener("pointerup", end); c.addEventListener("pointercancel", end);
 });
+const dlApply = (k) => {
+  $("#dltile").hidden = !S.dl.on;
+  $("#dltile em").hidden = !S.dl.badge;
+  if (!S.dl.on) return dlOpen(false);
+  if (k === "view" || k === "n") { const was = dl.classList.contains("on"); dlOpen(false); setTimeout(() => { layDl(); aim(...dlCam()); if (was) dlOpen(true); }, 280); }
+  if (k === "on") { layDl(); aim(...dlCam()); setTimeout(() => cur === "dl" && dlOpen(true), 500); }
+};
 
-// ======================= 5. all apps, folders by dragging =======================
+// ======================= 5. all apps =======================
 const G = (a, b) => `linear-gradient(160deg, ${a}, ${b})`;
 const APPS = [
   { n: "Проводник", ic: "explorer" }, { n: "Edge", ic: "edge", k: "web" }, { n: "Chrome", ic: "chrome", k: "web" }, { n: "Telegram", ic: "telegram" },
@@ -576,16 +708,19 @@ const APPS = [
 ];
 const sqOf = (a) => a.ic ? `<span class="sq"><img src="${ICON(a.ic)}" alt="" /></span>` : `<span class="sq c" style="--g:${a.g}">${svg(a.s)}</span>`;
 const miniOf = (a) => a.ic ? `<img src="${ICON(a.ic)}" alt="" />` : `<svg viewBox="0 0 24 24" style="background:${a.g}">${a.s}</svg>`;
+const rowIcon = (a) => a.ic ? `<img class="mini" src="${ICON(a.ic)}" alt="" />` : `<span class="mini c" style="--g:${a.g}">${svg(a.s)}</span>`;
+const SEARCH = `<label class="search">${svg('<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>')}<input placeholder="Поиск программ" autocomplete="off" /></label>`;
 const pAp = $("#p-ap");
-pAp.innerHTML = `<div class="apps" id="apps"><label class="search">${svg('<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>')}<input id="aq" placeholder="Поиск программ" autocomplete="off" /></label><div class="agrid" id="agrid"></div>
-<div class="pnl fpan" id="fpan"><div class="in"><div class="row head"><b contenteditable="true" spellcheck="false"></b><button type="button">Разобрать папку</button></div><div class="fl"></div></div></div></div>`;
-const agrid = $("#agrid"), fpan = $("#fpan");
-// the grid holds apps and folders ({ folder: name, items: [apps] }); each cell is placed by transform, so a change slides
+pAp.innerHTML = `<div class="apps" id="apps">${SEARCH}<div class="agrid" id="agrid"></div>
+<div class="pnl fpan" id="fpan"><div class="in"><div class="row head"><b contenteditable="true" spellcheck="false"></b><button type="button">Разобрать папку</button></div><div class="fl"></div></div></div></div>
+<div class="pnl alist" id="alist"><div class="in">${SEARCH}<div class="rows"></div></div></div>`;
+const agrid = $("#agrid"), fpan = $("#fpan"), apps = $("#apps"), alist = $("#alist");
 let cells = APPS.map((a) => ({ ...a }));
 const els = new Map();
+let query = "";
 const nameFor = (items) => { const k = new Set(items.map((a) => a.k)); return k.size === 1 && !k.has(undefined) ? { web: "Браузеры", dev: "Код", game: "Игры" }[[...k][0]] : "Папка"; };
+const hits = (c) => !query || (c.items ? c.items.some((a) => a.n.toLowerCase().includes(query)) || c.folder.toLowerCase().includes(query) : c.n.toLowerCase().includes(query));
 const draw = () => {
-  const q = $("#aq").value.trim().toLowerCase();
   const seen = new Set();
   let n = 0;
   cells.forEach((c) => {
@@ -596,15 +731,27 @@ const draw = () => {
     }
     el.classList.toggle("afold", !!c.items);
     el.innerHTML = c.items ? `<span class="sq">${c.items.slice(0, 4).map(miniOf).join("")}</span><span>${c.folder}</span>` : `${sqOf(c)}<span>${c.n}</span>`;
-    const hit = !q || (c.items ? c.items.some((a) => a.n.toLowerCase().includes(q)) || c.folder.toLowerCase().includes(q) : c.n.toLowerCase().includes(q));
+    const hit = hits(c);
     el.classList.toggle("hide", !hit);
     if (hit) { el.style.transform = `translate(${(n % 6) * 132}px, ${Math.floor(n / 6) * 124}px)`; n++; }
     seen.add(el);
     requestAnimationFrame(() => { el.style.transition = ""; el.style.opacity = ""; });
   });
   [...els].forEach(([c, el]) => { if (!seen.has(el)) { el.remove(); els.delete(c); } });
+  drawList();
 };
-let dragging = null;
+// the list in the island: two columns, a folder opens in place
+const openRows = new Set();
+const drawList = () => {
+  const rows = [];
+  cells.filter(hits).forEach((c) => {
+    if (!c.items) return rows.push(`<div class="ar" data-n="${c.n}">${rowIcon(c)}${c.n}</div>`);
+    rows.push(`<div class="ar" data-f="${c.folder}"><span class="mini fq">${c.items.slice(0, 4).map(miniOf).join("")}</span>${c.folder}<em>${c.items.length}</em></div>`);
+    if (openRows.has(c)) c.items.forEach((a) => rows.push(`<div class="ar sub">${rowIcon(a)}${a.n}</div>`));
+  });
+  $(".rows", alist).innerHTML = rows.join("");
+  $$(".ar[data-f]", alist).forEach((r) => (r.onclick = () => { const f = cells.find((c) => c.items && c.folder === r.dataset.f); openRows.has(f) ? openRows.delete(f) : openRows.add(f); drawList(); }));
+};
 function wireApp(el, c) {
   let st = null, tgt = null, moved = false;
   el.addEventListener("pointerdown", (e) => {
@@ -613,12 +760,11 @@ function wireApp(el, c) {
     st = { p: toWorld(e), x: +m[1], y: +m[2] }; moved = false;
   });
   el.addEventListener("pointermove", (e) => {
-    if (!st) return;
+    if (!st || !S.ap.folders) return;
     const p = toWorld(e), dx = p.x - st.p.x, dy = p.y - st.p.y;
     if (!moved && Math.hypot(dx, dy) < 6) return;
-    if (!moved) { moved = true; el.classList.add("drag"); dragging = c; }
+    if (!moved) { moved = true; el.classList.add("drag"); }
     el.style.transform = `translate(${st.x + dx}px, ${st.y + dy}px)`;
-    // the cell under the dragged icon's middle
     const gx = st.x + dx + 66, gy = st.y + dy + 52;
     const hitEl = [...els].find(([cc, e2]) => cc !== c && !e2.classList.contains("hide") && (() => { const m2 = /translate\(([-\d.]+)px, ([-\d.]+)px\)/.exec(e2.style.transform); return m2 && gx > +m2[1] + 24 && gx < +m2[1] + 108 && gy > +m2[2] + 4 && gy < +m2[2] + 84; })());
     const nt = hitEl ? hitEl[0] : null;
@@ -626,7 +772,7 @@ function wireApp(el, c) {
   });
   const end = () => {
     if (!st) return;
-    st = null; el.classList.remove("drag"); dragging = null;
+    st = null; el.classList.remove("drag");
     if (!moved) { if (c.items) openFolder(c); return; }
     if (tgt) {
       els.get(tgt).classList.remove("tgt");
@@ -651,92 +797,163 @@ $(".head b", fpan).addEventListener("input", (e) => { if (openF) { openF.folder 
 $(".head b", fpan).addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); e.target.blur(); } e.stopPropagation(); });
 $(".head button", fpan).onclick = () => { const i = cells.indexOf(openF); cells.splice(i, 1, ...openF.items); fpan.classList.remove("on"); openF = null; draw(); };
 fpan.addEventListener("pointerdown", (e) => e.stopPropagation());
-$("#apps").addEventListener("pointerdown", (e) => { if (fpan.classList.contains("on")) fpan.classList.remove("on"); });
-$("#aq").addEventListener("input", draw);
-$("#aq").addEventListener("keydown", (e) => e.stopPropagation());
-$(".search", pAp).addEventListener("pointerdown", (e) => e.stopPropagation());
-const apps = $("#apps");
-hot(pAp, 489, 850, 37, 36, () => apps.classList.toggle("on"), "Все приложения");
+apps.addEventListener("pointerdown", () => fpan.classList.remove("on"));
+$$(".search input", pAp).forEach((inp) => {
+  inp.addEventListener("input", () => { query = inp.value.trim().toLowerCase(); $$(".search input", pAp).forEach((o) => o !== inp && (o.value = inp.value)); draw(); });
+  inp.addEventListener("keydown", (e) => e.stopPropagation());
+  inp.closest(".search").addEventListener("pointerdown", (e) => e.stopPropagation());
+});
+const apIsOpen = () => apps.classList.contains("on") || alist.classList.contains("on");
+const apToggle = () => {
+  if (!S.ap.on) return flashHint();
+  if (S.ap.view === "grid") apps.classList.toggle("on"); else alist.classList.toggle("on");
+};
+hot(pAp, 489, 850, 37, 36, () => (S.ap.open === "start" ? apToggle() : flashHint()), "Пуск");
+const apClose = () => { apps.classList.remove("on"); alist.classList.remove("on"); fpan.classList.remove("on"); };
+const apApply = (k) => {
+  $$(".search", pAp).forEach((s) => (s.hidden = !S.ap.search));
+  if (!S.ap.search && query) { query = ""; $$(".search input", pAp).forEach((i) => (i.value = "")); }
+  if (!S.ap.folders && cells.some((c) => c.items)) cells = cells.flatMap((c) => (c.items ? c.items : [c]));
+  agrid.classList.toggle("nofold", !S.ap.folders);
+  draw();
+  if (!S.ap.on) return apClose();
+  if (k === "view") { const was = apps.classList.contains("on") || alist.classList.contains("on"); apClose(); if (was) setTimeout(apToggle, 350); }
+};
 draw();
 
-// ======================= the ideas, their variants and words =======================
+// ======================= the ideas: settings, words, camera =======================
 const IDEAS = {
   mix: { cam: () => mixAt === "island" ? [800, 225, 2] : [900, 675, 2],
-    vars: [["island", "С острова"], ["dock", "С панели задач"]], get: () => mixAt,
-    set: (v) => { mix.classList.remove("on"); mixAt = v; placeMix(); setTimeout(() => mix.classList.add("on"), 380); },
-    hint: () => mixAt === "island" ? "Нажмите на остров, чтобы закрыть и открыть" : "Нажмите на значки сети и звука на панели",
-    cap: "Каждой программе свой ползунок: звонок погромче, игру потише, не залезая в настройки Windows. Полоски рядом показывают, кто сейчас звучит. Кнопка справа выключает звук у одной программы",
-    enter: () => { mix.classList.remove("on"); setTimeout(() => mix.classList.add("on"), 450); meterT = setInterval(meters, 140); },
+    set: [["on", "Громкость по программам", "sw"],
+      ["from", "Открывать", [["island", "С острова"], ["dock", "С панели задач"], ["both", "Оттуда и оттуда"]]],
+      ["who", "Показывать", [["playing", "Кто звучит"], ["all", "Все программы"]]],
+      ["meters", "Полоски уровня", "sw"],
+      ["wheel", "Колесо над значком звука", "sw", "Меняет громкость программы, которая на экране"]],
+    hint: () => !S.mix.on ? "Модуль выключен: остров и значок звука работают как обычно" : ({ island: "Нажмите на остров", dock: "Нажмите на значки сети и звука на панели", both: "Нажмите на остров или на значки звука на панели" }[S.mix.from] + (S.mix.wheel ? ". Колесо над значком звука меняет громкость Chrome" : "")),
+    cap: "Каждой программе свой ползунок: звонок погромче, игру потише, не залезая в настройки Windows. Полоски показывают, кто сейчас звучит. Кнопка справа выключает звук одной программы",
+    apply: mixApply,
+    enter: () => { if (!S.mix.on) return; mixAt = S.mix.from === "dock" ? "dock" : "island"; placeMix(); aim(...IDEAS.mix.cam()); setTimeout(() => cur === "mix" && mix.classList.add("on"), 450); },
+    run: () => (meterT = setInterval(meters, 140)),
     leave: () => { clearInterval(meterT); mix.classList.remove("on"); } },
   ql: { cam: () => [800, 321, 1.4],
-    vars: [["center", "Карточкой"], ["island", "В острове"]], get: () => qlAt,
-    set: (v) => { openQl(false); qlAt = v; setTimeout(() => { placeQl(); openQl(true); }, 380); },
-    hint: () => "Выберите файл и нажмите пробел. Стрелки листают, пробел закрывает",
-    cap: "Выделили файл, нажали пробел, и видно, что внутри: картинка, список, код, билет, голосовое, папка. Ничего не открывается и не грузится. В острове: та же карточка вырастает из острова",
-    enter: () => { setTimeout(() => { if (cur === "ql") openQl(true); }, 700); stage.focus({ preventScroll: true }); },
+    set: [["on", "Просмотр файлов", "sw"],
+      ["key", "Клавиша", [["space", "Пробел"], ["ctrl", "Ctrl + пробел"], ["alt", "Alt + пробел"]], "Пробел мешает, если часто переименовываете файлы"],
+      ["at", "Где показывать", [["center", "Карточкой"], ["island", "В острове"]]],
+      ["where", "Где работает", [["explorer", "Только в Проводнике"], ["both", "И на рабочем столе"]]]],
+    hint: () => S.ql.on ? `Выберите файл и нажмите ${KEYS[S.ql.key]}. Стрелки листают` : `Модуль выключен: ${KEYS.space} в Проводнике работает как обычно`,
+    act: () => S.ql.on ? [`Нажать ${KEYS[S.ql.key]}`, qlPress] : null,
+    cap: "Выделили файл, нажали клавишу, и видно, что внутри: картинка, список, код, билет, голосовое, папка. Ничего не открывается и не грузится",
+    apply: qlApply,
+    enter: () => { stage.focus({ preventScroll: true }); if (S.ql.on) setTimeout(() => cur === "ql" && openQl(true), 700); },
     leave: () => openQl(false) },
   hc: { cam: () => [800, 450, 1],
-    hint: () => "",
-    cap: "Доведите курсор до любого угла экрана. Что делает каждый угол, выбирается под экраном. Пока курсор в углу, второй раз не сработает",
-    enter: () => {}, leave: () => { $("#lock").classList.remove("on"); $("#black").classList.remove("on"); $("#isum").classList.remove("on"); } },
-  dl: { cam: () => [800, 675, 2],
-    vars: [["fan", "Веером"], ["grid", "Сеткой"]], get: () => dlAt,
-    set: (v) => { dlOpen(false); setTimeout(() => { dlAt = v; layDl(); dlOpen(true); }, 300); },
-    hint: () => "Перетащите файл на Telegram, Chrome или VS Code",
-    cap: "Новый блок панели задач: последние загрузки. Файл можно вытащить и бросить на значок программы, и она его откроет. На этом снимке блок стоит на месте корзины",
-    enter: () => setTimeout(() => cur === "dl" && dlOpen(true), 650), leave: () => dlOpen(false) },
-  ap: { cam: () => [800, 450, 1],
-    hint: () => "Перетащите значок на другой. Нажмите на папку, чтобы открыть, и на её имя, чтобы переименовать",
-    cap: "Все программы на одном экране, с поиском. Перетащили значок на значок, и получилась папка. Открывается кнопкой «Пуск» на панели PoDee или углом экрана",
-    enter: () => setTimeout(() => cur === "ap" && apps.classList.add("on"), 350), leave: () => { apps.classList.remove("on"); fpan.classList.remove("on"); } },
+    set: [["on", "Горячие углы", "sw"],
+      ["corners", "Что делает угол", "corners"],
+      ["how", "Срабатывать", [["now", "Сразу"], ["d03", "Задержать 0,3 с"], ["d1", "Задержать 1 с"], ["ctrl", "Только с Ctrl"]]],
+      ["ring", "Блокировку и экран только после отсчёта", "sw", "В углу заполняется кружок. Увели мышь раньше, и ничего не случится"]],
+    hint: () => !S.hc.on ? "Модуль выключен: углы ничего не делают" : ["tl", "tr", "bl", "br"].every((c) => S.hc[c] === "none") ? "Выберите, что делает каждый угол: сейчас везде «Ничего»" : "Доведите курсор до угла" + (S.hc.how === "ctrl" ? " с зажатым Ctrl" : ""),
+    cap: "Довели курсор в угол экрана, и что-то происходит. У каждого угла своё действие, по умолчанию везде «Ничего». Резкие действия (блокировка, погасить экран) ждут, пока заполнится кружок",
+    apply: (k) => { if (!S.hc.on) hcReset(); },
+    enter: () => {}, leave: hcReset },
+  dl: { cam: dlCam,
+    set: [["on", "Блок «Загрузки» на панели", "sw", "Сам не появляется: добавляется в «Блоках» панели"],
+      ["view", "Вид", [["fan", "Веер"], ["grid", "Сетка"], ["list", "Список"]]],
+      ["n", "Сколько файлов", [[6, "6"], [9, "9"], [12, "12"]]],
+      ["drag", "Можно бросить файл на программу", "sw"],
+      ["badge", "Число новых файлов на значке", "sw"]],
+    hint: () => S.dl.on ? "Нажмите на блок со стрелкой" + (S.dl.drag ? ". Перетащите файл на Telegram, Chrome или VS Code" : ". Нажмите на файл, чтобы открыть") : "Блока нет на панели: на его месте корзина",
+    cap: "Последние загрузки прямо на панели задач. Файл можно вытащить и бросить на значок программы, и она его откроет. На этом снимке блок стоит на месте корзины",
+    apply: dlApply,
+    enter: () => { dlApply(); layDl(); aim(...dlCam()); if (S.dl.on) setTimeout(() => cur === "dl" && dlOpen(true), 650); },
+    leave: () => dlOpen(false) },
+  ap: { cam: () => S.ap.view === "island" ? [800, 225, 2] : [800, 450, 1],
+    set: [["on", "Все приложения", "sw"],
+      ["open", "Открывать", [["start", "Кнопкой «Пуск» PoDee"], ["keys", "Ctrl + Alt + A"]], "Без модуля «Пуск» открывает меню Windows"],
+      ["view", "Вид", [["grid", "На весь экран"], ["island", "Списком в острове"]]],
+      ["folders", "Папки", "sw", "Перетащили значок на значок, и получилась папка"],
+      ["search", "Поиск", "sw"]],
+    hint: () => !S.ap.on ? "Модуль выключен: «Пуск» открывает меню Windows" : (S.ap.open === "start" ? "Нажмите «Пуск» слева на панели" : "Нажмите Ctrl + Alt + A") + (S.ap.folders && S.ap.view === "grid" ? ". Перетащите значок на другой" : ""),
+    act: () => S.ap.on && S.ap.open === "keys" ? ["Нажать Ctrl + Alt + A", apToggle] : null,
+    cap: "Все программы на одном экране, с поиском и папками. Или коротким списком в острове, если весь экран не нужен",
+    apply: apApply,
+    enter: () => { apApply(); if (S.ap.on) setTimeout(() => cur === "ap" && !apIsOpen() && apToggle(), 350); },
+    leave: apClose },
 };
+
+// the settings card: switches and choices; changing one changes the prototype at once
 let cur = null;
-const below = $("#below"), cap = $("#cap");
-const drawBelow = () => {
-  const it = IDEAS[cur];
-  below.innerHTML = "";
-  if (it.vars) {
-    const ch = document.createElement("div"); ch.className = "chips";
-    it.vars.forEach(([v, label]) => {
-      const b = document.createElement("button"); b.type = "button"; b.className = "chip"; b.textContent = label;
-      b.setAttribute("aria-pressed", String(it.get() === v));
-      b.onclick = () => { if (it.get() === v) return; it.set(v); aim(...it.cam()); drawBelow(); };
-      ch.append(b);
-    });
-    below.append(ch);
-  }
-  if (cur === "hc") {
-    const box = document.createElement("div"); box.className = "corners";
-    [["tl", "↖ Левый верхний"], ["tr", "↗ Правый верхний"], ["bl", "↙ Левый нижний"], ["br", "↘ Правый нижний"]].forEach(([c, label]) => {
-      const l = document.createElement("label");
-      l.innerHTML = `<span>${label}</span><select>${Object.entries(ACTS).map(([k, n]) => `<option value="${k}"${corners[c] === k ? " selected" : ""}>${n}</option>`).join("")}</select>`;
-      $("select", l).onchange = (e) => (corners[c] = e.target.value);
-      box.append(l);
-    });
-    below.append(box);
-  }
-  const h = it.hint();
-  if (h) { const s = document.createElement("span"); s.className = "hint"; s.textContent = h; below.append(s); }
-  cap.textContent = it.cap;
+const setBox = $("#set");
+const drawSet = () => {
+  const it = IDEAS[cur], st = S[cur];
+  setBox.innerHTML = "";
+  setBox.classList.toggle("off", !st.on);
+  it.set.forEach(([k, label, kind, note], i) => {
+    const row = document.createElement("div");
+    row.className = "srow" + (i === 0 ? " main" : "");
+    row.innerHTML = `<span class="lbl">${label}${note ? `<small>${note}</small>` : ""}</span>`;
+    if (kind === "sw") {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "sw"; b.setAttribute("role", "switch"); b.setAttribute("aria-checked", String(!!st[k])); b.setAttribute("aria-label", label);
+      b.onclick = () => change(k, !st[k]);
+      row.append(b);
+    } else if (kind === "corners") {
+      const box = document.createElement("div"); box.className = "corners";
+      [["tl", "↖"], ["tr", "↗"], ["bl", "↙"], ["br", "↘"]].forEach(([c, arrow]) => {
+        const l = document.createElement("label");
+        l.innerHTML = `<span aria-hidden="true">${arrow}</span><select aria-label="Угол ${arrow}">${Object.entries(ACTS).map(([a, n]) => `<option value="${a}"${st[c] === a ? " selected" : ""}>${n}</option>`).join("")}</select>`;
+        $("select", l).onchange = (e) => change(c, e.target.value);
+        box.append(l);
+      });
+      row.append(box);
+    } else {
+      const seg = document.createElement("div"); seg.className = "seg"; seg.setAttribute("role", "group"); seg.setAttribute("aria-label", label);
+      kind.forEach(([v, n]) => {
+        const b = document.createElement("button"); b.type = "button"; b.textContent = n;
+        b.setAttribute("aria-pressed", String(st[k] === v));
+        b.onclick = () => st[k] !== v && change(k, v);
+        seg.append(b);
+      });
+      row.append(seg);
+    }
+    setBox.append(row);
+  });
+  $("#hint").textContent = it.hint();
+  const act = it.act?.(), slot = $("#act");
+  slot.innerHTML = "";
+  if (act) { const b = document.createElement("button"); b.type = "button"; b.className = "press"; b.textContent = act[0]; b.onclick = () => { act[1](); stage.focus({ preventScroll: true }); }; slot.append(b); }
+  $("#cap").textContent = it.cap;
+};
+const change = (k, v) => {
+  S[cur][k] = v;
+  IDEAS[cur].apply(k);
+  if (k === "on" && v) IDEAS[cur].enter();
+  aim(...IDEAS[cur].cam());
+  drawSet();
 };
 const show = (p, first) => {
   if (cur === p) return;
   if (cur) { IDEAS[cur].leave(); $("#p-" + cur).classList.remove("on"); }
   cur = p;
   $("#p-" + p).classList.add("on");
+  IDEAS[p].apply?.("tab");
   aim(...IDEAS[p].cam(), first);
-  drawBelow();
+  drawSet();
   IDEAS[p].enter();
+  IDEAS[p].run?.();
 };
 
-// keys on the screen: Space and the arrows for the preview, Esc closes what's open
+// keys on the screen: the preview's key and the arrows, Ctrl+Alt+A for all apps, Esc closes
 stage.addEventListener("keydown", (e) => {
   if (cur === "ql") {
-    if (e.key === " ") { e.preventDefault(); openQl(!qlOpen); }
-    else if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); selFile(qlSel + (e.key === "ArrowRight" ? 1 : -1)); if (qlOpen) fillQl(true); }
+    if (keyOk(e)) { e.preventDefault(); qlPress(); }
+    else if (e.code === "Space") { e.preventDefault(); if (!S.ql.on || qlOpen) flashHint(); }
+    else if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); setSel(sel.src, sel.k + (e.key === "ArrowRight" ? 1 : -1)); if (qlOpen) fillQl(true); }
     else if (e.key === "Escape") openQl(false);
   }
-  if (cur === "ap" && e.key === "Escape") { if (fpan.classList.contains("on")) fpan.classList.remove("on"); else apps.classList.toggle("on"); }
+  if (cur === "ap") {
+    if (e.ctrlKey && e.altKey && e.code === "KeyA") { e.preventDefault(); S.ap.open === "keys" ? apToggle() : flashHint(); }
+    if (e.key === "Escape") { if (fpan.classList.contains("on")) fpan.classList.remove("on"); else apClose(); }
+  }
 });
 
 // the tabs, with a pill that slides under the chosen one
@@ -750,10 +967,9 @@ $$(".pick button").forEach((b) => (b.onclick = () => {
   slide(b); show(b.dataset.p);
   b.scrollIntoView({ block: "nearest", inline: "center", behavior: reduce ? "auto" : "smooth" });
 }));
-const first = $('.pick button[aria-selected="true"]');
 new ResizeObserver(() => slide($('.pick button[aria-selected="true"]'), true)).observe(pick);
 document.fonts?.ready.then(() => slide($('.pick button[aria-selected="true"]'), true));
-show(first.dataset.p, true);
+show("mix", true);
 })();
 </script>
 </body>
