@@ -5,66 +5,447 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="root" content="../../" />
 <script>try{var t=localStorage.getItem("podylab.theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")</script>
-<title>Fixes and what's new</title>
-<meta name="description" content="What changed in each version of PoDee." />
+<title>Sửa lỗi và tính năng mới</title>
+<meta name="description" content="Những gì đã thay đổi trong từng phiên bản PoDee." />
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=836fcccc" />
+<link rel="stylesheet" href="../style.css?v=9797a7ef" />
 </head>
 <body>
 <main class="wrap">
   <div class="page-head">
     <img src="../../media/podee-icon.svg?v=41ecf9f3" alt="" />
-    <div><h1>Fixes and what's new</h1><p class="lead">What changed in each version of PoDee. Updates arrive on their own.</p></div>
+    <div><h1>Sửa lỗi và tính năng mới</h1><p class="lead">Những gì đã thay đổi trong từng phiên bản PoDee. Bản cập nhật tự đến.</p></div>
   </div>
 
   <section class="fixes">
     <article class="rel">
-      <div class="rel-head"><h2>1.3.5</h2><span class="tag">Latest</span><time datetime="2026-10-31" data-date>2026-10-31</time></div>
+      <div class="rel-head"><h2>1.10.7</h2><span class="tag">Mới nhất</span><time datetime="2026-11-28" data-date>2026-11-28</time></div>
       <ul>
-        <li>PoDoo link (Settings → Modules). From your phone you can open and hide the island, start a timer, add a task and ask PoDy, and the answer comes straight to the phone.</li>
-        <li>The shelf converts files: images to JPG, PNG and other formats, resizing, PDF from pictures, text from images, background removal (a 170 MB model downloads on request). Video and audio through FFmpeg. Documents to PDF if Office is installed.</li>
-        <li>When an app in the dock has several windows, hovering shows their previews. Clicking an app that's already in front minimizes it.</li>
-        <li>The island no longer freezes when the Windows media service stops responding.</li>
-        <li>Ctrl+Alt+P tucks the island away at the top and brings it back.</li>
-        <li>The installer closes PoDee before updating and starts it again afterwards.</li>
-        <li>The tray menu has a new “Support the project” item.</li>
+        <li>A blue VPN shield over the network icon on the taskbar, as in Windows: while a Windows VPN is connected or the internet goes through a VPN app.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.10.6</h2><time datetime="2026-11-28" data-date>2026-11-28</time></div>
+      <ul>
+        <li>Second screen: maximized and snapped windows reach exactly to PoDee's taskbar — they no longer jump up or slip under it.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.10.5</h2><time datetime="2026-11-28" data-date>2026-11-28</time></div>
+      <ul>
+        <li>The taskbar no longer flickers: the Windows taskbar isn't hidden and fought over any more, it turns invisible and lets clicks through. The flicker came at start and now and then, most of all on a second screen.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.10.4</h2><time datetime="2026-11-28" data-date>2026-11-28</time></div>
+      <ul>
+        <li>The taskbar no longer flickers when PoDee starts: it takes its place at once, and the Windows taskbar stays hidden.</li>
+        <li>Window pictures shown on hovering an icon or a tab are all the same size, however the windows are placed.</li>
+        <li>The taskbar date: the month flips, any day can be clicked, a double click opens it in the island's calendar; the window doesn't jump, and a button opens Windows' date and time settings.</li>
+        <li>RetroOS: the date opens a «Date and Time» window as in Windows XP, and the island's move handle no longer lies over the sections. The island's calendar shows a month's sixth week in full.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.10.3</h2><time datetime="2026-11-28" data-date>2026-11-28</time></div>
+      <ul>
+        <li>Windows snapped to a side or a corner reach PoDee's taskbar, with no empty strip above it.</li>
+        <li>Programs that dock their own bar at a screen's edge get room for it again while PoDee runs.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.10.2</h2><time datetime="2026-11-28" data-date>2026-11-28</time></div>
+      <ul>
+        <li>A program that updated itself while open has its own icon on the taskbar again, not a blank page.</li>
+        <li>The input language in the taskbar corner changes at once with Shift+Alt too.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.10.1</h2><time datetime="2026-11-28" data-date>2026-11-28</time></div>
+      <ul>
+        <li>The interface language changes at once in every window: the island, the taskbar and the widgets.</li>
+        <li>A closed program’s button leaves the taskbar at once, not a few seconds later. In RetroOS its button goes and the others close up right away.</li>
+        <li>The input language (RU, EN…) in the taskbar corner changes at once, after Win+Space too.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.10.0</h2><time datetime="2026-11-27" data-date>2026-11-27</time></div>
+      <ul>
+        <li>New RetroOS theme: a taskbar in the spirit of the early 2000s — a full-width blue bar, a green “start” with its menu, a corner with the clock and the calendar. Three color schemes (blue, green, gray) and a dark variant. The island, widgets, the settings window and the shut-down window match it too.</li>
+        <li>The island and the taskbar open and close more smoothly, especially on 60 Hz monitors.</li>
+        <li>Hotkeys: each shortcut can be changed or turned off in “Settings → Hotkeys”, and the “PoDee hotkeys” switch releases them all at once so they don’t get in the way of other programs.</li>
+        <li>The island and the taskbar now also step aside for players, “borderless” games and Store apps in full screen, on each monitor separately.</li>
+        <li>The indicator by the island looks as in Settings in every position, theme and shape. On the “Cloud” shape PoDy peeks out from behind the cloud.</li>
+        <li>Widgets: resize from any of the four corners; glass stays glass in any theme, and there’s a new “Like the theme” style.</li>
+        <li>A full-width taskbar shows “⋯” only when the icons run out of room; app names as in Windows; an app’s icon updates when it changes.</li>
+        <li>The taskbar can be clicked again after leaving a remote desktop and stays in place under a full-screen window.</li>
+        <li>Two monitors with different scaling: the taskbar and widgets are drawn at their own screen’s scale. Windows left off-screen after a monitor is unplugged are brought back.</li>
+        <li>Clock and menu bar: the date and time are one button, and the corner can be clicked.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.22</h2><time datetime="2026-11-24" data-date>2026-11-24</time></div>
+      <ul>
+        <li>Taskbar icons no longer bob up and down or stick when hovered.</li>
+        <li>A window with a title bar the size of the screen (say, a remote desktop not in full screen) comes out from under the menu bar and shrinks to fit the free space.</li>
+        <li>A full-screen remote desktop that ended up shifted down is put back exactly on the screen by PoDee, and the menu bar steps aside.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.21</h2><time datetime="2026-11-22" data-date>2026-11-22</time></div>
+      <ul>
+        <li>Icons in «^» on a second monitor with a different scale: app menus open by the icon, not on the main screen. WhatsApp's menu shows at its normal size, and the chosen item works.</li>
+        <li>Bitrix24's right-click menu window opens right in the corner by the icon, without sliding or stretching over the whole screen, and closes on the first click outside it.</li>
+        <li>The Steam icon no longer shows twice in «^».</li>
+        <li>A maximized window under the menu bar stays on its own monitor.</li>
+        <li>No more white flash over the whole screen or half of it when the mouse moves between monitors.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.20</h2><time datetime="2026-11-20" data-date>2026-11-20</time></div>
+      <ul>
+        <li>AnalogOS's menu bar slides off the screen for a fullscreen app together with its blurred glass, as one piece: no separate blurred strip is left behind.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.19</h2><time datetime="2026-11-20" data-date>2026-11-20</time></div>
+      <ul>
+        <li>Apps that Windows puts back under the menu bar (say, WhatsApp snapped to half the screen) are brought out by PoDee within a couple of seconds.</li>
+        <li>After a remote desktop or a game leaves full screen, the taskbar is back over the windows and takes clicks again. The same for widgets set over the windows.</li>
+        <li>A maximized window's invisible border no longer takes the taskbar's clicks.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.18</h2><time datetime="2026-11-20" data-date>2026-11-20</time></div>
+      <ul>
+        <li>Windows left under the menu bar after PoDee restarts (their title bar out of reach) come out from under it on their own, also while PoDee's taskbar stands in for Windows'.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.17</h2><time datetime="2026-11-20" data-date>2026-11-20</time></div>
+      <ul>
+        <li>PoDee's taskbar pins are now a list of its own, apart from Windows'. On the first start it's filled from Windows' pins, and Settings → Taskbar has a «Fill from Windows pins» button.</li>
+        <li>An open app always shows on the taskbar, even one pinned in Windows but removed from PoDee: Yandex Browser used to vanish from it.</li>
+        <li>The taskbar also shows the windows an app asks to have their own button, as Windows does.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.16</h2><time datetime="2026-11-18" data-date>2026-11-18</time></div>
+      <ul>
+        <li>The «^» on the taskbar no longer holds Windows' own second battery and speaker: they weren't updated there, and the battery looked empty beside the charging one.</li>
+        <li>Menu bar: plugging in a monitor no longer leaves a second, empty strip under it, and maximized windows don't slide lower.</li>
+        <li>AnalogOS: a menu bar put away no longer leaves a blurred strip behind.</li>
+        <li>AnalogOS turns on the menu bar from any island shape, not only after «Classic».</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.15</h2><time datetime="2026-11-17" data-date>2026-11-17</time></div>
+      <ul>
+        <li>The bin's icon on the taskbar changes at once wherever it was emptied or filled: in Explorer, on the desktop.</li>
+        <li>AnalogOS: a click on the date in the menu bar opens the calendar.</li>
+        <li>After PoDee closes, notifications of Telegram and other apps stand above the Windows taskbar come back, not under it.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.14</h2><time datetime="2026-11-17" data-date>2026-11-17</time></div>
+      <ul>
+        <li>When PoDee closes, the Windows taskbar on the second monitor gets its room back: maximized windows no longer go under it.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.13</h2><time datetime="2026-11-17" data-date>2026-11-17</time></div>
+      <ul>
+        <li>A remote desktop full screen on the main monitor is no longer covered by the island when you switch to a window on another monitor: the edge of a window maximized there (Edge, a browser) is no longer taken for a window on top.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.12</h2><time datetime="2026-11-17" data-date>2026-11-17</time></div>
+      <ul>
+        <li>A full-screen window on one monitor (a remote desktop, a game, a film) is no longer covered by the island and its blurred glass while you work on another monitor. Each screen's taskbar and widgets step aside only for what fills their own screen.</li>
+        <li>The menu bar no longer pushes full-screen and «always on top» windows down, and moves ordinary windows from under it only when its place changed.</li>
+        <li>After Explorer restarts or the PC wakes from sleep, the menu bar takes its place again: maximized windows don't slide under it.</li>
+        <li>A PoDee window that crashed or hung (the island, the taskbar, widgets) loads again by itself instead of staying empty until a restart.</li>
+        <li>PoDee is lighter: about 0.9 GB of memory idle instead of 1.4. Windows share processes; the closed island and widgets keep less memory.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.11</h2><time datetime="2026-11-17" data-date>2026-11-17</time></div>
+      <ul>
+        <li>Monitors are known by themselves (model and serial number), not by Windows' number: a laptop on different desks remembers where the taskbar, the island's copies and the widgets stand. Settings name monitors by their model and show those not plugged in too.</li>
+        <li>A new monitor gets a taskbar and an island copy if another monitor has one. Widgets of an unplugged monitor wait for it instead of jumping to another screen.</li>
+        <li>A monitor swapped or moved: the taskbar and the widgets go to their screens by themselves, no restart of PoDee.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.10</h2><time datetime="2026-11-16" data-date>2026-11-16</time></div>
+      <ul>
+        <li>Wallpapers set by PoDee no longer leave a black screen, the Microsoft Store version included: the picture goes into your real Pictures folder (OneDrive too), and Windows switches the background to it even from «Solid color», «Slideshow» or «Windows spotlight».</li>
+        <li>AnalogOS: the taskbar's «Flare» flows into the screen's edge again, on frosted and liquid glass.</li>
+        <li>The menu bar on the main monitor takes its place at once on start instead of sliding right.</li>
+        <li>A window opened from the tray or the taskbar comes fully onto a screen even if the monitor was moved since: Telegram could open past the screen's edge.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.9</h2><time datetime="2026-11-15" data-date>2026-11-15</time></div>
+      <ul>
+        <li>The island on several monitors: in Settings → Appearance → «Island copies» tick the screens, and each gets the full island. To-dos, the shelf, the clipboard, the note, the timer and the chat are shared: what you add on one screen shows on the other at once.</li>
+        <li>The taskbar on a second monitor stands on its own screen and is no longer doubled. Choose the monitors it stands on in Settings → Taskbar.</li>
+        <li>Widgets on a second monitor show and can be moved there, and the selection frame no longer flickers over the taskbar.</li>
+        <li>Flip clock: a «Two cards» look, glass cards, dark and light; the digits sit exactly in the middle. Widgets stretch past 300 % as long as they fit the screen, and their settings show at once.</li>
+        <li>The menu bar takes its room at the top of the monitor the island stands on. Windows left under it move down.</li>
+        <li>Game Bar (the old in-game strip) stands in the corner you choose, and the «FPS only» look leaves just the number. If Windows hasn't allowed the FPS counter, a dash and a hint on where to turn it on show instead of an empty place.</li>
+        <li>The «pill» is now called the «mini island».</li>
+        <li>Call summaries find the to-do list in any language.</li>
+        <li>All 17 languages were proofread.</li>
+        <li>AnalogOS: with distortion on, the dimming under Start and menus appears right away, together with the panel. The bent picture fades in smoothly and no longer vanishes abruptly while the panel closes.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.7</h2><time datetime="2026-11-14" data-date>2026-11-14</time></div>
+      <ul>
+        <li>AnalogOS: Start, quick settings and menus can bend what's under them, windows included, like thick glass. Four kinds: edges, fluted, waves, magnifier. Turn it on in Settings → Appearance → «Distortion under panels».</li>
+        <li>Clicking the equalizer bars brings the app that's playing to the front. Turn it off in Settings → Behaviour.</li>
+        <li>Taskbar on the desktop: window previews open over your windows again, not under them.</li>
+        <li>The taskbar no longer flickers under another window, and «Hide, show on hover» no longer hides it right away.</li>
+        <li>If PoDee crashes or is closed from Task Manager, the reserved strips at the top and bottom of the screen are freed.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.6</h2><time datetime="2026-11-14" data-date>2026-11-14</time></div>
+      <ul>
+        <li>Sleep, shut down and restart work again. On newer laptops with Modern Standby, «Sleep» used to do nothing.</li>
+        <li>When a game, a film or a remote desktop goes full screen, the island and the taskbar slide off the screen edge and come back afterwards. Turn it off in Settings → Modules → «In games and films».</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.5</h2><time datetime="2026-11-13" data-date>2026-11-13</time></div>
+      <ul>
+        <li>Shortcuts widget: an «Add shortcut» button, a name of your own for each shortcut, the path picked with «File…» or «Folder…». The file picker no longer hides under the widgets.</li>
+        <li>«Claude limits» show only the accounts connected in Settings → Agents.</li>
+        <li>In AnalogOS «^» and «Show desktop» on the taskbar are as tall as the letters, and the hints of the icons on the right are full size.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.4</h2><time datetime="2026-11-12" data-date>2026-11-12</time></div>
+      <ul>
+        <li>In AnalogOS the battery now sits on the menu bar next to the date, with its percent. Wi-Fi, sound and the clock stay on the taskbar.</li>
+        <li>The widgets' edit bar, their settings and the list are light in the light theme and dark in the dark one, every label readable.</li>
+        <li>Open widget settings switch to the widget you click.</li>
+        <li>The «Soft square» shape no longer turns a long widget into an oval, and «Circle» no longer cuts off text.</li>
+        <li>Fixed: a right click on the Bitrix24 tray icon didn't open its window, and some apps' tray icons vanished after PoDee restarted.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.3</h2><time datetime="2026-11-11" data-date>2026-11-11</time></div>
+      <ul>
+        <li>The AnalogOS transparency slider now takes effect in every panel at once. Before, the taskbar could stay see-through at 0% until a restart.</li>
+        <li>At 0%, liquid glass and widgets are solid too.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.2</h2><time datetime="2026-11-11" data-date>2026-11-11</time></div>
+      <ul>
+        <li>AnalogOS: choose your glass, frosted or liquid. What lies behind the menu bar, the taskbar and the section windows shows through, app windows included.</li>
+        <li>One transparency slider for both: at 0% the panels are solid, at 100% there is no haze.</li>
+        <li>All of AnalogOS is glass now: Start, menus, quick settings and a new power screen. Settings sit on Windows' own glass.</li>
+        <li>New AnalogOS wallpapers, Dunes and Fan, and a side taskbar with a blue Start.</li>
+        <li>Close a notification on the island with ✕ or a swipe; taskbar icons get an unread dot.</li>
+        <li>Speech recognition knows names, and the new large-v3-turbo model hears them best.</li>
+        <li>Fixed: the Microsoft Store version set a black wallpaper.</li>
+        <li>Fixed: a blurred strip stayed over a full-screen game or remote desktop.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.1</h2><time datetime="2026-11-10" data-date>2026-11-10</time></div>
+      <ul>
+        <li>PoDee is lighter: at rest it uses about half the processor time and around a third less memory.</li>
+        <li>Modules that are off no longer get windows, so a disabled taskbar or widgets layer takes no memory.</li>
+        <li>The AnalogOS menu bar no longer slips down after sleep or an Explorer restart.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.9.0</h2><time datetime="2026-11-09" data-date>2026-11-09</time></div>
+      <ul>
+        <li>New AnalogOS theme, light and dark. A full-width menu bar on top, the sections' icons on it, each with its own window. A liquid glass taskbar below: big app icons, a bin drawn as a bucket, the clock and status icons right on the glass. The Inter font and four wallpapers: Hills, Folds, Layers and Wave.</li>
+        <li>The assistant writes in messengers. Say «text Pete on Telegram: I'll be there at seven»: it finds the chat, types the message and sends it once you press Send. «Saved Messages» and «myself» go to Telegram. It no longer opens a Windows program in place of a messenger.</li>
+        <li>Windows wallpapers can be picked right in the gallery, and transparency goes up to 100%.</li>
+        <li>Right-click on the island opens PoDee's menu: Settings and Thanks, without Refresh and Save as.</li>
+        <li>A Claude Code agent's question leaves the island once you answer it in the terminal.</li>
+        <li>Liquid glass doesn't blink when the wallpaper changes and stays on while things move.</li>
+        <li>The «^» list and quick settings on the taskbar no longer jump or shrink while open.</li>
+        <li>Less memory: speech recognition models load only while recording.</li>
+        <li>Drag a file onto an app's icon on the taskbar: a ring lights round the icon and the app's window comes up so you can drop the file into it. Over the clock and the system icons the cursor shows you can't drop there, as in Windows.</li>
+        <li>The bin on the taskbar lights up while a file is held over it, and a full bin shows papers inside.</li>
+        <li>After start the taskbar shows up sooner and with its icons at once, with no empty strip at the bottom of the screen.</li>
+        <li>In AnalogOS the indicator's settings no longer offer what doesn't work on the menu bar.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.8.2</h2><time datetime="2026-11-08" data-date>2026-11-08</time></div>
+      <ul>
+        <li>New widget «Player with lyrics»: the cover, time and length, seek on the bar, the buttons and the song's words under it, shown or hidden with one button.</li>
+        <li>Lyrics on the desktop no longer jump: a long line fits in its place, in a slightly smaller face.</li>
+        <li>Taskbar on the left or right: icons at their normal size, full height too, and the bar no wider than it needs. In the Minecraft theme the clock and tiles are slots of the column, the tiles show their icons.</li>
+        <li>Minecraft theme: bigger words on the taskbar tiles.</li>
+        <li>Names on hover over the clock, tiles and Minecraft slots are easy to read: they used to be tiny.</li>
+        <li>Weather on the taskbar shows at once, not after five minutes; if the network isn't up yet, PoDee asks again in half a minute.</li>
+        <li>Text fits everywhere: a name on hover by the screen's edge no longer runs off it, the limits' reset times aren't cut, Control Center tiles and the toggles fit long names.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.8.1</h2><time datetime="2026-11-08" data-date>2026-11-08</time></div>
+      <ul>
+        <li>The × on the taskbar closes a window for sure: if the app doesn't close by itself, PoDee ends it after a few seconds. A window asking about unsaved work, an app in the tray and the app's other windows are left alone.</li>
+        <li>Full-width taskbar: icons no longer jump when an app closes.</li>
+        <li>Minecraft theme: the weather, music and clock tiles on the taskbar are square in every look of the taskbar, and on the light taskbar their words are dark and easy to read.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.8.0</h2><time datetime="2026-11-08" data-date>2026-11-08</time></div>
+      <ul>
+        <li>New theme «Orbit»: every word and number made of dots, its own typeface with Cyrillic, one accent colour, dark and light. The island, taskbar, widgets, Settings and the power screen in one style.</li>
+        <li>Power screen in «Orbit»: lock, sleep, shut down, restart or sign out with the arrows or the mouse, with how long the PC has been on.</li>
+        <li>Wallpapers: a gallery that shows each one big before you set it; clouds by day and night, «Eclipse», «Planet», three Minecraft pictures.</li>
+        <li>Taskbar «Over all windows» keeps its strip of the screen: maximized windows no longer go under it.</li>
+        <li>Taskbar: quick settings like Windows 11, a rail on the side edge, tray icons remembered between runs, the AnyDesk icon shows again.</li>
+        <li>Health: its own page, eye exercises with sounds.</li>
+        <li>Widget settings in tabs; options that don't fit the theme are hidden.</li>
+        <li>Charging is lit more calmly: red only below 20 %.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.7.0</h2><time datetime="2026-11-06" data-date>2026-11-06</time></div>
+      <ul>
+        <li>Screenshot: PrtSc or a key of your own freezes every screen, then select a part, mark it up, pin it, print it or pass it on. Nothing is uploaded.</li>
+        <li>Kazakh: 17 languages now.</li>
+        <li>General: one switch shows or hides everything at once, or set the island, widgets and taskbar one by one.</li>
+        <li>Taskbar: the icon of an open app brings up its window instead of a new copy. Clicks work right up to the taskbar's edge.</li>
+        <li>VPN connects and disconnects from the taskbar with one button, with no password window.</li>
+        <li>Blinking tray icons no longer jump around.</li>
+        <li>Drag-selecting on the desktop works with hidden icons too, behind the widgets and the taskbar.</li>
+        <li>Less CPU when idle and less memory.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.6.2</h2><time datetime="2026-11-05" data-date>2026-11-05</time></div>
+      <ul>
+        <li>Đảo có thể đặt bên trái, ở giữa, bên phải hoặc bất kỳ đâu dọc mép trên: bằng tay cầm ở dưới bảng hoặc trong cài đặt.</li>
+        <li>Thanh tác vụ: thêm kiểu «Tràn» có đường cong, còn «Cổ điển» giờ chỉ bám sát mép màn hình.</li>
+        <li>Thanh tác vụ không nền: mọi tấm nền có góc giống nhau.</li>
+        <li>Cài đặt: vị trí chỉ báo được hiển thị bằng một dấu đơn giản.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.6.1</h2><time datetime="2026-11-05" data-date>2026-11-05</time></div>
+      <ul>
+        <li>Tiện ích và đảo trên màn hình thứ hai: kéo tiện ích qua mép màn hình, chuyển đảo bằng nút trên bảng của nó.</li>
+        <li>Tiện ích «Lời bài hát»: các dòng chạy theo nhạc, và tự ẩn khi không có lời.</li>
+        <li>Trang «Chuyển cài đặt»: mọi thiết lập trong một tệp, không có khóa và mật khẩu.</li>
+        <li>Kính tối cho đảo: hình nền hiện qua, màu đã chọn tạo sắc kính.</li>
+        <li>Đảo có màu: chữ và ngày dễ đọc trên mọi màu, màu sáng dùng chữ tối.</li>
+        <li>Cuộc gọi trên đảo tính từ lúc thật sự bắt đầu, và chương trình chỉ giữ micrô không còn trông như cuộc gọi.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.6.0</h2><time datetime="2026-11-05" data-date>2026-11-05</time></div>
+      <ul>
+        <li>Dock: các kiểu «Theo chủ đề», trắng, «Nửa đêm» và kính lỏng, toàn chiều rộng hoặc vừa nội dung, ở dưới hoặc ở trên màn hình.</li>
+        <li>Nhấp vào tiện ích trên dock để mở bảng của nó ngay phía trên: nhạc, thời tiết cả tuần, tháng, hẹn giờ, mức tải, mạng, thời gian sử dụng, giới hạn Claude, tỷ giá, tải xuống.</li>
+        <li>Cửa sổ khối giờ giống cửa sổ tiện ích: các mục, tìm kiếm, thẻ kéo được lên dock.</li>
+        <li>Quy tắc thông minh: tạm dừng nhạc trước cuộc họp, cảnh báo giới hạn tuần của Claude, giờ yên lặng, quy tắc theo ứng dụng.</li>
+        <li>Tiện ích mới: Gmail, Cursor, nhiệt độ, tệp, đồng hồ bấm giờ, tiền tệ, cổ phiếu, dòng thời gian trong ngày, đồng hồ lật, YouTube, OpenAI.</li>
+        <li>Chú mèo giờ tên là Barsik: đuôi mọc ra từ thân và vẫy nhẹ, nhanh hơn theo nhạc.</li>
+        <li>Nhấp phải trên dock và trong Start như trong Windows: chạy với quyền quản trị, Trình quản lý tác vụ, vị trí tệp, nhóm; giới hạn Claude giữ nguyên hình dạng khi chưa có dữ liệu.</li>
+        <li>Mục «Bảo mật»: khóa nằm ở đâu, PoDee kết nối đi đâu, dùng bao nhiêu bộ nhớ và bộ xử lý.</li>
+        <li>Script ghi được lên đảo (podee.exe --say), ứng dụng yêu thích ở Ctrl+Alt+1…6, chế độ nguồn, toàn bộ lời bài hát với nhấp vào dòng để tua tới đó.</li>
+        <li>Cả 16 ngôn ngữ đã hoàn thiện: thông báo lỗi, gợi ý và tên tệp giờ theo ngôn ngữ của bạn.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.5.0</h2><time datetime="2026-11-04" data-date>2026-11-04</time></div>
+      <ul>
+        <li>Dải trong game: khi game hoặc phim chiếm toàn màn hình, một dải mỏng thay cho đảo với FPS, CPU, GPU, bộ nhớ, đồng hồ và lời nhắc. Có thể nhấp xuyên qua dải, không có gì được chèn vào game.</li>
+        <li>Cuộc gọi: Ctrl+Alt+M tắt mọi micro cùng lúc, Ctrl+Alt+K mở gương camera, trên đảo có chấm báo khi camera bật hoặc màn hình đang được ghi.</li>
+        <li>Hơn sáu mươi tiện ích: hiệu ứng nhạc, «Đang phát» với tiến trình dạng sóng, đĩa than, mặt đồng hồ, thời tiết theo giờ và theo tuần, mặt trời và mặt trăng, hẹn giờ tập trung, pin thiết bị, mức tải, game Steam, một năm GitHub và nhiều hơn nữa.</li>
+        <li>Mọi tiện ích đều có nền «Viền», hình dạng và khung, còn «Một kiểu cho tất cả» đổi mọi tiện ích cùng lúc.</li>
+        <li>Equalizer trên đảo có màu, kể cả màu của ảnh bìa; âm thanh được chia thành 32 dải.</li>
+        <li>Gửi tệp sang điện thoại và ngược lại không cần ứng dụng: nút «Điện thoại» trên kệ hiện mã QR; điện thoại tải tệp từ kệ và gửi ảnh, tệp của mình vào «Tải xuống → PoDee».</li>
+        <li>Cho streamer: thời gian ghi, phát trực tiếp và cảnh OBS trên đảo, bảng trượt với chat Twitch hoặc YouTube hay trang web bất kỳ, ống hút màu, cắt và ghi màn hình kèm micro.</li>
+        <li>Dock có thêm kiểu «Cổ điển»; hình «Tràn» của đảo mượt hơn; cài đặt có mục «Game và cuộc gọi», và có thể gỡ Whisper.</li>
+        <li>Tiện ích dễ hiểu hơn: nhấp phải mở cài đặt của tiện ích, chỉ có những gì liên quan; tiện ích cần kết nối có giải thích và nút tới cài đặt; ảnh cho chọn tệp hoặc thư mục và cách vừa khung; màu thang đo tùy chọn; tiện ích mới «Trái Đất: ngày và đêm»; các tông kính dịu.</li>
+        <li>Dock ghép từ các khối như đồ chơi lắp ráp: Start, ngôn ngữ, mạng, âm thanh, pin, đồng hồ và các ô tiện ích (nhạc, cuộc họp, hẹn giờ, thời tiết, mức tải, giới hạn Claude…). Mỗi khối bật riêng và đặt bên trái hay bên phải theo thứ tự tùy ý. Cửa sổ «Tiện ích» giờ lớn hơn, có các mục.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.3.9</h2><time datetime="2026-11-03" data-date>2026-11-03</time></div>
+      <ul>
+        <li>Dock thay thanh tác vụ giờ giống thật hơn: ngôn ngữ nhập ở góc kèm danh sách ngôn ngữ, tên ứng dụng trong menu mở thêm một cửa sổ (máy tính từ xa thứ hai), Start của dock luôn chạy lại ứng dụng.</li>
+        <li>Nhóm trong Start: thả biểu tượng vào giữa biểu tượng khác, mở nhóm, đổi tên, kéo biểu tượng ra ngoài mép; menu nhấp phải có «Tạo nhóm», «Thêm vào nhóm», «Lấy ra khỏi nhóm». Start không còn trôi lên khi ghim nhiều ứng dụng.</li>
+        <li>Cài đặt nhanh: một lần nhấp vào loa là tắt tiếng, có thẻ Wi-Fi và VPN, thấy mọi mạng xung quanh, các ô chuyển ngay từ lần nhấp đầu.</li>
+        <li>Trong «^» ứng dụng mở bằng một lần nhấp, còn nhấp đúp mở cửa sổ cho ứng dụng cần đến nó (Steam).</li>
+        <li>Thời tiết từ hai nguồn: nếu một nguồn không trả lời, dữ liệu đến từ nguồn kia; khi chưa có, ô sẽ ghi rõ.</li>
+        <li>Telegram thu nhỏ và các ứng dụng tương tự mở lại từ lần nhấp đầu. Start, thùng rác và đồng hồ hiện ra mượt khi đổi chế độ, đồng hồ ở «Trang chính» thẳng theo lưới ô.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.3.8</h2><time datetime="2026-11-02" data-date>2026-11-02</time></div>
+      <ul>
+        <li>PoDee có 16 ngôn ngữ, như trang web này. Chọn trong Cài đặt → Chung, trình cài đặt cũng theo ngôn ngữ của Windows.</li>
+        <li>Dock thay cho thanh tác vụ: thanh tác vụ Windows biến mất, dock có Start riêng với tìm kiếm, máy tính và mọi ứng dụng, cùng thùng rác, đồng hồ, pin và cài đặt nhanh (Wi-Fi, VPN, âm thanh, Bluetooth).</li>
+        <li>Xem trước cửa sổ trên dock hiện ngay và trên mọi màn hình, dấu chéo trên bản xem trước sẽ đóng cửa sổ. Ứng dụng Microsoft Store cũng hiện trên dock.</li>
+        <li>Có thể đặt dock bên trái hoặc bên phải và ẩn đi: dock trượt ra khi con trỏ chạm mép. Trên màn hình thứ hai có tỷ lệ khác, dock đứng yên và quay lại nếu Windows dời nó đi.</li>
+        <li>Sáu tiện ích mới: đồng hồ lớn, lịch, việc cần làm, ghi chú, ảnh và đồng hồ thế giới. Trong cửa sổ «Tiện ích», bạn chọn theo hình dáng rồi kéo ra màn hình nền, mỗi tiện ích có thể có màu chữ riêng.</li>
+        <li>Đưa tệp tới biểu tượng trên dock sẽ đưa cửa sổ của ứng dụng đó lên trước để bạn thả tệp vào.</li>
+        <li>Có thể hủy hẹn giờ từ điện thoại qua PoDoo.</li>
+        <li>Màn hình không còn nhấp nháy, PoDee không giành tiêu điểm của cửa sổ, thanh tác vụ Windows ẩn đi không lóe sáng, tia sét sạc trên biểu tượng pin ở dock hiện ở mọi mức pin.</li>
+      </ul>
+    </article>
+    <article class="rel">
+      <div class="rel-head"><h2>1.3.5</h2><time datetime="2026-10-31" data-date>2026-10-31</time></div>
+      <ul>
+        <li>Kết nối PoDoo (Cài đặt → Mô-đun). Từ điện thoại bạn có thể mở và ẩn đảo, đặt hẹn giờ, thêm việc và hỏi PoDy, câu trả lời đến ngay trên điện thoại.</li>
+        <li>Kệ chuyển đổi tệp: ảnh sang JPG, PNG và định dạng khác, thu nhỏ, ghép thành PDF, lấy chữ từ ảnh, xóa nền (mô hình 170 MB tải khi cần). Video và âm thanh qua FFmpeg. Tài liệu sang PDF nếu có Office.</li>
+        <li>Khi ứng dụng trên dock có nhiều cửa sổ, rê chuột sẽ thấy ảnh thu nhỏ của chúng. Nhấp vào ứng dụng đang ở trước sẽ thu nhỏ nó.</li>
+        <li>Đảo không còn bị treo khi dịch vụ nhạc của Windows ngừng phản hồi.</li>
+        <li>Ctrl+Alt+P giấu đảo lên trên và đưa trở lại.</li>
+        <li>Trình cài đặt tự đóng PoDee trước khi cập nhật và chạy lại sau đó.</li>
+        <li>Menu khay hệ thống có thêm mục «Ủng hộ dự án».</li>
       </ul>
     </article>
     <article class="rel">
       <div class="rel-head"><h2>1.3.4</h2><time datetime="2026-10-30" data-date>2026-10-30</time></div>
       <ul>
-        <li>Whisper recognizes speech again. After the move to a new folder in 1.3.3, chat said Whisper wasn't installed. Autostart, lost in the same move, comes back on its own.</li>
-        <li>In the English interface, weather, hints and voice errors are in English too, and the AI answers in the language of your question. Switching language no longer resets the timer and pomodoro.</li>
-        <li>A version for 32-bit Windows.</li>
+        <li>Whisper lại nhận dạng được giọng nói. Sau khi chuyển sang thư mục mới ở 1.3.3, trò chuyện báo Whisper chưa cài. Tự khởi động, bị mất trong lần chuyển đó, tự quay lại.</li>
+        <li>Trong giao diện tiếng Anh, thời tiết, gợi ý và lỗi giọng nói cũng bằng tiếng Anh, còn AI trả lời theo ngôn ngữ của câu hỏi. Đổi ngôn ngữ không còn đặt lại hẹn giờ và pomodoro.</li>
+        <li>Đã có bản cho Windows 32 bit.</li>
       </ul>
     </article>
     <article class="rel">
       <div class="rel-head"><h2>1.3.3</h2><time datetime="2026-10-30" data-date>2026-10-30</time></div>
       <ul>
-        <li>PoDe is now called PoDee, and the little cloud is PoDy. Settings, keys, autostart and the Claude Code connection move over on their own.</li>
-        <li>The heart on the island opens the Pody Lab support page, with a QR code to open it on your phone.</li>
-        <li>Starting PoDee a second time opens its settings instead of a second island.</li>
+        <li>PoDe giờ tên là PoDee, còn đám mây nhỏ tên là PoDy. Cài đặt, khóa, tự khởi động và kết nối Claude Code tự chuyển sang.</li>
+        <li>Trái tim trên đảo mở trang ủng hộ Pody Lab, bên cạnh có mã QR để mở trên điện thoại.</li>
+        <li>Chạy PoDee lần thứ hai sẽ mở cài đặt, không phải đảo thứ hai.</li>
       </ul>
     </article>
     <article class="rel">
       <div class="rel-head"><h2>1.3.1</h2><time datetime="2026-10-30" data-date>2026-10-30</time></div>
       <ul>
-        <li>File Explorer and other apps started from the dock open on top of other windows, not behind them.</li>
-        <li>The island can hide completely, leaving only the indicator. Point at the indicator and the panel opens. Turn it on in General → When hidden.</li>
-        <li>The Drop, Spring, Smooth and Fast animations now feel clearly different, and the chosen one plays in Settings right away.</li>
-        <li>The island shapes got names: Notch, Flare, Capsule and Cloud.</li>
-        <li>Claude Code agents can be turned off one account at a time.</li>
-        <li>A crypto prices widget, and transparency for each widget and the dock.</li>
-        <li>Settings open without flicker, sliders reach the very edge, and the cat hangs on next to the open island too.</li>
+        <li>File Explorer và các ứng dụng khác chạy từ dock mở lên trên các cửa sổ, không nằm sau chúng.</li>
+        <li>Đảo có thể ẩn hoàn toàn, chỉ để lại chỉ báo. Trỏ vào chỉ báo là bảng mở ra. Bật trong Chung → «Khi ẩn».</li>
+        <li>Các hiệu ứng «Giọt», «Lò xo», «Mượt» và «Nhanh» giờ khác nhau rõ rệt. Hiệu ứng đã chọn phát ngay trong cài đặt.</li>
+        <li>Các hình dạng đảo đã có tên: «Cổ điển», «Tràn», «Viên nang», «Mây».</li>
+        <li>Có thể tắt tác tử Claude Code theo từng tài khoản.</li>
+        <li>Tiện ích giá tiền mã hóa, độ trong suốt cho từng tiện ích và dock.</li>
+        <li>Cài đặt mở ra không nhấp nháy, thanh trượt kéo được tới mép, và chú mèo cũng treo cạnh đảo đang mở.</li>
       </ul>
     </article>
-    <p class="note">Every version and installer is on <a href="https://github.com/podylab/PoDee-releases/releases">GitHub</a>. Found a bug? <a href="report.html">Tell us</a></p>
+    <p class="note">Mọi phiên bản và trình cài đặt đều có trên <a href="https://github.com/podylab/PoDee-releases/releases">GitHub</a>. Tìm thấy lỗi? <a href="report.html">Báo cho chúng tôi</a></p>
   </section>
 </main>
-<script>window.PODY = {"words": {"js.a_message_for_pody": "Lời nhắn cho PoDy", "js.about_podoo": "Về PoDoo", "js.all_podee_versions": "Mọi phiên bản PoDee", "js.back_to_top": "Lên đầu trang", "js.click": "Nhấp", "js.close": "Đóng", "js.copied": "Đã sao chép", "js.copy_address": "Sao chép địa chỉ", "js.couldn_t_copy_select": "Không sao chép được, hãy chọn địa chỉ", "js.download_podee_and_i": "Tải PoDee và mình sẽ dọn lên đầu màn hình của bạn", "js.downloads.few": "lượt tải", "js.downloads.many": "lượt tải", "js.downloads.one": "lượt tải", "js.downloads.other": "lượt tải", "js.good_even_better_when": "Ổn lắm. Được vuốt ve thì còn vui hơn", "js.hi_glad_you_came": "Chào bạn! Vui vì bạn ghé", "js.hi_i_m_pody": "Chào, mình là PoDy. Bạn có thể vuốt mình", "js.i_like_you_too": "Mình cũng quý bạn", "js.i_live_at_the": "Mình sống trên đầu màn hình của bạn, hiện nhạc và giờ. Bạn cũng có thể trò chuyện với mình", "js.i_m_dizzy": "Mình chóng mặt quá…", "js.i_only_know_a": "Mình mới biết ít từ thôi. Hỏi xem mình làm được gì nhé", "js.if_podee_helps_you": "Nếu PoDee giúp ích cho bạn, bạn có thể ủng hộ dự án", "js.improve_together": "Cùng làm tốt hơn", "js.language": "Ngôn ngữ trang", "js.learn_more": "Tìm hiểu thêm", "js.made_with_pody_the": "Làm cùng mây PoDy", "js.message": "lời nhắn", "js.mute_pody": "Tắt tiếng PoDy", "js.net_bnb": "BNB Smart Chain (BEP-20): BNB hoặc USDT trên mạng này.", "js.net_btc": "Mạng Bitcoin.", "js.net_doge": "Mạng Dogecoin.", "js.net_eth": "Mạng Ethereum (ERC-20): ETH hoặc USDT trên mạng này.", "js.net_ton": "Mạng TON: Toncoin hoặc USDT. Bạn có thể ghi mong muốn vào phần bình luận.", "js.net_usdt": "Chỉ mạng TRC-20 (Tron). Mạng khác không dùng được.", "js.next_track": "Bài tiếp", "js.paused": "Đã tạm dừng", "js.playing": "Đang phát", "js.podoo_is_out": "PoDoo đã ra mắt: điện thoại hay máy tính bảng cũ thành điều khiển cho PC", "js.pody_the_cloud_pet": "Mây PoDy: vuốt ve và trò chuyện cùng nó", "js.previous_track": "Bài trước", "js.privacy": "Quyền riêng tư", "js.soon": "Sắp có", "js.sound_off": "Đã tắt tiếng", "js.sound_on": "Đã bật tiếng", "js.support": "Ủng hộ", "js.thank_you_here_s": "Cảm ơn! Đây là trang ủng hộ", "js.thanks_for_stopping_by": "Cảm ơn bạn đã ghé. Bao nhiêu cũng quý", "js.that_tickles": "Nhột quá!", "js.the_address_is_coming": "Địa chỉ sẽ có sớm", "js.the_download_podee_button": "Nút «Tải PoDee» có ở trang chủ và trang PoDee", "js.the_form_will_work": "Biểu mẫu sắp hoạt động", "js.track_1": "Đường đêm", "js.track_2": "Đèn phố", "js.track_3": "Bình minh", "js.typed_text": "Đã gõ: {text}", "js.unmute_pody": "Bật tiếng PoDy", "js.version_line": "Phiên bản {v} cho Windows {bits}-bit · <a href=\"{link}\">cần bản {other}-bit?<\/a>", "js.volume_n": "Âm lượng {n}%", "js.write_to_pody": "Viết cho PoDy…", "js.guides": "Guides", "js.fixes": "Fixes", "js.report": "Report a problem", "js.download": "Download", "js.menu": "Menu", "js.notch": "PoDee: an island at the top of your screen", "js.theme": "Light or dark theme"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=1285ef66"></script>
-<script src="../pody.js?v=16e5b0c0"></script>
+<script>window.PODY = {"words": {"js.a_message_for_pody": "Lời nhắn cho PoDy", "js.about_podoo": "Về PoDoo", "js.all_podee_versions": "Mọi phiên bản PoDee", "js.back_to_top": "Lên đầu trang", "js.click": "Nhấp", "js.close": "Đóng", "js.copied": "Đã sao chép", "js.copy_address": "Sao chép địa chỉ", "js.couldn_t_copy_select": "Không sao chép được, hãy chọn địa chỉ", "js.download_podee_and_i": "Tải PoDee và mình sẽ dọn lên đầu màn hình của bạn", "js.downloads.few": "lượt tải", "js.downloads.many": "lượt tải", "js.downloads.one": "lượt tải", "js.downloads.other": "lượt tải", "js.good_even_better_when": "Ổn lắm. Được vuốt ve thì còn vui hơn", "js.hi_glad_you_came": "Chào bạn! Vui vì bạn ghé", "js.hi_i_m_pody": "Chào, mình là PoDy. Bạn có thể vuốt mình", "js.i_like_you_too": "Mình cũng quý bạn", "js.i_live_at_the": "Mình sống trên đầu màn hình của bạn, hiện nhạc và giờ. Bạn cũng có thể trò chuyện với mình", "js.i_m_dizzy": "Mình chóng mặt quá…", "js.i_only_know_a": "Mình mới biết ít từ thôi. Hỏi xem mình làm được gì nhé", "js.if_podee_helps_you": "Nếu PoDee giúp ích cho bạn, bạn có thể ủng hộ dự án", "js.improve_together": "Cùng làm tốt hơn", "js.language": "Ngôn ngữ trang", "js.learn_more": "Tìm hiểu thêm", "js.made_with_pody_the": "Làm cùng mây PoDy", "js.message": "lời nhắn", "js.mute_pody": "Tắt tiếng PoDy", "js.net_bnb": "BNB Smart Chain (BEP-20): BNB hoặc USDT trên mạng này.", "js.net_btc": "Mạng Bitcoin.", "js.net_doge": "Mạng Dogecoin.", "js.net_eth": "Mạng Ethereum (ERC-20): ETH hoặc USDT trên mạng này.", "js.net_ton": "Mạng TON: Toncoin hoặc USDT. Bạn có thể ghi mong muốn vào phần bình luận.", "js.net_usdt": "Chỉ mạng TRC-20 (Tron). Mạng khác không dùng được.", "js.next_track": "Bài tiếp", "js.paused": "Đã tạm dừng", "js.playing": "Đang phát", "js.podoo_is_out": "PoDoo đã ra mắt: điện thoại hay máy tính bảng thành điều khiển cho PC", "js.pody_the_cloud_pet": "Mây PoDy: vuốt ve và trò chuyện cùng nó", "js.previous_track": "Bài trước", "js.privacy": "Quyền riêng tư", "js.soon": "Sắp có", "js.sound_off": "Đã tắt tiếng", "js.sound_on": "Đã bật tiếng", "js.support": "Ủng hộ", "js.thank_you_here_s": "Cảm ơn! Đây là trang ủng hộ", "js.thanks_for_stopping_by": "Cảm ơn bạn đã ghé. Bao nhiêu cũng quý", "js.that_tickles": "Nhột quá!", "js.the_address_is_coming": "Địa chỉ sẽ có sớm", "js.the_download_podee_button": "Nút «Tải PoDee» có ở trang chủ và trang PoDee", "js.the_form_will_work": "Biểu mẫu sắp hoạt động", "js.track_1": "Đường đêm", "js.track_2": "Đèn phố", "js.track_3": "Bình minh", "js.typed_text": "Đã gõ: {text}", "js.unmute_pody": "Bật tiếng PoDy", "js.version_line": "Phiên bản {v} cho Windows {bits}-bit · <a href=\"{link}\">cần bản {other}-bit?<\/a>", "js.volume_n": "Âm lượng {n}%", "js.write_to_pody": "Viết cho PoDy…", "js.guides": "Hướng dẫn", "js.fixes": "Sửa lỗi", "js.report": "Báo lỗi", "js.download": "Tải về", "js.menu": "Menu", "js.notch": "PoDee: hòn đảo trên đầu màn hình", "js.theme": "Giao diện sáng hoặc tối"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
+<script src="../site.js?v=e153ac51"></script>
+<script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>
