@@ -287,7 +287,7 @@ img.mini { object-fit: contain; }
   <div class="top">
     <div>
       <h1>Пять идей для PoDee</h1>
-      <p class="sub">Подсмотрены в PearUI и нарисованы поверх настоящего рабочего стола PoDee. Под экраном настройки, как будут в программе, и стоят они так, как будет по умолчанию: всё, что срабатывает само, выключено. Включайте и пробуйте</p>
+      <p class="sub">Подсмотрели у PearUI и нарисовали на рабочем столе PoDee. Под экраном настройки, как в программе. Всё, что срабатывает само, сначала выключено</p>
     </div>
     <button class="theme" id="theme" type="button" aria-label="Светлая или тёмная">
       <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg>
@@ -319,7 +319,7 @@ img.mini { object-fit: contain; }
   <div class="hintrow"><span class="hint" id="hint"></span><span id="act"></span></div>
   <div class="set" id="set"></div>
   <p class="cap" id="cap"></p>
-  <p class="note">В PoDee каждая из этих вещей будет отдельным модулем: выключили, и её нет, фоновой работы тоже нет. Ничего не срабатывает в играх и в полноэкранных окнах, пока вы сами это не разрешите. Это прототипы, а не снимки программы: в PoDee пока ничего из этого нет</p>
+  <p class="note">В PoDee каждая идея будет модулем: выключили, и её нет совсем. В играх и полноэкранных окнах ничего не срабатывает. Это прототипы, в программе этого пока нет</p>
 </main>
 <script>
 (() => {
@@ -385,7 +385,7 @@ const wtoast = (part, y) => { const t = document.createElement("div"); t.classNa
 const flashHint = () => { const h = $("#hint"); h.classList.remove("flash"); void h.offsetWidth; h.classList.add("flash"); };
 
 // the dock's tiles, measured on the screenshot: [x of the left edge, name, what it does with a file]
-const TILES = [[540, "explorer", "Показать в Проводнике"], [581, "edge", "Открыть в Edge"], [623, "chrome", "Открыть в Chrome"], [665, "telegram", "Отправить в Telegram"], [715, "code", "Открыть в VS Code"], [757, "steam", "Открыть в Steam"]];
+const TILES = [[540, "explorer", "Показать в Проводнике", "показан в Проводнике"], [581, "edge", "Открыть в Edge", "открыт в Edge"], [623, "chrome", "Открыть в Chrome", "открыт в Chrome"], [665, "telegram", "Отправить в Telegram", "отправлен в Telegram"], [715, "code", "Открыть в VS Code", "открыт в VS Code"], [757, "steam", "Открыть в Steam", "открыт в Steam"]];
 const TY = 850, TW = 36;
 
 // ======================= 1. per-app volume =======================
@@ -526,7 +526,7 @@ const fromFile = () => {
 };
 const openQl = (on) => {
   if (on === qlOpen) return;
-  if (on && sel.src === "desk" && S.ql.where === "explorer") { qlToast("На рабочем столе просмотр выключен в настройках"); return; }
+  if (on && sel.src === "desk" && S.ql.where === "explorer") { qlToast("На рабочем столе выключено"); return; }
   qlOpen = on;
   if (on) {
     fillQl();
@@ -561,7 +561,7 @@ ${["tl", "tr", "bl", "br"].map((c) => `<div class="glow ${c}"></div><div class="
 <div class="black" id="black"></div>`;
 const TAGPOS = { tl: "left:56px;top:20px", tr: "right:56px;top:40px", bl: "left:56px;bottom:22px", br: "right:56px;bottom:22px" };
 $$(".ctag", pHc).forEach((t) => (t.style.cssText = TAGPOS[t.dataset.c]));
-const ACTS = { none: "Ничего", desk: "Показать стол", isl: "Открыть остров", media: "Музыка: пауза и дальше", shot: "Снимок экрана", lock: "Заблокировать", off: "Погасить экран" };
+const ACTS = { none: "Ничего", desk: "Показать рабочий стол", isl: "Открыть остров", media: "Пауза в музыке", shot: "Снимок экрана", lock: "Заблокировать", off: "Погасить экран" };
 const SHARP = ["lock", "off"];
 let playing = true;
 const doAct = (c) => {
@@ -570,7 +570,7 @@ const doAct = (c) => {
   let tag = ACTS[a];
   if (a === "desk") $("#wins").classList.toggle("away");
   if (a === "isl") $("#isum").classList.toggle("on");
-  if (a === "media") { playing = !playing; tag = playing ? "Играет дальше" : "Пауза"; }
+  if (a === "media") { playing = !playing; tag = playing ? "Играет" : "Пауза"; }
   if (a === "shot") { const f = $("#flashw"); f.classList.remove("go"); void f.offsetWidth; f.classList.add("go"); tag = "Снимок сохранён"; }
   if (a === "lock") $("#lock").classList.add("on");
   if (a === "off") { $("#black").classList.add("on"); $("#black").wake = Date.now() + 700; }
@@ -669,13 +669,13 @@ $$(".dl-card", dl).forEach((c) => {
   const end = () => {
     if (!start) return;
     const f = DL[c.dataset.i];
-    if (start.click) { start = null; dlToast(`Открыт ${f.n}`); return; }
+    if (start.click) { start = null; dlToast(`${f.n} открыт`); return; }
     start = null; c.classList.remove("drag");
     if (over) {
       const to = over;
       c.classList.add("gone"); c.style.transform = `translate(${to[0] + 18 - 803 - 4}px, ${TY + 18 - 828 - 4}px) scale(.2)`;
       ring.classList.remove("on"); void ring.offsetWidth; ring.classList.add("pulse");
-      dlToast(`${f.n}: ${to[2][0].toLowerCase()}${to[2].slice(1)}`);
+      dlToast(`${f.n} ${to[3]}`);
       setTimeout(() => { ring.classList.remove("pulse"); c.classList.remove("gone"); c.style.transform = ""; }, 1500);
     } else c.style.transform = "";
     over = null;
@@ -824,57 +824,57 @@ draw();
 // ======================= the ideas: settings, words, camera =======================
 const IDEAS = {
   mix: { cam: () => mixAt === "island" ? [800, 225, 2] : [900, 675, 2],
-    set: [["on", "Громкость по программам", "sw"],
-      ["from", "Открывать", [["island", "С острова"], ["dock", "С панели задач"], ["both", "Оттуда и оттуда"]]],
-      ["who", "Показывать", [["playing", "Кто звучит"], ["all", "Все программы"]]],
-      ["meters", "Полоски уровня", "sw"],
-      ["wheel", "Колесо над значком звука", "sw", "Меняет громкость программы, которая на экране"]],
-    hint: () => !S.mix.on ? "Модуль выключен: остров и значок звука работают как обычно" : ({ island: "Нажмите на остров", dock: "Нажмите на значки сети и звука на панели", both: "Нажмите на остров или на значки звука на панели" }[S.mix.from] + (S.mix.wheel ? ". Колесо над значком звука меняет громкость Chrome" : "")),
-    cap: "Каждой программе свой ползунок: звонок погромче, игру потише, не залезая в настройки Windows. Полоски показывают, кто сейчас звучит. Кнопка справа выключает звук одной программы",
+    set: [["on", "Громкость программ", "sw"],
+      ["from", "Где открывать", [["island", "На острове"], ["dock", "На панели задач"], ["both", "Там и там"]]],
+      ["who", "В списке", [["playing", "Только звучащие"], ["all", "Все программы"]]],
+      ["meters", "Полоски громкости", "sw"],
+      ["wheel", "Колесо мыши над значком звука", "sw", "Меняет громкость открытой программы"]],
+    hint: () => !S.mix.on ? "Выключено: остров и значок звука работают как раньше" : ({ island: "Нажмите на остров", dock: "Нажмите на значок звука на панели", both: "Нажмите на остров или на значок звука" }[S.mix.from] + (S.mix.wheel ? ". Колесо над значком звука меняет громкость Chrome" : "")),
+        cap: "Своя громкость у каждой программы: звонок громче, игра тише. Без настроек Windows",
     apply: mixApply,
     enter: () => { if (!S.mix.on) return; mixAt = S.mix.from === "dock" ? "dock" : "island"; placeMix(); aim(...IDEAS.mix.cam()); setTimeout(() => cur === "mix" && mix.classList.add("on"), 450); },
     run: () => (meterT = setInterval(meters, 140)),
     leave: () => { clearInterval(meterT); mix.classList.remove("on"); } },
   ql: { cam: () => [800, 321, 1.4],
     set: [["on", "Просмотр файлов", "sw"],
-      ["key", "Клавиша", [["space", "Пробел"], ["ctrl", "Ctrl + пробел"], ["alt", "Alt + пробел"]], "Пробел мешает, если часто переименовываете файлы"],
-      ["at", "Где показывать", [["center", "Карточкой"], ["island", "В острове"]]],
-      ["where", "Где работает", [["explorer", "Только в Проводнике"], ["both", "И на рабочем столе"]]]],
-    hint: () => S.ql.on ? `Выберите файл и нажмите ${KEYS[S.ql.key]}. Стрелки листают` : `Модуль выключен: ${KEYS.space} в Проводнике работает как обычно`,
-    act: () => S.ql.on ? [`Нажать ${KEYS[S.ql.key]}`, qlPress] : null,
-    cap: "Выделили файл, нажали клавишу, и видно, что внутри: картинка, список, код, билет, голосовое, папка. Ничего не открывается и не грузится",
+      ["key", "Клавиша", [["space", "Пробел"], ["ctrl", "Ctrl + пробел"], ["alt", "Alt + пробел"]], "Если часто переименовываете файлы, пробел будет мешать"],
+      ["at", "Как показывать", [["center", "Карточкой"], ["island", "В острове"]]],
+      ["where", "Где", [["explorer", "В Проводнике"], ["both", "И на рабочем столе"]]]],
+    hint: () => S.ql.on ? `Выделите файл и нажмите ${KEYS[S.ql.key]}. Стрелками листать` : "Выключено: пробел в Проводнике работает как раньше",
+    act: () => S.ql.on ? [`Нажать: ${KEYS[S.ql.key]}`, qlPress] : null,
+        cap: "Видно, что в файле, без открытия: фото, текст, код, PDF, голосовое, папка",
     apply: qlApply,
     enter: () => { stage.focus({ preventScroll: true }); if (S.ql.on) setTimeout(() => cur === "ql" && openQl(true), 700); },
     leave: () => openQl(false) },
   hc: { cam: () => [800, 450, 1],
     set: [["on", "Горячие углы", "sw"],
-      ["corners", "Что делает угол", "corners"],
-      ["how", "Срабатывать", [["now", "Сразу"], ["d03", "Задержать 0,3 с"], ["d1", "Задержать 1 с"], ["ctrl", "Только с Ctrl"]]],
-      ["ring", "Блокировку и экран только после отсчёта", "sw", "В углу заполняется кружок. Увели мышь раньше, и ничего не случится"]],
-    hint: () => !S.hc.on ? "Модуль выключен: углы ничего не делают" : ["tl", "tr", "bl", "br"].every((c) => S.hc[c] === "none") ? "Выберите, что делает каждый угол: сейчас везде «Ничего»" : "Доведите курсор до угла" + (S.hc.how === "ctrl" ? " с зажатым Ctrl" : ""),
-    cap: "Довели курсор в угол экрана, и что-то происходит. У каждого угла своё действие, по умолчанию везде «Ничего». Резкие действия (блокировка, погасить экран) ждут, пока заполнится кружок",
+      ["corners", "Углы", "corners"],
+      ["how", "Когда срабатывать", [["now", "Сразу"], ["d03", "Через 0,3 с"], ["d1", "Через 1 с"], ["ctrl", "Только с Ctrl"]]],
+      ["ring", "Защита от случайного", "sw", "Блокировка и экран срабатывают, только когда заполнится кружок в углу"]],
+    hint: () => !S.hc.on ? "Выключено: углы ничего не делают" : ["tl", "tr", "bl", "br"].every((c) => S.hc[c] === "none") ? "Выберите действие для угла" : "Ведите курсор в угол" + (S.hc.how === "ctrl" ? " с зажатым Ctrl" : ""),
+        cap: "Курсор в углу экрана запускает действие. Каждый угол настраивается отдельно",
     apply: (k) => { if (!S.hc.on) hcReset(); },
     enter: () => {}, leave: hcReset },
   dl: { cam: dlCam,
-    set: [["on", "Блок «Загрузки» на панели", "sw", "Сам не появляется: добавляется в «Блоках» панели"],
+    set: [["on", "Загрузки на панели задач", "sw", "Блок появится только после включения"],
       ["view", "Вид", [["fan", "Веер"], ["grid", "Сетка"], ["list", "Список"]]],
-      ["n", "Сколько файлов", [[6, "6"], [9, "9"], [12, "12"]]],
-      ["drag", "Можно бросить файл на программу", "sw"],
-      ["badge", "Число новых файлов на значке", "sw"]],
-    hint: () => S.dl.on ? "Нажмите на блок со стрелкой" + (S.dl.drag ? ". Перетащите файл на Telegram, Chrome или VS Code" : ". Нажмите на файл, чтобы открыть") : "Блока нет на панели: на его месте корзина",
-    cap: "Последние загрузки прямо на панели задач. Файл можно вытащить и бросить на значок программы, и она его откроет. На этом снимке блок стоит на месте корзины",
+      ["n", "Файлов", [[6, "6"], [9, "9"], [12, "12"]]],
+      ["drag", "Перетаскивать на программы", "sw"],
+      ["badge", "Число новых файлов", "sw"]],
+    hint: () => S.dl.on ? "Нажмите на значок со стрелкой" + (S.dl.drag ? ". Файл можно перетащить на Telegram, Chrome или VS Code" : ". Нажмите на файл, чтобы открыть") : "Выключено: блока на панели нет",
+        cap: "Последние загрузки прямо на панели задач. Бросьте файл на значок программы, и он откроется в ней. Здесь блок стоит на месте корзины",
     apply: dlApply,
     enter: () => { dlApply(); layDl(); aim(...dlCam()); if (S.dl.on) setTimeout(() => cur === "dl" && dlOpen(true), 650); },
     leave: () => dlOpen(false) },
   ap: { cam: () => S.ap.view === "island" ? [800, 225, 2] : [800, 450, 1],
     set: [["on", "Все приложения", "sw"],
-      ["open", "Открывать", [["start", "Кнопкой «Пуск» PoDee"], ["keys", "Ctrl + Alt + A"]], "Без модуля «Пуск» открывает меню Windows"],
-      ["view", "Вид", [["grid", "На весь экран"], ["island", "Списком в острове"]]],
-      ["folders", "Папки", "sw", "Перетащили значок на значок, и получилась папка"],
+      ["open", "Чем открывать", [["start", "Кнопкой «Пуск»"], ["keys", "Ctrl + Alt + A"]], "Когда выключено, «Пуск» открывает меню Windows"],
+      ["view", "Вид", [["grid", "Весь экран"], ["island", "Список в острове"]]],
+      ["folders", "Папки", "sw", "Значок на значок, и получилась папка"],
       ["search", "Поиск", "sw"]],
-    hint: () => !S.ap.on ? "Модуль выключен: «Пуск» открывает меню Windows" : (S.ap.open === "start" ? "Нажмите «Пуск» слева на панели" : "Нажмите Ctrl + Alt + A") + (S.ap.folders && S.ap.view === "grid" ? ". Перетащите значок на другой" : ""),
-    act: () => S.ap.on && S.ap.open === "keys" ? ["Нажать Ctrl + Alt + A", apToggle] : null,
-    cap: "Все программы на одном экране, с поиском и папками. Или коротким списком в острове, если весь экран не нужен",
+    hint: () => !S.ap.on ? "Выключено: «Пуск» открывает меню Windows" : (S.ap.open === "start" ? "Нажмите «Пуск» на панели" : "Нажмите Ctrl + Alt + A") + (S.ap.folders && S.ap.view === "grid" ? ". Перетащите значок на другой, получится папка" : ""),
+    act: () => S.ap.on && S.ap.open === "keys" ? ["Нажать: Ctrl + Alt + A", apToggle] : null,
+        cap: "Все программы на одном экране, с поиском и папками. Или коротким списком в острове",
     apply: apApply,
     enter: () => { apApply(); if (S.ap.on) setTimeout(() => cur === "ap" && !apIsOpen() && apToggle(), 350); },
     leave: apClose },
