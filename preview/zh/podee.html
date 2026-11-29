@@ -10,7 +10,7 @@
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=9797a7ef" />
+<link rel="stylesheet" href="../style.css?v=5de3cae6" />
 </head>
 <body>
 <main class="wrap">
@@ -184,18 +184,6 @@
     <h2>主题</h2>
     <p class="sub">五个主题，很多有不止一种样式。岛、任务栏和小组件一起变化</p>
     <div class="th">
-      <div class="th-tabs" role="tablist">
-        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
-        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
-        <button type="button" role="tab" data-th="dots" aria-selected="false">点阵</button>
-        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
-        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
-      </div>
-      <div class="th-vars">
-        <div data-for="pody"><button type="button" data-d="pody-light" aria-pressed="true">浅色</button><button type="button" data-d="pody-dark" aria-pressed="false">深色</button></div>
-        <div data-for="analog" hidden><button type="button" data-d="analog-light" aria-pressed="true">浅色</button><button type="button" data-d="analog-dark" aria-pressed="false">深色</button></div>
-        <div data-for="retro" hidden><button type="button" data-d="retro-blue" aria-pressed="true">蓝色</button><button type="button" data-d="retro-olive" aria-pressed="false">橄榄色</button><button type="button" data-d="retro-silver" aria-pressed="false">银色</button></div>
-      </div>
       <figure class="th-screen">
         <img class="on" data-d="pody-light" src="../../media/themes/pody-light-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 PoDy" />
         <img data-d="pody-dark" src="../../media/themes/pody-dark-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 PoDy" loading="lazy" />
@@ -206,7 +194,30 @@
         <img data-d="retro-blue" src="../../media/themes/retro-blue-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 RetroOS" loading="lazy" />
         <img data-d="retro-olive" src="../../media/themes/retro-olive-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 RetroOS" loading="lazy" />
         <img data-d="retro-silver" src="../../media/themes/retro-silver-en.webp" width="1600" height="900" alt="应用了主题的 PoDee 桌面 RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' three colours -->
+        <div class="th-look" data-for="pody">
+          <button type="button" data-d="pody-light" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="analog" hidden>
+          <button type="button" data-d="analog-light" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="analog-dark" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="retro" hidden>
+          <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="蓝色" title="蓝色"><i></i></button>
+          <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="橄榄色" title="橄榄色"><i></i></button>
+          <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="银色" title="银色"><i></i></button>
+        </div>
       </figure>
+      <!-- the themes, one row like a taskbar under the screen -->
+      <div class="pick th-pick" role="tablist" aria-label="主题">
+        <span class="pick-thumb" aria-hidden="true"></span>
+        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
+        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">点阵</button>
+        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
+        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
+      </div>
       <p class="th-cap" data-for="pody">PoDee 自己的主题：浅色是云朵 PoDy，深色是猫咪 Barsik</p>
       <p class="th-cap" data-for="pixel" hidden>黑曜石岛、像素小组件和任务栏</p>
       <p class="th-cap" data-for="dots" hidden>全部由点组成，像记分牌</p>
@@ -461,45 +472,102 @@
 
   <section id="walls">
     <h2>免费壁纸</h2>
-    <p class="sub">用代码为 PoDee 绘制：屏幕顶部留给小岛。每张都是 3840×2160。</p>
-    <div class="walls">
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/mint-small.jpg)" aria-hidden="true"><div class="sh notch light"><b data-clock>14:32</b></div><i class="ch char cloud" data-c="cloud" data-t="light"></i></div>
-        <figcaption><span><b>薄荷</b>经典 · 玻璃 · PoDy</span><a class="btn ghost" href="../../media/wallpapers/mint.jpg" download="PoDee-mint.jpg">下载</a></figcaption>
+    <p class="sub">PoDee 主题中的壁纸和为网站绘制的壁纸。全部为原尺寸，很多有浅色和深色</p>
+    <div class="pick wall-pick" role="tablist" aria-label="免费壁纸">
+      <span class="pick-thumb" aria-hidden="true"></span>
+      <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
+      <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">点阵</button>
+      <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
+      <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
+    </div>
+    <div class="wgrid">
+      <figure class="wc" data-g="pody" hidden data-l="../../media/wallpapers/podee/pody-clouds-light.jpg" data-dk="../../media/wallpapers/podee/pody-clouds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/pody-clouds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/pody-clouds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>云</b><a class="wc-get" href="../../media/wallpapers/podee/pody-clouds-light.jpg" download="PoDee-pody-clouds.jpg" aria-label="下载 云" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/night-small.jpg)" aria-hidden="true"><div class="sh notch"><b data-clock>14:32</b></div><i class="ch char cat" data-c="cat" data-t="dark"></i></div>
-        <figcaption><span><b>夜晚</b>经典 · 巴尔西克</span><a class="btn ghost" href="../../media/wallpapers/night.jpg" download="PoDee-night.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-hills-light.jpg" data-dk="../../media/wallpapers/podee/analog-hills-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-hills-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-hills-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>山丘</b><a class="wc-get" href="../../media/wallpapers/podee/analog-hills-light.jpg" download="PoDee-analog-hills.jpg" aria-label="下载 山丘" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/sand-small.jpg)" aria-hidden="true"><div class="sh capsule wide"><b data-clock>14:32</b><i class="char cat in" data-c="cat" data-t="inside"></i></div></div>
-        <figcaption><span><b>沙滩</b>胶囊 · 巴尔西克 在岛里</span><a class="btn ghost" href="../../media/wallpapers/sand.jpg" download="PoDee-sand.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-folds-light.jpg" data-dk="../../media/wallpapers/podee/analog-folds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-folds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-folds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>褶皱</b><a class="wc-get" href="../../media/wallpapers/podee/analog-folds-light.jpg" download="PoDee-analog-folds.jpg" aria-label="下载 褶皱" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/peach-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dot" data-c="dot" data-t="dark"></i></div>
-        <figcaption><span><b>蜜桃</b>胶囊 · 圆点</span><a class="btn ghost" href="../../media/wallpapers/peach.jpg" download="PoDee-peach.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-layers-light.jpg" data-dk="../../media/wallpapers/podee/analog-layers-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-layers-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-layers-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>层叠</b><a class="wc-get" href="../../media/wallpapers/podee/analog-layers-light.jpg" download="PoDee-analog-layers.jpg" aria-label="下载 层叠" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/sky-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dotb" data-c="dotb" data-t="dark"></i></div>
-        <figcaption><span><b>天空</b>胶囊 · 带高亮的圆点</span><a class="btn ghost" href="../../media/wallpapers/sky.jpg" download="PoDee-sky.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-wave-light.jpg" data-dk="../../media/wallpapers/podee/analog-wave-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-wave-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-wave-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>波浪</b><a class="wc-get" href="../../media/wallpapers/podee/analog-wave-light.jpg" download="PoDee-analog-wave.jpg" aria-label="下载 波浪" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/lavender-small.jpg)" aria-hidden="true"><div class="sh cloud light"><b data-clock>14:32</b></div><i class="ch char blob" data-c="blob" data-t="light"></i></div>
-        <figcaption><span><b>薰衣草</b>云朵 · 墨点</span><a class="btn ghost" href="../../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-dunes-light.jpg" data-dk="../../media/wallpapers/podee/analog-dunes-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-dunes-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-dunes-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>沙丘</b><a class="wc-get" href="../../media/wallpapers/podee/analog-dunes-light.jpg" download="PoDee-analog-dunes.jpg" aria-label="下载 沙丘" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/end-small.jpg)" aria-hidden="true"><div class="sh notch pixel obsidian"><b data-clock>14:32</b></div><i class="ch char shade" data-c="shade" data-t="dark"></i></div>
-        <figcaption><span><b>末地</b>像素，黑曜石 · 末影人</span><a class="btn ghost" href="../../media/wallpapers/end.jpg" download="PoDee-end.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-fan-light.jpg" data-dk="../../media/wallpapers/podee/analog-fan-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-fan-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-fan-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>扇面</b><a class="wc-get" href="../../media/wallpapers/podee/analog-fan-light.jpg" download="PoDee-analog-fan.jpg" aria-label="下载 扇面" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/snow-small.jpg)" aria-hidden="true"><div class="sh notch pixel snow"><b data-clock>14:32</b></div><i class="ch char ghast" data-c="ghast" data-t="light"></i></div>
-        <figcaption><span><b>雪</b>像素，雪 · 恶魂</span><a class="btn ghost" href="../../media/wallpapers/snow.jpg" download="PoDee-snow.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../../media/wallpapers/podee/dots-planet-light.jpg" data-dk="../../media/wallpapers/podee/dots-planet-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/dots-planet-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/dots-planet-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>行星</b><a class="wc-get" href="../../media/wallpapers/podee/dots-planet-light.jpg" download="PoDee-dots-planet.jpg" aria-label="下载 行星" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/moss-small.jpg)" aria-hidden="true"><div class="sh notch pixel"><b data-clock>14:32</b></div><i class="ch char square" data-c="square" data-t="dark"></i></div>
-        <figcaption><span><b>苔藓</b>像素，石头 · 方块</span><a class="btn ghost" href="../../media/wallpapers/moss.jpg" download="PoDee-moss.jpg">下载</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../../media/wallpapers/podee/dots-eclipse-light.jpg" data-dk="../../media/wallpapers/podee/dots-eclipse-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/dots-eclipse-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/dots-eclipse-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="浅色" title="浅色"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="深色" title="深色"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>日食</b><a class="wc-get" href="../../media/wallpapers/podee/dots-eclipse-light.jpg" download="PoDee-dots-eclipse.jpg" aria-label="下载 日食" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-aurora-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>极光</b><a class="wc-get" href="../../media/wallpapers/podee/mc-aurora.jpg" download="PoDee-mc-aurora.jpg" aria-label="下载 极光" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-house-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>小屋</b><a class="wc-get" href="../../media/wallpapers/podee/mc-house.jpg" download="PoDee-mc-house.jpg" aria-label="下载 小屋" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-lighthouse-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>灯塔</b><a class="wc-get" href="../../media/wallpapers/podee/mc-lighthouse.jpg" download="PoDee-mc-lighthouse.jpg" aria-label="下载 灯塔" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/mint-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>薄荷</b><a class="wc-get" href="../../media/wallpapers/mint.jpg" download="PoDee-mint.jpg" aria-label="下载 薄荷" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/sky-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>天空</b><a class="wc-get" href="../../media/wallpapers/sky.jpg" download="PoDee-sky.jpg" aria-label="下载 天空" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/peach-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>蜜桃</b><a class="wc-get" href="../../media/wallpapers/peach.jpg" download="PoDee-peach.jpg" aria-label="下载 蜜桃" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/lavender-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>薰衣草</b><a class="wc-get" href="../../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg" aria-label="下载 薰衣草" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/night-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>夜晚</b><a class="wc-get" href="../../media/wallpapers/night.jpg" download="PoDee-night.jpg" aria-label="下载 夜晚" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/sand-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>沙滩</b><a class="wc-get" href="../../media/wallpapers/sand.jpg" download="PoDee-sand.jpg" aria-label="下载 沙滩" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/end-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>末地</b><a class="wc-get" href="../../media/wallpapers/end.jpg" download="PoDee-end.jpg" aria-label="下载 末地" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/snow-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>雪</b><a class="wc-get" href="../../media/wallpapers/snow.jpg" download="PoDee-snow.jpg" aria-label="下载 雪" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/moss-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>苔藓</b><a class="wc-get" href="../../media/wallpapers/moss.jpg" download="PoDee-moss.jpg" aria-label="下载 苔藓" title="下载"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
     </div>
+    <p class="wcredit">云的照片：Lance Vanlewen，CC BY-SA 4.0</p>
   </section>
 
 
@@ -521,7 +589,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "给 PoDy 的话", "js.about_podoo": "关于 PoDoo", "js.all_podee_versions": "PoDee 所有版本", "js.back_to_top": "回到顶部", "js.click": "点击", "js.close": "关闭", "js.copied": "已复制", "js.copy_address": "复制地址", "js.couldn_t_copy_select": "复制失败，请手动选中地址", "js.download_podee_and_i": "下载 PoDee，我就搬到你的屏幕顶上", "js.downloads.few": "次下载", "js.downloads.many": "次下载", "js.downloads.one": "次下载", "js.downloads.other": "次下载", "js.good_even_better_when": "挺好的。被摸摸会更好", "js.hi_glad_you_came": "你好！很高兴你来了", "js.hi_i_m_pody": "你好，我是 PoDy。可以摸摸我", "js.i_like_you_too": "我也喜欢你", "js.i_live_at_the": "我住在你的屏幕顶上，显示音乐和时间。你也可以和我聊天", "js.i_m_dizzy": "我头晕了…", "js.i_only_know_a": "我还只会几个词。问问我会做什么吧", "js.if_podee_helps_you": "如果 PoDee 帮到了你，可以支持这个项目", "js.improve_together": "一起改进", "js.language": "网站语言", "js.learn_more": "了解更多", "js.made_with_pody_the": "与小云朵 PoDy 一起制作", "js.message": "留言", "js.mute_pody": "让 PoDy 静音", "js.net_bnb": "BNB Smart Chain（BEP-20）：此网络上的 BNB 或 USDT。", "js.net_btc": "Bitcoin 网络。", "js.net_doge": "Dogecoin 网络。", "js.net_eth": "Ethereum 网络（ERC-20）：此网络上的 ETH 或 USDT。", "js.net_ton": "TON 网络：Toncoin 或 USDT。可以在备注里写下心愿。", "js.net_usdt": "仅限 TRC-20（Tron）网络，其他网络不行。", "js.next_track": "下一首", "js.paused": "已暂停", "js.playing": "正在播放", "js.podoo_is_out": "PoDoo 上线了：手机或平板变成电脑的遥控器", "js.pody_the_cloud_pet": "小云朵 PoDy：摸摸它，和它聊聊", "js.previous_track": "上一首", "js.privacy": "隐私", "js.soon": "即将推出", "js.sound_off": "声音已关", "js.sound_on": "声音已开", "js.support": "支持我们", "js.thank_you_here_s": "谢谢！这是支持页面", "js.thanks_for_stopping_by": "谢谢来访。多少都是帮助", "js.that_tickles": "好痒！", "js.the_address_is_coming": "地址很快就会放上来", "js.the_download_podee_button": "「下载 PoDee」按钮在首页和 PoDee 页面上", "js.the_form_will_work": "表单很快就能用了", "js.track_1": "夜路", "js.track_2": "城市灯火", "js.track_3": "黎明", "js.typed_text": "已输入：{text}", "js.unmute_pody": "取消 PoDy 静音", "js.version_line": "适用于 {bits} 位 Windows 的 {v} 版 · <a href=\"{link}\">需要 {other} 位版本？<\/a>", "js.volume_n": "音量 {n}%", "js.write_to_pody": "给 PoDy 写点什么…", "js.guides": "指南", "js.fixes": "修复", "js.report": "报告问题", "js.download": "下载", "js.menu": "菜单", "js.notch": "PoDee：屏幕顶部的小岛", "js.theme": "浅色或深色主题"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=e153ac51"></script>
+<script src="../site.js?v=f0aa30ad"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>

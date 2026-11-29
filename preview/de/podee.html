@@ -10,7 +10,7 @@
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=9797a7ef" />
+<link rel="stylesheet" href="../style.css?v=5de3cae6" />
 </head>
 <body>
 <main class="wrap">
@@ -184,18 +184,6 @@
     <h2>Themes</h2>
     <p class="sub">Fünf Themes, viele mit mehr als einem Look. Insel, Taskleiste und Widgets wechseln zusammen</p>
     <div class="th">
-      <div class="th-tabs" role="tablist">
-        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
-        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
-        <button type="button" role="tab" data-th="dots" aria-selected="false">Punkte</button>
-        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
-        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
-      </div>
-      <div class="th-vars">
-        <div data-for="pody"><button type="button" data-d="pody-light" aria-pressed="true">Hell</button><button type="button" data-d="pody-dark" aria-pressed="false">Dunkel</button></div>
-        <div data-for="analog" hidden><button type="button" data-d="analog-light" aria-pressed="true">Hell</button><button type="button" data-d="analog-dark" aria-pressed="false">Dunkel</button></div>
-        <div data-for="retro" hidden><button type="button" data-d="retro-blue" aria-pressed="true">Blau</button><button type="button" data-d="retro-olive" aria-pressed="false">Oliv</button><button type="button" data-d="retro-silver" aria-pressed="false">Silber</button></div>
-      </div>
       <figure class="th-screen">
         <img class="on" data-d="pody-light" src="../../media/themes/pody-light-en.webp" width="1600" height="900" alt="Ein Desktop mit PoDee im Theme PoDy" />
         <img data-d="pody-dark" src="../../media/themes/pody-dark-en.webp" width="1600" height="900" alt="Ein Desktop mit PoDee im Theme PoDy" loading="lazy" />
@@ -206,7 +194,30 @@
         <img data-d="retro-blue" src="../../media/themes/retro-blue-en.webp" width="1600" height="900" alt="Ein Desktop mit PoDee im Theme RetroOS" loading="lazy" />
         <img data-d="retro-olive" src="../../media/themes/retro-olive-en.webp" width="1600" height="900" alt="Ein Desktop mit PoDee im Theme RetroOS" loading="lazy" />
         <img data-d="retro-silver" src="../../media/themes/retro-silver-en.webp" width="1600" height="900" alt="Ein Desktop mit PoDee im Theme RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' three colours -->
+        <div class="th-look" data-for="pody">
+          <button type="button" data-d="pody-light" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="analog" hidden>
+          <button type="button" data-d="analog-light" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="analog-dark" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="retro" hidden>
+          <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="Blau" title="Blau"><i></i></button>
+          <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="Oliv" title="Oliv"><i></i></button>
+          <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="Silber" title="Silber"><i></i></button>
+        </div>
       </figure>
+      <!-- the themes, one row like a taskbar under the screen -->
+      <div class="pick th-pick" role="tablist" aria-label="Themes">
+        <span class="pick-thumb" aria-hidden="true"></span>
+        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
+        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">Punkte</button>
+        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
+        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
+      </div>
       <p class="th-cap" data-for="pody">Das eigene Theme von PoDee: Wölkchen PoDy in Hell, Kater Barsik in Dunkel</p>
       <p class="th-cap" data-for="pixel" hidden>Eine Insel aus Obsidian, Pixel-Widgets und -Taskleiste</p>
       <p class="th-cap" data-for="dots" hidden>Alles aus Punkten, wie eine Anzeigetafel</p>
@@ -461,45 +472,102 @@
 
   <section id="walls">
     <h2>Kostenlose Hintergrundbilder</h2>
-    <p class="sub">Für PoDee mit Code gezeichnet: Der obere Bildschirmrand bleibt frei für die Insel. Jedes Bild hat 3840×2160.</p>
-    <div class="walls">
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/mint-small.jpg)" aria-hidden="true"><div class="sh notch light"><b data-clock>14:32</b></div><i class="ch char cloud" data-c="cloud" data-t="light"></i></div>
-        <figcaption><span><b>Minze</b>Klassisch · Glas · PoDy</span><a class="btn ghost" href="../../media/wallpapers/mint.jpg" download="PoDee-mint.jpg">Herunterladen</a></figcaption>
+    <p class="sub">Hintergründe aus den Themes von PoDee und eigens für die Seite gezeichnete. Alle in voller Größe, viele hell und dunkel</p>
+    <div class="pick wall-pick" role="tablist" aria-label="Kostenlose Hintergrundbilder">
+      <span class="pick-thumb" aria-hidden="true"></span>
+      <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
+      <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">Punkte</button>
+      <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
+      <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
+    </div>
+    <div class="wgrid">
+      <figure class="wc" data-g="pody" hidden data-l="../../media/wallpapers/podee/pody-clouds-light.jpg" data-dk="../../media/wallpapers/podee/pody-clouds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/pody-clouds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/pody-clouds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Wolken</b><a class="wc-get" href="../../media/wallpapers/podee/pody-clouds-light.jpg" download="PoDee-pody-clouds.jpg" aria-label="Herunterladen Wolken" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/night-small.jpg)" aria-hidden="true"><div class="sh notch"><b data-clock>14:32</b></div><i class="ch char cat" data-c="cat" data-t="dark"></i></div>
-        <figcaption><span><b>Nacht</b>Klassisch · Barsik</span><a class="btn ghost" href="../../media/wallpapers/night.jpg" download="PoDee-night.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-hills-light.jpg" data-dk="../../media/wallpapers/podee/analog-hills-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-hills-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-hills-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Hügel</b><a class="wc-get" href="../../media/wallpapers/podee/analog-hills-light.jpg" download="PoDee-analog-hills.jpg" aria-label="Herunterladen Hügel" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/sand-small.jpg)" aria-hidden="true"><div class="sh capsule wide"><b data-clock>14:32</b><i class="char cat in" data-c="cat" data-t="inside"></i></div></div>
-        <figcaption><span><b>Sand</b>Kapsel · Barsik in der Insel</span><a class="btn ghost" href="../../media/wallpapers/sand.jpg" download="PoDee-sand.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-folds-light.jpg" data-dk="../../media/wallpapers/podee/analog-folds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-folds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-folds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Falten</b><a class="wc-get" href="../../media/wallpapers/podee/analog-folds-light.jpg" download="PoDee-analog-folds.jpg" aria-label="Herunterladen Falten" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/peach-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dot" data-c="dot" data-t="dark"></i></div>
-        <figcaption><span><b>Pfirsich</b>Kapsel · Punkt</span><a class="btn ghost" href="../../media/wallpapers/peach.jpg" download="PoDee-peach.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-layers-light.jpg" data-dk="../../media/wallpapers/podee/analog-layers-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-layers-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-layers-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Schichten</b><a class="wc-get" href="../../media/wallpapers/podee/analog-layers-light.jpg" download="PoDee-analog-layers.jpg" aria-label="Herunterladen Schichten" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/sky-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dotb" data-c="dotb" data-t="dark"></i></div>
-        <figcaption><span><b>Himmel</b>Kapsel · Punkt mit Markierung</span><a class="btn ghost" href="../../media/wallpapers/sky.jpg" download="PoDee-sky.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-wave-light.jpg" data-dk="../../media/wallpapers/podee/analog-wave-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-wave-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-wave-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Welle</b><a class="wc-get" href="../../media/wallpapers/podee/analog-wave-light.jpg" download="PoDee-analog-wave.jpg" aria-label="Herunterladen Welle" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/lavender-small.jpg)" aria-hidden="true"><div class="sh cloud light"><b data-clock>14:32</b></div><i class="ch char blob" data-c="blob" data-t="light"></i></div>
-        <figcaption><span><b>Lavendel</b>Wolke · Klecks</span><a class="btn ghost" href="../../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-dunes-light.jpg" data-dk="../../media/wallpapers/podee/analog-dunes-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-dunes-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-dunes-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Dünen</b><a class="wc-get" href="../../media/wallpapers/podee/analog-dunes-light.jpg" download="PoDee-analog-dunes.jpg" aria-label="Herunterladen Dünen" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/end-small.jpg)" aria-hidden="true"><div class="sh notch pixel obsidian"><b data-clock>14:32</b></div><i class="ch char shade" data-c="shade" data-t="dark"></i></div>
-        <figcaption><span><b>End</b>Pixel, Obsidian · Enderman</span><a class="btn ghost" href="../../media/wallpapers/end.jpg" download="PoDee-end.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-fan-light.jpg" data-dk="../../media/wallpapers/podee/analog-fan-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-fan-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-fan-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Fächer</b><a class="wc-get" href="../../media/wallpapers/podee/analog-fan-light.jpg" download="PoDee-analog-fan.jpg" aria-label="Herunterladen Fächer" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/snow-small.jpg)" aria-hidden="true"><div class="sh notch pixel snow"><b data-clock>14:32</b></div><i class="ch char ghast" data-c="ghast" data-t="light"></i></div>
-        <figcaption><span><b>Schnee</b>Pixel, Schnee · Ghast</span><a class="btn ghost" href="../../media/wallpapers/snow.jpg" download="PoDee-snow.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../../media/wallpapers/podee/dots-planet-light.jpg" data-dk="../../media/wallpapers/podee/dots-planet-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/dots-planet-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/dots-planet-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Planet</b><a class="wc-get" href="../../media/wallpapers/podee/dots-planet-light.jpg" download="PoDee-dots-planet.jpg" aria-label="Herunterladen Planet" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/moss-small.jpg)" aria-hidden="true"><div class="sh notch pixel"><b data-clock>14:32</b></div><i class="ch char square" data-c="square" data-t="dark"></i></div>
-        <figcaption><span><b>Moos</b>Pixel, Stein · Quadrat</span><a class="btn ghost" href="../../media/wallpapers/moss.jpg" download="PoDee-moss.jpg">Herunterladen</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../../media/wallpapers/podee/dots-eclipse-light.jpg" data-dk="../../media/wallpapers/podee/dots-eclipse-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/dots-eclipse-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/dots-eclipse-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="Hell" title="Hell"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="Dunkel" title="Dunkel"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>Finsternis</b><a class="wc-get" href="../../media/wallpapers/podee/dots-eclipse-light.jpg" download="PoDee-dots-eclipse.jpg" aria-label="Herunterladen Finsternis" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-aurora-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Polarlicht</b><a class="wc-get" href="../../media/wallpapers/podee/mc-aurora.jpg" download="PoDee-mc-aurora.jpg" aria-label="Herunterladen Polarlicht" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-house-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Häuschen</b><a class="wc-get" href="../../media/wallpapers/podee/mc-house.jpg" download="PoDee-mc-house.jpg" aria-label="Herunterladen Häuschen" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-lighthouse-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Leuchtturm</b><a class="wc-get" href="../../media/wallpapers/podee/mc-lighthouse.jpg" download="PoDee-mc-lighthouse.jpg" aria-label="Herunterladen Leuchtturm" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/mint-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Minze</b><a class="wc-get" href="../../media/wallpapers/mint.jpg" download="PoDee-mint.jpg" aria-label="Herunterladen Minze" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/sky-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Himmel</b><a class="wc-get" href="../../media/wallpapers/sky.jpg" download="PoDee-sky.jpg" aria-label="Herunterladen Himmel" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/peach-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Pfirsich</b><a class="wc-get" href="../../media/wallpapers/peach.jpg" download="PoDee-peach.jpg" aria-label="Herunterladen Pfirsich" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/lavender-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Lavendel</b><a class="wc-get" href="../../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg" aria-label="Herunterladen Lavendel" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/night-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Nacht</b><a class="wc-get" href="../../media/wallpapers/night.jpg" download="PoDee-night.jpg" aria-label="Herunterladen Nacht" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/sand-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Sand</b><a class="wc-get" href="../../media/wallpapers/sand.jpg" download="PoDee-sand.jpg" aria-label="Herunterladen Sand" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/end-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>End</b><a class="wc-get" href="../../media/wallpapers/end.jpg" download="PoDee-end.jpg" aria-label="Herunterladen End" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/snow-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Schnee</b><a class="wc-get" href="../../media/wallpapers/snow.jpg" download="PoDee-snow.jpg" aria-label="Herunterladen Schnee" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/moss-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>Moos</b><a class="wc-get" href="../../media/wallpapers/moss.jpg" download="PoDee-moss.jpg" aria-label="Herunterladen Moos" title="Herunterladen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
     </div>
+    <p class="wcredit">Wolkenfoto: Lance Vanlewen, CC BY-SA 4.0</p>
   </section>
 
 
@@ -521,7 +589,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "Eine Nachricht für PoDy", "js.about_podoo": "Über PoDoo", "js.all_podee_versions": "Alle PoDee-Versionen", "js.back_to_top": "Nach oben", "js.click": "Klick", "js.close": "Schließen", "js.copied": "Kopiert", "js.copy_address": "Adresse kopieren", "js.couldn_t_copy_select": "Kopieren ging nicht, markiere die Adresse", "js.download_podee_and_i": "Lade PoDee herunter, dann ziehe ich oben auf deinen Bildschirm", "js.downloads.few": "Downloads", "js.downloads.many": "Downloads", "js.downloads.one": "Download", "js.downloads.other": "Downloads", "js.good_even_better_when": "Gut. Noch besser, wenn man mich streichelt", "js.hi_glad_you_came": "Hallo! Schön, dass du da bist", "js.hi_i_m_pody": "Hallo, ich bin PoDy. Du darfst mich streicheln", "js.i_like_you_too": "Ich mag dich auch", "js.i_live_at_the": "Ich wohne oben auf deinem Bildschirm und zeige Musik und Uhrzeit. Du kannst auch mit mir reden", "js.i_m_dizzy": "Mir ist schwindelig…", "js.i_only_know_a": "Ich kenne erst ein paar Wörter. Frag mich, was ich kann", "js.if_podee_helps_you": "Wenn PoDee dir hilft, kannst du das Projekt unterstützen", "js.improve_together": "Gemeinsam verbessern", "js.language": "Sprache der Website", "js.learn_more": "Mehr erfahren", "js.made_with_pody_the": "Gemacht mit der Wolke PoDy", "js.message": "Nachricht", "js.mute_pody": "PoDy stummschalten", "js.net_bnb": "BNB Smart Chain (BEP-20): BNB oder USDT in diesem Netz.", "js.net_btc": "Bitcoin-Netz.", "js.net_doge": "Dogecoin-Netz.", "js.net_eth": "Ethereum-Netz (ERC-20): ETH oder USDT in diesem Netz.", "js.net_ton": "TON-Netz: Toncoin oder USDT. In den Kommentar kannst du einen Wunsch schreiben.", "js.net_usdt": "Nur das TRC-20-Netz (Tron). Andere Netze gehen nicht.", "js.next_track": "Nächster Titel", "js.paused": "Pausiert", "js.playing": "Läuft", "js.podoo_is_out": "PoDoo ist da: ein Handy oder Tablet wird zur Fernbedienung für deinen PC", "js.pody_the_cloud_pet": "Die Wolke PoDy: streicheln und mit ihr reden", "js.previous_track": "Vorheriger Titel", "js.privacy": "Datenschutz", "js.soon": "Bald", "js.sound_off": "Ton aus", "js.sound_on": "Ton an", "js.support": "Unterstützen", "js.thank_you_here_s": "Danke! Hier ist die Unterstützungsseite", "js.thanks_for_stopping_by": "Danke für den Besuch. Jeder Betrag hilft", "js.that_tickles": "Das kitzelt!", "js.the_address_is_coming": "Die Adresse kommt bald", "js.the_download_podee_button": "Der Knopf „PoDee herunterladen“ ist auf der Startseite und auf der PoDee-Seite", "js.the_form_will_work": "Das Formular funktioniert bald", "js.track_1": "Nachtfahrt", "js.track_2": "Lichter der Stadt", "js.track_3": "Morgendämmerung", "js.typed_text": "Getippt: {text}", "js.unmute_pody": "PoDy wieder laut", "js.version_line": "Version {v} für {bits}-Bit-Windows · <a href=\"{link}\">brauchst du {other} Bit?<\/a>", "js.volume_n": "Lautstärke {n} %", "js.write_to_pody": "Schreib PoDy…", "js.guides": "Anleitungen", "js.fixes": "Korrekturen", "js.report": "Problem melden", "js.download": "Herunterladen", "js.menu": "Menü", "js.notch": "PoDee: eine Insel oben am Bildschirm", "js.theme": "Helles oder dunkles Design"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=e153ac51"></script>
+<script src="../site.js?v=f0aa30ad"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>

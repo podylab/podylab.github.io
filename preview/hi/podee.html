@@ -10,7 +10,7 @@
 <link rel="icon" href="../../media/podee-icon.svg?v=41ecf9f3" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;700;800;900&family=Press+Start+2P&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../style.css?v=9797a7ef" />
+<link rel="stylesheet" href="../style.css?v=5de3cae6" />
 </head>
 <body>
 <main class="wrap">
@@ -184,18 +184,6 @@
     <h2>थीम</h2>
     <p class="sub">पाँच थीम, कई में एक से ज़्यादा रूप। आइलैंड, टास्कबार और विजेट साथ-साथ बदलते हैं</p>
     <div class="th">
-      <div class="th-tabs" role="tablist">
-        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
-        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
-        <button type="button" role="tab" data-th="dots" aria-selected="false">डॉट्स</button>
-        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
-        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
-      </div>
-      <div class="th-vars">
-        <div data-for="pody"><button type="button" data-d="pody-light" aria-pressed="true">लाइट</button><button type="button" data-d="pody-dark" aria-pressed="false">डार्क</button></div>
-        <div data-for="analog" hidden><button type="button" data-d="analog-light" aria-pressed="true">लाइट</button><button type="button" data-d="analog-dark" aria-pressed="false">डार्क</button></div>
-        <div data-for="retro" hidden><button type="button" data-d="retro-blue" aria-pressed="true">नीली</button><button type="button" data-d="retro-olive" aria-pressed="false">ऑलिव</button><button type="button" data-d="retro-silver" aria-pressed="false">सिल्वर</button></div>
-      </div>
       <figure class="th-screen">
         <img class="on" data-d="pody-light" src="../../media/themes/pody-light-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप PoDy" />
         <img data-d="pody-dark" src="../../media/themes/pody-dark-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप PoDy" loading="lazy" />
@@ -206,7 +194,30 @@
         <img data-d="retro-blue" src="../../media/themes/retro-blue-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप RetroOS" loading="lazy" />
         <img data-d="retro-olive" src="../../media/themes/retro-olive-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप RetroOS" loading="lazy" />
         <img data-d="retro-silver" src="../../media/themes/retro-silver-en.webp" width="1600" height="900" alt="थीम में PoDee वाला डेस्कटॉप RetroOS" loading="lazy" />
+        <!-- the theme's looks, on the screen itself: light and dark, or RetroOS' three colours -->
+        <div class="th-look" data-for="pody">
+          <button type="button" data-d="pody-light" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="pody-dark" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="analog" hidden>
+          <button type="button" data-d="analog-light" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button>
+          <button type="button" data-d="analog-dark" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button>
+        </div>
+        <div class="th-look" data-for="retro" hidden>
+          <button type="button" class="sw" style="--sw:#2a62d9" data-d="retro-blue" aria-pressed="true" aria-label="नीली" title="नीली"><i></i></button>
+          <button type="button" class="sw" style="--sw:#8a9a5b" data-d="retro-olive" aria-pressed="false" aria-label="ऑलिव" title="ऑलिव"><i></i></button>
+          <button type="button" class="sw" style="--sw:#b9bccb" data-d="retro-silver" aria-pressed="false" aria-label="सिल्वर" title="सिल्वर"><i></i></button>
+        </div>
       </figure>
+      <!-- the themes, one row like a taskbar under the screen -->
+      <div class="pick th-pick" role="tablist" aria-label="थीम">
+        <span class="pick-thumb" aria-hidden="true"></span>
+        <button type="button" role="tab" data-th="pody" aria-selected="true">PoDy</button>
+        <button type="button" role="tab" data-th="pixel" aria-selected="false">Minecraft</button>
+        <button type="button" role="tab" data-th="dots" aria-selected="false">डॉट्स</button>
+        <button type="button" role="tab" data-th="analog" aria-selected="false">AnalogOS</button>
+        <button type="button" role="tab" data-th="retro" aria-selected="false">RetroOS</button>
+      </div>
       <p class="th-cap" data-for="pody">PoDee की अपनी थीम: लाइट में बादल PoDy, डार्क में बिल्ली Barsik</p>
       <p class="th-cap" data-for="pixel" hidden>ऑब्सिडियन आइलैंड, पिक्सल विजेट और टास्कबार</p>
       <p class="th-cap" data-for="dots" hidden>सब कुछ बिंदुओं से, स्कोरबोर्ड जैसा</p>
@@ -461,45 +472,102 @@
 
   <section id="walls">
     <h2>मुफ़्त वॉलपेपर</h2>
-    <p class="sub">PoDee के लिए कोड से बनाए गए: स्क्रीन का ऊपरी हिस्सा द्वीप के लिए खाली रहता है। हर तस्वीर 3840×2160 की है।</p>
-    <div class="walls">
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/mint-small.jpg)" aria-hidden="true"><div class="sh notch light"><b data-clock>14:32</b></div><i class="ch char cloud" data-c="cloud" data-t="light"></i></div>
-        <figcaption><span><b>पुदीना</b>क्लासिक · काँच · PoDy</span><a class="btn ghost" href="../../media/wallpapers/mint.jpg" download="PoDee-mint.jpg">डाउनलोड करें</a></figcaption>
+    <p class="sub">PoDee की थीम के वॉलपेपर और साइट के लिए बनाए गए। सभी पूरे आकार में, कई लाइट और डार्क में</p>
+    <div class="pick wall-pick" role="tablist" aria-label="मुफ़्त वॉलपेपर">
+      <span class="pick-thumb" aria-hidden="true"></span>
+      <button type="button" role="tab" data-g="pody" aria-selected="false">PoDy</button>
+      <button type="button" role="tab" data-g="pixel" aria-selected="false">Minecraft</button>
+      <button type="button" role="tab" data-g="dots" aria-selected="false">डॉट्स</button>
+      <button type="button" role="tab" data-g="analog" aria-selected="true">AnalogOS</button>
+      <button type="button" role="tab" data-g="lab" aria-selected="false">Pody Lab</button>
+    </div>
+    <div class="wgrid">
+      <figure class="wc" data-g="pody" hidden data-l="../../media/wallpapers/podee/pody-clouds-light.jpg" data-dk="../../media/wallpapers/podee/pody-clouds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/pody-clouds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/pody-clouds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>बादल</b><a class="wc-get" href="../../media/wallpapers/podee/pody-clouds-light.jpg" download="PoDee-pody-clouds.jpg" aria-label="डाउनलोड करें बादल" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/night-small.jpg)" aria-hidden="true"><div class="sh notch"><b data-clock>14:32</b></div><i class="ch char cat" data-c="cat" data-t="dark"></i></div>
-        <figcaption><span><b>रात</b>क्लासिक · बार्सिक</span><a class="btn ghost" href="../../media/wallpapers/night.jpg" download="PoDee-night.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-hills-light.jpg" data-dk="../../media/wallpapers/podee/analog-hills-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-hills-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-hills-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>पहाड़ियाँ</b><a class="wc-get" href="../../media/wallpapers/podee/analog-hills-light.jpg" download="PoDee-analog-hills.jpg" aria-label="डाउनलोड करें पहाड़ियाँ" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/sand-small.jpg)" aria-hidden="true"><div class="sh capsule wide"><b data-clock>14:32</b><i class="char cat in" data-c="cat" data-t="inside"></i></div></div>
-        <figcaption><span><b>रेत</b>कैप्सूल · बार्सिक द्वीप के अंदर</span><a class="btn ghost" href="../../media/wallpapers/sand.jpg" download="PoDee-sand.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-folds-light.jpg" data-dk="../../media/wallpapers/podee/analog-folds-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-folds-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-folds-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>सिलवटें</b><a class="wc-get" href="../../media/wallpapers/podee/analog-folds-light.jpg" download="PoDee-analog-folds.jpg" aria-label="डाउनलोड करें सिलवटें" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/peach-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dot" data-c="dot" data-t="dark"></i></div>
-        <figcaption><span><b>आड़ू</b>कैप्सूल · बिंदु</span><a class="btn ghost" href="../../media/wallpapers/peach.jpg" download="PoDee-peach.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-layers-light.jpg" data-dk="../../media/wallpapers/podee/analog-layers-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-layers-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-layers-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>परतें</b><a class="wc-get" href="../../media/wallpapers/podee/analog-layers-light.jpg" download="PoDee-analog-layers.jpg" aria-label="डाउनलोड करें परतें" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/sky-small.jpg)" aria-hidden="true"><div class="sh capsule"><b data-clock>14:32</b></div><i class="ch char dotb" data-c="dotb" data-t="dark"></i></div>
-        <figcaption><span><b>आसमान</b>कैप्सूल · हाइलाइट वाला बिंदु</span><a class="btn ghost" href="../../media/wallpapers/sky.jpg" download="PoDee-sky.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-wave-light.jpg" data-dk="../../media/wallpapers/podee/analog-wave-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-wave-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-wave-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>लहर</b><a class="wc-get" href="../../media/wallpapers/podee/analog-wave-light.jpg" download="PoDee-analog-wave.jpg" aria-label="डाउनलोड करें लहर" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/lavender-small.jpg)" aria-hidden="true"><div class="sh cloud light"><b data-clock>14:32</b></div><i class="ch char blob" data-c="blob" data-t="light"></i></div>
-        <figcaption><span><b>लैवेंडर</b>बादल · धब्बा</span><a class="btn ghost" href="../../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-dunes-light.jpg" data-dk="../../media/wallpapers/podee/analog-dunes-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-dunes-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-dunes-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>टीले</b><a class="wc-get" href="../../media/wallpapers/podee/analog-dunes-light.jpg" download="PoDee-analog-dunes.jpg" aria-label="डाउनलोड करें टीले" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/end-small.jpg)" aria-hidden="true"><div class="sh notch pixel obsidian"><b data-clock>14:32</b></div><i class="ch char shade" data-c="shade" data-t="dark"></i></div>
-        <figcaption><span><b>एंड</b>पिक्सेल, ऑब्सीडियन · एंडरमैन</span><a class="btn ghost" href="../../media/wallpapers/end.jpg" download="PoDee-end.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="analog" data-l="../../media/wallpapers/podee/analog-fan-light.jpg" data-dk="../../media/wallpapers/podee/analog-fan-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/analog-fan-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/analog-fan-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>पंखा</b><a class="wc-get" href="../../media/wallpapers/podee/analog-fan-light.jpg" download="PoDee-analog-fan.jpg" aria-label="डाउनलोड करें पंखा" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/snow-small.jpg)" aria-hidden="true"><div class="sh notch pixel snow"><b data-clock>14:32</b></div><i class="ch char ghast" data-c="ghast" data-t="light"></i></div>
-        <figcaption><span><b>बर्फ़</b>पिक्सेल, बर्फ़ · घास्ट</span><a class="btn ghost" href="../../media/wallpapers/snow.jpg" download="PoDee-snow.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../../media/wallpapers/podee/dots-planet-light.jpg" data-dk="../../media/wallpapers/podee/dots-planet-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/dots-planet-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/dots-planet-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>ग्रह</b><a class="wc-get" href="../../media/wallpapers/podee/dots-planet-light.jpg" download="PoDee-dots-planet.jpg" aria-label="डाउनलोड करें ग्रह" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
-      <figure class="wp">
-        <div class="wp-pic" style="background-image:url(../../media/wallpapers/moss-small.jpg)" aria-hidden="true"><div class="sh notch pixel"><b data-clock>14:32</b></div><i class="ch char square" data-c="square" data-t="dark"></i></div>
-        <figcaption><span><b>काई</b>पिक्सेल, पत्थर · चौकोर</span><a class="btn ghost" href="../../media/wallpapers/moss.jpg" download="PoDee-moss.jpg">डाउनलोड करें</a></figcaption>
+      <figure class="wc" data-g="dots" hidden data-l="../../media/wallpapers/podee/dots-eclipse-light.jpg" data-dk="../../media/wallpapers/podee/dots-eclipse-dark.jpg">
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/dots-eclipse-light-small.webp" alt="" loading="lazy" width="720" height="405" /><img src="../../media/wallpapers/podee/dots-eclipse-dark-small.webp" alt="" loading="lazy" width="720" height="405" /><div class="wc-tone"><button type="button" aria-pressed="true" aria-label="लाइट" title="लाइट"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.5 5.5l1.7 1.7M16.8 16.8l1.7 1.7M5.5 18.5l1.7-1.7M16.8 7.2l1.7-1.7"/></svg></button><button type="button" aria-pressed="false" aria-label="डार्क" title="डार्क"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M19.5 14.6A7.8 7.8 0 0 1 9.4 4.5a7.8 7.8 0 1 0 10.1 10.1z"/></svg></button></div></div>
+        <figcaption><b>ग्रहण</b><a class="wc-get" href="../../media/wallpapers/podee/dots-eclipse-light.jpg" download="PoDee-dots-eclipse.jpg" aria-label="डाउनलोड करें ग्रहण" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-aurora-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>ध्रुवीय ज्योति</b><a class="wc-get" href="../../media/wallpapers/podee/mc-aurora.jpg" download="PoDee-mc-aurora.jpg" aria-label="डाउनलोड करें ध्रुवीय ज्योति" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-house-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>घर</b><a class="wc-get" href="../../media/wallpapers/podee/mc-house.jpg" download="PoDee-mc-house.jpg" aria-label="डाउनलोड करें घर" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="pixel" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/podee/mc-lighthouse-small.webp" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>लाइटहाउस</b><a class="wc-get" href="../../media/wallpapers/podee/mc-lighthouse.jpg" download="PoDee-mc-lighthouse.jpg" aria-label="डाउनलोड करें लाइटहाउस" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/mint-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>पुदीना</b><a class="wc-get" href="../../media/wallpapers/mint.jpg" download="PoDee-mint.jpg" aria-label="डाउनलोड करें पुदीना" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/sky-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>आसमान</b><a class="wc-get" href="../../media/wallpapers/sky.jpg" download="PoDee-sky.jpg" aria-label="डाउनलोड करें आसमान" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/peach-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>आड़ू</b><a class="wc-get" href="../../media/wallpapers/peach.jpg" download="PoDee-peach.jpg" aria-label="डाउनलोड करें आड़ू" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/lavender-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>लैवेंडर</b><a class="wc-get" href="../../media/wallpapers/lavender.jpg" download="PoDee-lavender.jpg" aria-label="डाउनलोड करें लैवेंडर" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/night-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>रात</b><a class="wc-get" href="../../media/wallpapers/night.jpg" download="PoDee-night.jpg" aria-label="डाउनलोड करें रात" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/sand-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>रेत</b><a class="wc-get" href="../../media/wallpapers/sand.jpg" download="PoDee-sand.jpg" aria-label="डाउनलोड करें रेत" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/end-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>एंड</b><a class="wc-get" href="../../media/wallpapers/end.jpg" download="PoDee-end.jpg" aria-label="डाउनलोड करें एंड" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/snow-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>बर्फ़</b><a class="wc-get" href="../../media/wallpapers/snow.jpg" download="PoDee-snow.jpg" aria-label="डाउनलोड करें बर्फ़" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
+      </figure>
+      <figure class="wc" data-g="lab" hidden>
+        <div class="wc-pic"><img class="on" src="../../media/wallpapers/moss-small.jpg" alt="" loading="lazy" width="720" height="405" /></div>
+        <figcaption><b>काई</b><a class="wc-get" href="../../media/wallpapers/moss.jpg" download="PoDee-moss.jpg" aria-label="डाउनलोड करें काई" title="डाउनलोड करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg></a></figcaption>
       </figure>
     </div>
+    <p class="wcredit">बादलों की फ़ोटो: Lance Vanlewen, CC BY-SA 4.0</p>
   </section>
 
 
@@ -521,7 +589,7 @@
 
 </main>
 <script>window.PODY = {"words": {"js.a_message_for_pody": "PoDy के लिए संदेश", "js.about_podoo": "PoDoo के बारे में", "js.all_podee_versions": "PoDee के सभी संस्करण", "js.back_to_top": "ऊपर जाएँ", "js.click": "क्लिक", "js.close": "बंद करें", "js.copied": "कॉपी हो गया", "js.copy_address": "पता कॉपी करें", "js.couldn_t_copy_select": "कॉपी नहीं हुआ, पता चुनें", "js.download_podee_and_i": "PoDee डाउनलोड करें और मैं आपकी स्क्रीन के ऊपर आ जाऊँगा", "js.downloads.few": "डाउनलोड", "js.downloads.many": "डाउनलोड", "js.downloads.one": "डाउनलोड", "js.downloads.other": "डाउनलोड", "js.good_even_better_when": "अच्छा हूँ। सहलाओ तो और भी अच्छा", "js.hi_glad_you_came": "नमस्ते! अच्छा लगा कि आप आए", "js.hi_i_m_pody": "नमस्ते, मैं PoDy हूँ। मुझे सहला सकते हैं", "js.i_like_you_too": "आप भी मुझे अच्छे लगते हैं", "js.i_live_at_the": "मैं आपकी स्क्रीन के ऊपर रहता हूँ और संगीत व समय दिखाता हूँ। मुझसे बात भी कर सकते हैं", "js.i_m_dizzy": "चक्कर आ रहा है…", "js.i_only_know_a": "मुझे अभी कम शब्द आते हैं। पूछिए मैं क्या कर सकता हूँ", "js.if_podee_helps_you": "अगर PoDee काम आता है, तो प्रोजेक्ट का साथ दे सकते हैं", "js.improve_together": "साथ मिलकर बेहतर बनाएँ", "js.language": "साइट की भाषा", "js.learn_more": "और जानें", "js.made_with_pody_the": "बादल PoDy के साथ बनाया गया", "js.message": "संदेश", "js.mute_pody": "PoDy को म्यूट करें", "js.net_bnb": "BNB Smart Chain (BEP-20): इस नेटवर्क पर BNB या USDT।", "js.net_btc": "Bitcoin नेटवर्क।", "js.net_doge": "Dogecoin नेटवर्क।", "js.net_eth": "Ethereum नेटवर्क (ERC-20): इस नेटवर्क पर ETH या USDT।", "js.net_ton": "TON नेटवर्क: Toncoin या USDT। टिप्पणी में अपनी इच्छा लिख सकते हैं।", "js.net_usdt": "सिर्फ़ TRC-20 (Tron) नेटवर्क। दूसरे नेटवर्क नहीं चलेंगे।", "js.next_track": "अगला गाना", "js.paused": "रुका हुआ", "js.playing": "चल रहा है", "js.podoo_is_out": "PoDoo आ गया: फ़ोन या टैबलेट आपके PC का रिमोट बन जाता है", "js.pody_the_cloud_pet": "बादल PoDy: सहलाइए और बात कीजिए", "js.previous_track": "पिछला गाना", "js.privacy": "गोपनीयता", "js.soon": "जल्द", "js.sound_off": "आवाज़ बंद", "js.sound_on": "आवाज़ चालू", "js.support": "सहयोग करें", "js.thank_you_here_s": "धन्यवाद! यह रहा सहयोग पेज", "js.thanks_for_stopping_by": "आने के लिए धन्यवाद। हर रकम मदद करती है", "js.that_tickles": "गुदगुदी हो रही है!", "js.the_address_is_coming": "पता जल्द आएगा", "js.the_download_podee_button": "«PoDee डाउनलोड करें» बटन होम पेज और PoDee पेज पर है", "js.the_form_will_work": "फ़ॉर्म जल्द ही काम करेगा", "js.track_1": "रात का सफ़र", "js.track_2": "शहर की रोशनी", "js.track_3": "भोर", "js.typed_text": "टाइप किया: {text}", "js.unmute_pody": "PoDy की आवाज़ चालू करें", "js.version_line": "{bits}-बिट Windows के लिए संस्करण {v} · <a href=\"{link}\">{other}-बिट चाहिए?<\/a>", "js.volume_n": "आवाज़ {n}%", "js.write_to_pody": "PoDy को लिखें…", "js.guides": "गाइड", "js.fixes": "सुधार", "js.report": "समस्या बताएँ", "js.download": "डाउनलोड करें", "js.menu": "मेनू", "js.notch": "PoDee: स्क्रीन के ऊपर एक द्वीप", "js.theme": "हल्की या गहरी थीम"}, "langs": [["ru", "", "Русский"], ["en", "en/", "English"], ["es", "es/", "Español"], ["pt-BR", "pt-br/", "Português (Brasil)"], ["de", "de/", "Deutsch"], ["fr", "fr/", "Français"], ["it", "it/", "Italiano"], ["tr", "tr/", "Türkçe"], ["pl", "pl/", "Polski"], ["uk", "uk/", "Українська"], ["kk", "kk/", "Қазақша"], ["id", "id/", "Bahasa Indonesia"], ["vi", "vi/", "Tiếng Việt"], ["ja", "ja/", "日本語"], ["ko", "ko/", "한국어"], ["zh-CN", "zh/", "简体中文"], ["hi", "hi/", "हिन्दी"]], "home": "../"};</script>
-<script src="../site.js?v=e153ac51"></script>
+<script src="../site.js?v=f0aa30ad"></script>
 <script src="../pody.js?v=cbd2cd54"></script>
 </body>
 </html>

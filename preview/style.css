@@ -852,16 +852,90 @@ nav.hdr-isl { height: 42px; padding: 0 6px; border-radius: 999px; }
   .app > h3 { grid-row: 4; } .app > h3 + p { grid-row: 5; } .app > .more { grid-row: 6; align-self: end; }
 }
 
-/* «Темы»: a real desktop per theme and look, from PoDee itself; the picked one fades in (opacity only) */
-.th-tabs, .th-vars > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
-.th-vars { margin-top: 10px; min-height: 36px; }
-.th-tabs button, .th-vars button { padding: 9px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--text); font: inherit; font-weight: 600; cursor: pointer; transition: background-color .15s, color .15s; }
-.th-vars button { padding: 6px 14px; font-size: .92em; font-weight: 500; }
-.th-tabs button[aria-selected="true"], .th-vars button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
-.th-tabs button:focus-visible, .th-vars button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.th-screen { position: relative; margin: 22px auto 0; max-width: 1040px; aspect-ratio: 16 / 9; border: 10px solid #20282a; border-radius: 18px; overflow: hidden; background: #20282a; box-shadow: 0 0 0 1px rgb(255 255 255 / .08), var(--shadow); }
-.th-screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .35s ease; }
-.th-screen img.on { opacity: 1; }
-.th-cap { text-align: center; color: var(--muted); margin: 16px auto 0; max-width: 36em; }
-@media (max-width: 540px) { .th-screen { border-width: 5px; border-radius: 10px; } .th-tabs button { padding: 8px 13px; } }
-@media (prefers-reduced-motion: reduce) { .th-screen img { transition: none; } }
+/* «Темы» and the wallpapers: the picture is the thing, the controls are small and sit on it or right under it.
+   Motion only answers a click (transform and opacity only): the picked button's light slides over to it, a desktop
+   fades in settling from a touch closer, a wallpaper card rises in; once, the screen comes up as it scrolls in. */
+:is(#themes, #walls) > :is(h2, .sub) { text-align: center; margin-left: auto; margin-right: auto; }
+:is(#themes, #walls) > .sub { max-width: 34em; }
+
+/* the picker: one row, never two; a light behind the picked one that slides (translate + scaleX of a 100 px pill) */
+.pick { position: relative; display: flex; gap: 2px; margin: 0 auto; padding: 4px; width: max-content; max-width: 100%; overflow-x: auto; scrollbar-width: none; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+.pick::-webkit-scrollbar { display: none; }
+.pick button { position: relative; z-index: 1; flex: none; padding: 9px 18px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font: inherit; font-weight: 700; white-space: nowrap; cursor: pointer; transition: color .25s; }
+.pick button:hover { color: var(--text); }
+.pick button[aria-selected="true"] { color: var(--on-accent); }
+.pick-thumb { position: absolute; left: 0; top: 4px; bottom: 4px; width: 100px; border-radius: 999px; background: var(--accent); transform-origin: 0 50%; transition: transform .42s cubic-bezier(.3, 1.3, .5, 1); pointer-events: none; }
+.pick:not(.ready) .pick-thumb { transition: none; }
+/* without the script the picked one still shows */
+html:not(.js) .pick button[aria-selected="true"] { background: var(--accent); }
+:is(.pick, .th-look, .wc-tone) button:focus-visible, .wc-get:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.th { display: flex; flex-direction: column; align-items: center; }
+.th-screen { position: relative; margin: 0; width: 100%; max-width: 1040px; aspect-ratio: 16 / 9; border: 10px solid #20282a; border-radius: 18px; overflow: hidden; background: #20282a; box-shadow: 0 0 0 1px rgb(255 255 255 / .08), var(--shadow); }
+.th-screen img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity .45s ease, transform .9s cubic-bezier(.2, .7, .2, 1); }
+.th-screen img.on { opacity: 1; transform: none; }
+.th-pick { margin-top: 20px; }
+/* the looks, on the screen: a small dark pill at its right edge, that pops in with its theme */
+.th-look { position: absolute; right: 2.2%; top: 50%; z-index: 1; display: flex; flex-direction: column; gap: 4px; padding: 5px; border-radius: 999px; background: rgb(18 24 26 / .74); box-shadow: 0 8px 22px rgb(0 0 0 / .32), inset 0 0 0 1px rgb(255 255 255 / .14); transform: translateY(-50%); animation: th-pop .5s cubic-bezier(.3, 1.4, .5, 1) both; }
+.th-look[hidden] { display: none; }
+@keyframes th-pop { from { opacity: 0; transform: translateY(-50%) scale(.6); } }
+.th-look button, .wc-tone button { display: grid; place-items: center; width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: rgb(255 255 255 / .62); cursor: pointer; transition: background-color .2s, color .2s, transform .2s; }
+.th-look button:hover, .wc-tone button:hover { color: #fff; }
+.th-look button:active, .wc-tone button:active { transform: scale(.88); }
+.th-look button[aria-pressed="true"], .wc-tone button[aria-pressed="true"] { background: rgb(255 255 255 / .94); color: #12221e; }
+:is(.th-look, .wc-tone) svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+:is(.th-look, .wc-tone) svg .fill { fill: currentColor; stroke: none; }
+.th-look .sw i { width: 16px; height: 16px; border-radius: 50%; background: var(--sw); box-shadow: inset 0 0 0 1.5px rgb(255 255 255 / .55); transition: transform .2s; }
+.th-look .sw[aria-pressed="true"] { background: transparent; box-shadow: inset 0 0 0 2px #fff; }
+.th-look .sw[aria-pressed="true"] i { transform: scale(1.15); }
+.th-cap { text-align: center; color: var(--muted); margin: 14px 0 0; max-width: 34em; min-height: 3em; animation: th-fade .45s ease both; }
+.th-cap[hidden] { display: none; }
+@keyframes th-fade { from { opacity: 0; transform: translateY(6px); } }
+/* once: the screen comes up as it scrolls into view */
+html.js .th-screen.away { opacity: 0; transform: translateY(40px) scale(.97); }
+html.js .th-screen { transition: opacity .8s ease, transform 1s cubic-bezier(.2, .7, .2, 1); }
+
+/* the wallpapers: a gallery the same picker filters; a light/dark pair is one card with the sun and the moon on it */
+.wall-pick { margin-bottom: 24px; }
+.wgrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 18px; }
+.wc { margin: 0; min-width: 0; }
+.wc[hidden] { display: none; }
+.wc.wc-in { animation: wc-rise .55s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--i, 0) * 45ms); }
+@keyframes wc-rise { from { opacity: 0; transform: translateY(18px) scale(.97); } }
+.wc-pic { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 16px; background: var(--bg2); box-shadow: 0 0 0 1px var(--line); }
+.wc-pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s ease, transform .7s cubic-bezier(.2, .7, .2, 1); }
+.wc-pic img.on { opacity: 1; }
+.wc:hover .wc-pic img { transform: scale(1.045); }
+.wc-tone { position: absolute; right: 8px; top: 8px; z-index: 1; display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: rgb(18 24 26 / .7); box-shadow: inset 0 0 0 1px rgb(255 255 255 / .14); }
+.wc-tone button { width: 28px; height: 28px; }
+.wc-tone svg { width: 15px; height: 15px; }
+.wc figcaption { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; }
+.wc figcaption b { color: var(--text); font-size: 16px; }
+.wc-get { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%; color: var(--text); background: var(--card); box-shadow: inset 0 0 0 1px var(--line); transition: background-color .2s, color .2s, transform .2s; }
+.wc-get:hover { background: var(--accent); color: var(--on-accent); }
+.wc-get:active { transform: scale(.9); }
+.wc-get svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.wcredit { margin: 20px 0 0; text-align: center; color: var(--muted); font-size: 13px; }
+
+@media (max-width: 860px) { .wgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .th-screen { border-width: 5px; border-radius: 10px; }
+  .th-look { right: 3%; gap: 2px; padding: 3px; }
+  .th-look button { width: 26px; height: 26px; }
+  .th-look svg { width: 14px; height: 14px; }
+  .th-look .sw i { width: 12px; height: 12px; }
+  .pick { padding: 3px; }
+  .pick-thumb { top: 3px; bottom: 3px; }
+  .pick button { padding: 7px 8px; font-size: 12.5px; }
+  .th-pick { margin-top: 14px; }
+  .wgrid { gap: 16px 12px; }
+  .wc figcaption b { font-size: 14px; }
+  .wc-get { width: 32px; height: 32px; }
+}
+.pick.t1 button { padding-left: 6px; padding-right: 6px; }
+.pick.t2 button { font-size: 11.5px; padding-left: 5px; padding-right: 5px; }
+@media (prefers-reduced-motion: reduce) {
+  .th-screen img, .wc-pic img, .pick-thumb, html.js .th-screen { transition: none; }
+  .th-look, .th-cap, .wc.wc-in { animation: none; }
+  html.js .th-screen.away { opacity: 1; transform: none; }
+}
