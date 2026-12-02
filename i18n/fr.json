@@ -942,5 +942,20 @@
  "fixes.v194_3": "Les réglages ouverts d’un widget passent au widget sur lequel vous cliquez.",
  "fixes.v194_4": "La forme « Carré doux » ne transforme plus un widget allongé en ovale, et « Cercle » ne coupe plus le texte.",
  "fixes.v194_5": "Corrigé : un clic droit sur l’icône Bitrix24 de la zone de notification n’ouvrait pas sa fenêtre, et les icônes de certaines apps disparaissaient après un redémarrage de PoDee.",
- "mods.alt": "Un bureau avec PoDee : l’île, la barre des tâches et des widgets"
+ "mods.alt": "Un bureau avec PoDee : l’île, la barre des tâches et des widgets",
+ "fixes.v1110_1": "Nouveau thème ClassicOS : boutons gris en relief, menu Démarrer et titres de fenêtre bleu marine, comme les bureaux de la fin des années 90. Clair et sombre.",
+ "fixes.v1110_2": "Quatre autres thèmes : Dessiné, Terminal, Gel et Abricot, chacun avec son fond d’écran et son écran d’arrêt.",
+ "fixes.v1110_3": "Une galerie de thèmes et de fonds sur toute la fenêtre des réglages : un clic les applique, et on voit quel fond est en place.",
+ "fixes.v1110_4": "Barre des tâches bord à bord : collée au bord de l’écran sans espace, comme celle de Windows. Encoche et Vague aussi en pleine largeur.",
+ "fixes.v1110_5": "L’icône sous le pointeur : Loupe, Saut ou Surbrillance, comme dans Windows. Icônes au centre ou près de Démarrer.",
+ "fixes.v1110_6": "Coins de l’île : arrondis ou carrés, dans n’importe quel thème.",
+ "fixes.v1110_7": "La fenêtre des widgets, leurs réglages et les menus suivent le thème choisi ; les nouveaux widgets l’adoptent d’emblée.",
+ "fixes.v1110_8": "Nouvelle page Extras : volume par appli, coins actifs, téléchargements dans la barre, toutes les applis sur un écran, aperçu d’un fichier avec Espace. Tout est désactivé tant que vous ne l’activez pas.",
+ "fixes.v1110_9": "Petites choses : le bouclier VPN s’affiche tout de suite, le cadre d’un aperçu ne reste plus à l’écran, le menu du clic droit se ferme au moindre clic, et un glissement sur le pavé ne tire plus les fenêtres.",
+ "n1110.classic": "Le thème ClassicOS",
+ "n1110.classic_text": "Boutons gris en relief, menu Démarrer et titres bleu marine, comme à la fin des années 90. Clair et sombre.",
+ "n1110.themes": "Quatre nouveaux thèmes et une galerie",
+ "n1110.themes_text": "Dessiné, Terminal, Gel et Abricot. Une galerie sur toute la fenêtre : un clic, et le thème est appliqué.",
+ "n1110.more": "Extras",
+ "n1110.more_text": "Volume par appli, coins actifs, téléchargements dans la barre et aperçu avec Espace. Tout est éteint jusqu’à ce que vous l’activiez."
 }

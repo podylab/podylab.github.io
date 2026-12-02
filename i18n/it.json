@@ -942,5 +942,20 @@
  "fixes.v194_3": "Le impostazioni aperte di un widget passano al widget su cui fai clic.",
  "fixes.v194_4": "La forma «Quadrato morbido» non trasforma più un widget lungo in un ovale, e «Cerchio» non taglia più il testo.",
  "fixes.v194_5": "Corretto: un clic destro sull’icona di Bitrix24 nell’area di notifica non apriva la sua finestra, e le icone di alcune app sparivano dopo il riavvio di PoDee.",
- "mods.alt": "Un desktop con PoDee: isola, barra delle applicazioni e widget"
+ "mods.alt": "Un desktop con PoDee: isola, barra delle applicazioni e widget",
+ "fixes.v1110_1": "Nuovo tema ClassicOS: pulsanti grigi in rilievo, menu Start e titoli delle finestre blu scuro, come i desktop di fine anni '90. Chiaro e scuro.",
+ "fixes.v1110_2": "Altri quattro temi: Disegnato, Terminale, Gel e Albicocca, ognuno con il suo sfondo e la sua schermata di spegnimento.",
+ "fixes.v1110_3": "Una galleria di temi e sfondi su tutta la finestra delle impostazioni: un clic li applica e si vede quale sfondo è attivo.",
+ "fixes.v1110_4": "Barra da bordo a bordo: aderente al bordo dello schermo senza spazi, come quella di Windows. Notch e Onda ora anche a tutta larghezza.",
+ "fixes.v1110_5": "L’icona sotto il puntatore: Lente, Salto o Evidenzia, come in Windows. Icone al centro o accanto a Start.",
+ "fixes.v1110_6": "Angoli dell’isola: arrotondati o squadrati, in qualsiasi tema.",
+ "fixes.v1110_7": "La finestra dei widget, le loro impostazioni e i menu seguono il tema scelto; i nuovi widget lo adottano subito.",
+ "fixes.v1110_8": "Nuova pagina Extra: volume per app, angoli attivi, download sulla barra, tutte le app in una schermata e anteprima con la barra spaziatrice. Tutto spento finché non lo attivi.",
+ "fixes.v1110_9": "Piccolezze: lo scudo VPN compare subito, la cornice dell’anteprima non resta più sullo schermo, il menu del tasto destro si chiude a ogni clic e lo scorrimento sul touchpad non trascina più le finestre.",
+ "n1110.classic": "Il tema ClassicOS",
+ "n1110.classic_text": "Pulsanti grigi in rilievo, menu Start e titoli blu scuro, come a fine anni '90. Chiaro e scuro.",
+ "n1110.themes": "Quattro nuovi temi e una galleria",
+ "n1110.themes_text": "Disegnato, Terminale, Gel e Albicocca. Una galleria su tutta la finestra: un clic e il tema è applicato.",
+ "n1110.more": "Extra",
+ "n1110.more_text": "Volume per app, angoli attivi, download sulla barra e anteprima con Spazio. Tutto spento finché non lo attivi."
 }

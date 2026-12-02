@@ -942,5 +942,20 @@
  "fixes.v194_3": "Pengaturan widget yang terbuka berpindah ke widget yang Anda klik.",
  "fixes.v194_4": "Bentuk “Persegi lembut” tidak lagi mengubah widget panjang menjadi oval, dan “Lingkaran” tidak lagi memotong teks.",
  "fixes.v194_5": "Diperbaiki: klik kanan pada ikon Bitrix24 di baki tidak membuka jendelanya, dan ikon baki beberapa aplikasi hilang setelah PoDee dimulai ulang.",
- "mods.alt": "Desktop dengan PoDee: pulau, taskbar, dan widget"
+ "mods.alt": "Desktop dengan PoDee: pulau, taskbar, dan widget",
+ "fixes.v1110_1": "Tema baru ClassicOS: tombol abu-abu timbul, menu Start, dan judul jendela biru tua seperti desktop akhir 90-an. Terang dan gelap.",
+ "fixes.v1110_2": "Empat tema lagi: Gambar Tangan, Terminal, Gel, dan Aprikot, masing-masing dengan wallpaper dan layar matinya sendiri.",
+ "fixes.v1110_3": "Galeri tema dan wallpaper di seluruh jendela pengaturan: sekali klik langsung terpasang, dan terlihat wallpaper mana yang aktif.",
+ "fixes.v1110_4": "Taskbar tepi ke tepi: menempel di tepi layar tanpa celah, seperti milik Windows. Notch dan Gelombang kini juga selebar layar.",
+ "fixes.v1110_5": "Ikon di bawah kursor: Kaca pembesar, Lompat, atau Sorotan, seperti Windows. Ikon di tengah atau di samping Start.",
+ "fixes.v1110_6": "Sudut pulau: bulat atau persegi, di tema apa pun.",
+ "fixes.v1110_7": "Jendela widget, pengaturannya, dan menu mengikuti tema pilihan; widget baru langsung mengikutinya.",
+ "fixes.v1110_8": "Halaman Ekstra baru: volume per aplikasi, sudut aktif, unduhan di taskbar, semua aplikasi di satu layar, dan pratinjau file dengan Spasi. Semuanya mati sampai Anda menyalakannya.",
+ "fixes.v1110_9": "Perbaikan kecil: perisai VPN langsung muncul, bingkai pratinjau jendela tak lagi tertinggal, menu klik kanan tertutup dengan klik apa pun, dan usapan touchpad tak lagi menyeret jendela.",
+ "n1110.classic": "Tema ClassicOS",
+ "n1110.classic_text": "Tombol abu-abu timbul, menu Start, dan judul biru tua seperti akhir 90-an. Terang dan gelap.",
+ "n1110.themes": "Empat tema baru dan galeri",
+ "n1110.themes_text": "Gambar Tangan, Terminal, Gel, dan Aprikot. Galeri selebar jendela: klik, tema langsung terpasang.",
+ "n1110.more": "Ekstra",
+ "n1110.more_text": "Volume per aplikasi, sudut aktif, unduhan di taskbar, dan pratinjau dengan Spasi. Semua mati sampai Anda nyalakan."
 }

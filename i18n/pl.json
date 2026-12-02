@@ -942,5 +942,20 @@
  "fixes.v194_3": "Otwarte ustawienia widżetu przełączają się na widżet, który klikniesz.",
  "fixes.v194_4": "Kształt „Miękki kwadrat” nie zmienia już długiego widżetu w owal, a „Koło” nie ucina tekstu.",
  "fixes.v194_5": "Naprawiono: prawy klik na ikonie Bitrix24 w zasobniku nie otwierał jego okna, a ikony niektórych aplikacji w zasobniku znikały po restarcie PoDee.",
- "mods.alt": "Pulpit z PoDee: wyspa, pasek zadań i widżety"
+ "mods.alt": "Pulpit z PoDee: wyspa, pasek zadań i widżety",
+ "fixes.v1110_1": "Nowy motyw ClassicOS: szare wypukłe przyciski, menu Start i granatowe paski tytułu, jak na pulpitach z końca lat 90. Jasny i ciemny.",
+ "fixes.v1110_2": "Cztery kolejne motywy: Rysowany, Terminal, Żel i Morela, każdy z własną tapetą i ekranem wyłączania.",
+ "fixes.v1110_3": "Galeria motywów i tapet na całe okno ustawień: jedno kliknięcie je ustawia i widać, która tapeta jest na pulpicie.",
+ "fixes.v1110_4": "Pasek zadań od krawędzi do krawędzi: przylega do brzegu ekranu bez przerw, jak ten z Windows. Wcięcie i Fala teraz też na całą szerokość.",
+ "fixes.v1110_5": "Ikona pod kursorem: Lupa, Podskok lub Podświetlenie, jak w Windows. Ikony na środku albo przy Start.",
+ "fixes.v1110_6": "Narożniki wyspy: okrągłe lub kwadratowe, w każdym motywie.",
+ "fixes.v1110_7": "Okno widżetów, ich ustawienia i menu w stylu wybranego motywu; nowe widżety od razu do niego pasują.",
+ "fixes.v1110_8": "Nowa strona Dodatki: głośność każdej aplikacji, aktywne narożniki, pobrane pliki na pasku, wszystkie aplikacje na jednym ekranie, podgląd pliku spacją. Wszystko wyłączone, dopóki nie włączysz.",
+ "fixes.v1110_9": "Drobiazgi: tarcza VPN pojawia się od razu, ramka podglądu okna nie zostaje na ekranie, menu prawego przycisku zamyka się po każdym kliknięciu, a przesunięcie na touchpadzie nie ciągnie okien.",
+ "n1110.classic": "Motyw ClassicOS",
+ "n1110.classic_text": "Szare wypukłe przyciski, menu Start i granatowe tytuły okien, jak pod koniec lat 90. Jasny i ciemny.",
+ "n1110.themes": "Cztery nowe motywy i galeria",
+ "n1110.themes_text": "Rysowany, Terminal, Żel i Morela. Galeria na całe okno: jedno kliknięcie i motyw gotowy.",
+ "n1110.more": "Dodatki",
+ "n1110.more_text": "Głośność każdej aplikacji, aktywne narożniki, pobrane pliki na pasku i podgląd spacją. Wszystko wyłączone, dopóki nie włączysz."
 }

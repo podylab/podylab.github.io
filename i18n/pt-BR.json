@@ -942,5 +942,20 @@
  "fixes.v194_3": "As configurações de widget abertas passam para o widget em que você clica.",
  "fixes.v194_4": "A forma “Quadrado suave” não transforma mais um widget comprido num oval, e “Círculo” não corta mais o texto.",
  "fixes.v194_5": "Corrigido: o clique direito no ícone do Bitrix24 na bandeja não abria a janela dele, e os ícones de bandeja de alguns apps sumiam depois de reiniciar o PoDee.",
- "mods.alt": "Uma área de trabalho com o PoDee: a ilha, a barra de tarefas e widgets"
+ "mods.alt": "Uma área de trabalho com o PoDee: a ilha, a barra de tarefas e widgets",
+ "fixes.v1110_1": "Novo tema ClassicOS: botões cinza em relevo, menu Iniciar e títulos de janela azul-marinho, como os desktops do fim dos anos 90. Claro e escuro.",
+ "fixes.v1110_2": "Mais quatro temas: Desenhado, Terminal, Gel e Damasco, cada um com seu papel de parede e sua tela de desligar.",
+ "fixes.v1110_3": "Uma galeria de temas e papéis de parede na janela inteira de configurações: um clique aplica, e dá para ver qual está no desktop.",
+ "fixes.v1110_4": "Barra de tarefas de ponta a ponta: colada na borda da tela sem espaços, como a do Windows. Entalhe e Onda agora também em largura total.",
+ "fixes.v1110_5": "O ícone sob o cursor: Lupa, Salto ou Destaque, como no Windows. Ícones no centro ou junto ao Iniciar.",
+ "fixes.v1110_6": "Cantos da ilha: redondos ou quadrados, em qualquer tema.",
+ "fixes.v1110_7": "A janela de widgets, as configurações e os menus seguem o tema escolhido; widgets novos já chegam nele.",
+ "fixes.v1110_8": "Nova página Extras: volume por app, cantos ativos, downloads na barra, todos os apps numa tela e prévia de arquivo com Espaço. Tudo desligado até você ligar.",
+ "fixes.v1110_9": "Detalhes: o escudo de VPN aparece na hora, a moldura da prévia não fica mais na tela, o menu do botão direito fecha com qualquer clique e o gesto no touchpad não arrasta mais as janelas.",
+ "n1110.classic": "O tema ClassicOS",
+ "n1110.classic_text": "Botões cinza em relevo, menu Iniciar e títulos azul-marinho, como no fim dos anos 90. Claro e escuro.",
+ "n1110.themes": "Quatro temas novos e uma galeria",
+ "n1110.themes_text": "Desenhado, Terminal, Gel e Damasco. Uma galeria na janela inteira: um clique e o tema está aplicado.",
+ "n1110.more": "Extras",
+ "n1110.more_text": "Volume por app, cantos ativos, downloads na barra e prévia com Espaço. Tudo desligado até você ligar."
 }

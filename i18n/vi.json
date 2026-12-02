@@ -942,5 +942,20 @@
  "fixes.v194_3": "Cài đặt widget đang mở chuyển sang widget bạn nhấp vào.",
  "fixes.v194_4": "Hình dạng “Vuông mềm” không còn biến widget dài thành hình bầu dục, và “Tròn” không còn cắt chữ.",
  "fixes.v194_5": "Đã sửa: nhấp chuột phải vào biểu tượng Bitrix24 ở khay không mở cửa sổ của nó, và biểu tượng khay của một số ứng dụng biến mất sau khi PoDee khởi động lại.",
- "mods.alt": "Màn hình có PoDee: đảo, thanh tác vụ và widget"
+ "mods.alt": "Màn hình có PoDee: đảo, thanh tác vụ và widget",
+ "fixes.v1110_1": "Chủ đề mới ClassicOS: nút xám nổi, menu Start và thanh tiêu đề xanh đậm như màn hình cuối thập niên 90. Sáng và tối.",
+ "fixes.v1110_2": "Thêm bốn chủ đề: Vẽ tay, Terminal, Gel và Mơ, mỗi chủ đề có hình nền và màn hình tắt máy riêng.",
+ "fixes.v1110_3": "Thư viện chủ đề và hình nền trên toàn cửa sổ cài đặt: một lần nhấp là áp dụng, và thấy được hình nền nào đang dùng.",
+ "fixes.v1110_4": "Thanh tác vụ sát mép: dính sát cạnh màn hình không khe hở, như của Windows. Tai thỏ và Sóng giờ cũng dùng được toàn chiều rộng.",
+ "fixes.v1110_5": "Biểu tượng dưới con trỏ: Phóng to, Nhảy hoặc Tô sáng, như Windows. Biểu tượng ở giữa hoặc cạnh Start.",
+ "fixes.v1110_6": "Góc của đảo: tròn hoặc vuông, ở mọi chủ đề.",
+ "fixes.v1110_7": "Cửa sổ tiện ích, cài đặt tiện ích và menu theo chủ đề đã chọn; tiện ích mới cũng theo luôn.",
+ "fixes.v1110_8": "Trang Tính năng thêm mới: âm lượng từng ứng dụng, góc nóng, tải xuống trên thanh tác vụ, mọi ứng dụng trên một màn hình, xem trước tệp bằng phím Cách. Tất cả đều tắt cho đến khi bạn bật.",
+ "fixes.v1110_9": "Sửa nhỏ: khiên VPN hiện ngay, khung xem trước cửa sổ không còn đọng lại, menu chuột phải đóng khi nhấp bất cứ đâu, và vuốt trên touchpad không kéo cửa sổ nữa.",
+ "n1110.classic": "Chủ đề ClassicOS",
+ "n1110.classic_text": "Nút xám nổi, menu Start và tiêu đề xanh đậm như cuối thập niên 90. Sáng và tối.",
+ "n1110.themes": "Bốn chủ đề mới và thư viện",
+ "n1110.themes_text": "Vẽ tay, Terminal, Gel và Mơ. Thư viện trên toàn cửa sổ: nhấp một cái là xong.",
+ "n1110.more": "Tính năng thêm",
+ "n1110.more_text": "Âm lượng từng ứng dụng, góc nóng, tải xuống trên thanh tác vụ và xem trước bằng phím Cách. Tất cả tắt cho đến khi bạn bật."
 }

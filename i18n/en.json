@@ -942,5 +942,20 @@
  "wpn.lighthouse": "Lighthouse",
  "wpf.all": "All",
  "wp.credit": "Clouds photo: Lance Vanlewen, CC BY-SA 4.0",
- "mods.alt": "A desktop with PoDee: the island, the taskbar and widgets"
+ "mods.alt": "A desktop with PoDee: the island, the taskbar and widgets",
+ "fixes.v1110_1": "New ClassicOS theme: grey raised buttons, a Start menu and navy window titles, like late-90s desktops. Light and dark.",
+ "fixes.v1110_2": "Four more themes: Hand-drawn, Terminal, Gel and Apricot, each with its own wallpaper and shutdown screen.",
+ "fixes.v1110_3": "A theme and wallpaper gallery across the whole settings window: one click puts a theme or wallpaper on, and you can see which wallpaper is set.",
+ "fixes.v1110_4": "An edge-to-edge taskbar: flush against the screen's edge with no gaps, like Windows' own. Notch and Flare now work at full width too.",
+ "fixes.v1110_5": "The icon under the pointer: Magnify, Hop or Highlight, like Windows. Icons centred or next to Start.",
+ "fixes.v1110_6": "Island corners: round or square, in any theme.",
+ "fixes.v1110_7": "The Widgets window, widget settings and menus follow the chosen theme; new widgets come dressed in it.",
+ "fixes.v1110_8": "A new Extras page: per-app volume, hot corners, downloads on the taskbar, all apps on one screen, and Space to preview a file. Everything is off until you turn it on.",
+ "fixes.v1110_9": "Small fixes: the VPN shield shows at once, a window preview's frame no longer stays on screen, the right-click menu closes at any click, and a touchpad swipe no longer drags windows sideways.",
+ "n1110.classic": "ClassicOS theme",
+ "n1110.classic_text": "Grey raised buttons, a Start menu and navy window titles, as in the late 90s. Light and dark.",
+ "n1110.themes": "Four new themes and a gallery",
+ "n1110.themes_text": "Hand-drawn, Terminal, Gel and Apricot. A gallery across the whole window: click, and the theme is on.",
+ "n1110.more": "Extras",
+ "n1110.more_text": "Per-app volume, hot corners, downloads on the taskbar and Space to preview. All off until you turn it on."
 }

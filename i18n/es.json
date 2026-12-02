@@ -942,5 +942,20 @@
  "fixes.v194_3": "Los ajustes de widget abiertos pasan al widget que pulsas.",
  "fixes.v194_4": "La forma «Cuadrado suave» ya no convierte un widget alargado en un óvalo, y «Círculo» ya no corta el texto.",
  "fixes.v194_5": "Corregido: el clic derecho en el icono de Bitrix24 en la bandeja no abría su ventana, y los iconos de bandeja de algunas apps desaparecían tras reiniciar PoDee.",
- "mods.alt": "Un escritorio con PoDee: la isla, la barra de tareas y widgets"
+ "mods.alt": "Un escritorio con PoDee: la isla, la barra de tareas y widgets",
+ "fixes.v1110_1": "Nuevo tema ClassicOS: botones grises en relieve, menú Inicio y títulos de ventana azul marino, como los escritorios de finales de los 90. Claro y oscuro.",
+ "fixes.v1110_2": "Cuatro temas más: Dibujado, Terminal, Gel y Albaricoque, cada uno con su fondo y su pantalla de apagado.",
+ "fixes.v1110_3": "Una galería de temas y fondos en toda la ventana de ajustes: un clic los aplica y se ve qué fondo está puesto.",
+ "fixes.v1110_4": "Barra de tareas de borde a borde: pegada al borde de la pantalla sin huecos, como la de Windows. Muesca y Ola ahora también a todo el ancho.",
+ "fixes.v1110_5": "El icono bajo el cursor: Lupa, Salto o Resaltado, como en Windows. Iconos al centro o junto a Inicio.",
+ "fixes.v1110_6": "Esquinas de la isla: redondas o cuadradas, en cualquier tema.",
+ "fixes.v1110_7": "La ventana de widgets, sus ajustes y los menús siguen el tema elegido; los widgets nuevos ya llegan con él.",
+ "fixes.v1110_8": "Nueva página Extras: volumen por aplicación, esquinas activas, descargas en la barra, todas las apps en una pantalla y vista previa con la barra espaciadora. Todo apagado hasta que lo actives.",
+ "fixes.v1110_9": "Detalles: el escudo VPN aparece al instante, el marco de la vista previa ya no se queda en pantalla, el menú del clic derecho se cierra con cualquier clic y deslizar en el touchpad ya no arrastra las ventanas.",
+ "n1110.classic": "El tema ClassicOS",
+ "n1110.classic_text": "Botones grises en relieve, menú Inicio y títulos azul marino, como a finales de los 90. Claro y oscuro.",
+ "n1110.themes": "Cuatro temas nuevos y una galería",
+ "n1110.themes_text": "Dibujado, Terminal, Gel y Albaricoque. Una galería en toda la ventana: un clic y el tema está puesto.",
+ "n1110.more": "Extras",
+ "n1110.more_text": "Volumen por app, esquinas activas, descargas en la barra y vista previa con Espacio. Todo apagado hasta que lo actives."
 }

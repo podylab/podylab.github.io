@@ -942,5 +942,20 @@
  "fixes.v194_3": "Açık widget ayarları tıkladığınız widget’a geçer.",
  "fixes.v194_4": "“Yumuşak kare” şekli artık uzun bir widget’ı ovale çevirmiyor, “Daire” de yazıyı kesmiyor.",
  "fixes.v194_5": "Düzeltildi: tepsideki Bitrix24 simgesine sağ tıklamak penceresini açmıyordu, bazı uygulamaların tepsi simgeleri de PoDee yeniden başladıktan sonra kayboluyordu.",
- "mods.alt": "PoDee’li bir masaüstü: ada, görev çubuğu ve widget’lar"
+ "mods.alt": "PoDee’li bir masaüstü: ada, görev çubuğu ve widget’lar",
+ "fixes.v1110_1": "Yeni ClassicOS teması: gri kabarık düğmeler, menülü Başlat ve lacivert pencere başlıkları, 90'ların sonundaki masaüstleri gibi. Açık ve koyu.",
+ "fixes.v1110_2": "Dört tema daha: Çizim, Terminal, Jel ve Kayısı; her birinin kendi duvar kâğıdı ve kapatma ekranı var.",
+ "fixes.v1110_3": "Tüm ayarlar penceresinde tema ve duvar kâğıdı galerisi: tek tık uygular, hangi duvar kâğıdının kurulu olduğu görünür.",
+ "fixes.v1110_4": "Kenardan kenara görev çubuğu: Windows'unki gibi ekran kenarına boşluksuz yaslanır. Çentik ve Dalga artık tam genişlikte de var.",
+ "fixes.v1110_5": "İmlecin altındaki simge: Büyüteç, Zıplama ya da Vurgu, Windows'taki gibi. Simgeler ortada ya da Başlat'ın yanında.",
+ "fixes.v1110_6": "Ada köşeleri: yuvarlak ya da köşeli, her temada.",
+ "fixes.v1110_7": "Pencere öğeleri penceresi, ayarları ve menüler seçili temaya uyar; yeni öğeler hemen temaya bürünür.",
+ "fixes.v1110_8": "Yeni Ekstralar sayfası: uygulama başına ses, etkin köşeler, görev çubuğunda indirmeler, tüm uygulamalar tek ekranda, Boşluk ile dosya önizleme. Siz açana kadar hepsi kapalı.",
+ "fixes.v1110_9": "Küçük düzeltmeler: VPN kalkanı hemen görünür, pencere önizlemesinin çerçevesi ekranda kalmaz, sağ tık menüsü her tıklamada kapanır, dokunmatik yüzeyde kaydırma pencereleri sürüklemez.",
+ "n1110.classic": "ClassicOS teması",
+ "n1110.classic_text": "Gri kabarık düğmeler, menülü Başlat ve lacivert başlıklar, 90'ların sonu gibi. Açık ve koyu.",
+ "n1110.themes": "Dört yeni tema ve bir galeri",
+ "n1110.themes_text": "Çizim, Terminal, Jel ve Kayısı. Tüm pencerede bir galeri: tıklayın, tema hazır.",
+ "n1110.more": "Ekstralar",
+ "n1110.more_text": "Uygulama başına ses, etkin köşeler, çubukta indirmeler ve Boşluk ile önizleme. Siz açana kadar hepsi kapalı."
 }

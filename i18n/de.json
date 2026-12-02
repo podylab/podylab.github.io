@@ -942,5 +942,20 @@
  "fixes.v194_3": "Offene Widget-Einstellungen wechseln zum Widget, das du anklickst.",
  "fixes.v194_4": "Die Form „Weiches Quadrat“ macht ein langes Widget nicht mehr oval, und „Kreis“ schneidet keinen Text mehr ab.",
  "fixes.v194_5": "Behoben: ein Rechtsklick auf das Bitrix24-Symbol im Infobereich öffnete sein Fenster nicht, und Infobereich-Symbole mancher Apps verschwanden nach einem Neustart von PoDee.",
- "mods.alt": "Ein Desktop mit PoDee: Insel, Taskleiste und Widgets"
+ "mods.alt": "Ein Desktop mit PoDee: Insel, Taskleiste und Widgets",
+ "fixes.v1110_1": "Neues Theme ClassicOS: graue erhabene Tasten, ein Startmenü und dunkelblaue Fenstertitel wie auf Desktops der späten 90er. Hell und dunkel.",
+ "fixes.v1110_2": "Vier weitere Themes: Handgezeichnet, Terminal, Gel und Aprikose, jedes mit eigenem Hintergrund und Ausschaltbildschirm.",
+ "fixes.v1110_3": "Eine Galerie für Themes und Hintergründe im ganzen Einstellungsfenster: Ein Klick setzt sie, und man sieht, welcher Hintergrund aktiv ist.",
+ "fixes.v1110_4": "Randlose Taskleiste: bündig am Bildschirmrand ohne Lücken, wie die von Windows. Notch und Welle jetzt auch in voller Breite.",
+ "fixes.v1110_5": "Symbol unter dem Zeiger: Lupe, Hüpfen oder Hervorheben wie in Windows. Symbole mittig oder neben Start.",
+ "fixes.v1110_6": "Ecken der Insel: rund oder eckig, in jedem Theme.",
+ "fixes.v1110_7": "Das Widget-Fenster, die Widget-Einstellungen und Menüs folgen dem gewählten Theme; neue Widgets passen sofort dazu.",
+ "fixes.v1110_8": "Neue Seite Extras: Lautstärke pro App, heiße Ecken, Downloads in der Taskleiste, alle Apps auf einem Bildschirm, Dateivorschau mit Leertaste. Alles ist aus, bis du es einschaltest.",
+ "fixes.v1110_9": "Kleinigkeiten: Der VPN-Schild erscheint sofort, der Rahmen einer Fenstervorschau bleibt nicht mehr stehen, das Kontextmenü schließt bei jedem Klick, und Wischen auf dem Touchpad zieht keine Fenster mehr zur Seite.",
+ "n1110.classic": "Das Theme ClassicOS",
+ "n1110.classic_text": "Graue erhabene Tasten, ein Startmenü und dunkelblaue Fenstertitel wie Ende der 90er. Hell und dunkel.",
+ "n1110.themes": "Vier neue Themes und eine Galerie",
+ "n1110.themes_text": "Handgezeichnet, Terminal, Gel und Aprikose. Eine Galerie im ganzen Fenster: ein Klick, und das Theme ist da.",
+ "n1110.more": "Extras",
+ "n1110.more_text": "Lautstärke pro App, heiße Ecken, Downloads in der Taskleiste und Vorschau per Leertaste. Alles aus, bis du es einschaltest."
 }
