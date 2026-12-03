@@ -957,5 +957,10 @@
  "n1110.themes": "Bốn chủ đề mới và thư viện",
  "n1110.themes_text": "Vẽ tay, Terminal, Gel và Mơ. Thư viện trên toàn cửa sổ: nhấp một cái là xong.",
  "n1110.more": "Tính năng thêm",
- "n1110.more_text": "Âm lượng từng ứng dụng, góc nóng, tải xuống trên thanh tác vụ và xem trước bằng phím Cách. Tất cả tắt cho đến khi bạn bật."
+ "n1110.more_text": "Âm lượng từng ứng dụng, góc nóng, tải xuống trên thanh tác vụ và xem trước bằng phím Cách. Tất cả tắt cho đến khi bạn bật.",
+ "fixes.v1111_1": "PoDee nhẹ hơn: khi rảnh dùng khoảng 600 MB bộ nhớ thay vì 800 và một nửa CPU. Mọi cửa sổ dùng chung một tiến trình, và cửa sổ của đảo đang đóng thu nhỏ bằng viên thuốc khi không có gì xảy ra.",
+ "fixes.v1111_2": "Khởi động êm hơn: các cửa sổ mở lần lượt, widget mở sau đảo và thanh tác vụ vài giây.",
+ "fixes.v1111_3": "Các chi tiết sống động (PoDy thở, chấm Quỹ đạo, thú cưng) dừng sau 20 giây yên lặng và thức dậy khi có bất kỳ thao tác nào. PoDee chạy với mức ưu tiên trên bình thường, nên đảo và thanh tác vụ không bị giật khi CPU bận.",
+ "n1111.light": "Nhẹ hơn",
+ "n1111.light_text": "Ít bộ nhớ và CPU hơn khi rảnh, khởi động êm hơn."
 }

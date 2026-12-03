@@ -957,5 +957,10 @@
  "n1110.themes": "Four new themes and a gallery",
  "n1110.themes_text": "Hand-drawn, Terminal, Gel and Apricot. A gallery across the whole window: click, and the theme is on.",
  "n1110.more": "Extras",
- "n1110.more_text": "Per-app volume, hot corners, downloads on the taskbar and Space to preview. All off until you turn it on."
+ "n1110.more_text": "Per-app volume, hot corners, downloads on the taskbar and Space to preview. All off until you turn it on.",
+ "fixes.v1111_1": "PoDee is lighter: about 600 MB of memory instead of 800 when idle, and half the CPU. All windows share one process, and the closed island's window shrinks to the pill while nothing happens.",
+ "fixes.v1111_2": "A calmer start: windows open one after another, widgets a couple of seconds after the island and the taskbar.",
+ "fixes.v1111_3": "Living details (PoDy breathing, the Orbit dot, the pet) pause after 20 quiet seconds and wake at any action. PoDee runs at above-normal priority, so the island and taskbar don't stutter when the CPU is busy.",
+ "n1111.light": "Lighter",
+ "n1111.light_text": "Less memory and CPU when idle, a calmer start."
 }

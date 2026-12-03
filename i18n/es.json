@@ -957,5 +957,10 @@
  "n1110.themes": "Cuatro temas nuevos y una galería",
  "n1110.themes_text": "Dibujado, Terminal, Gel y Albaricoque. Una galería en toda la ventana: un clic y el tema está puesto.",
  "n1110.more": "Extras",
- "n1110.more_text": "Volumen por app, esquinas activas, descargas en la barra y vista previa con Espacio. Todo apagado hasta que lo actives."
+ "n1110.more_text": "Volumen por app, esquinas activas, descargas en la barra y vista previa con Espacio. Todo apagado hasta que lo actives.",
+ "fixes.v1111_1": "PoDee es más ligero: en reposo usa unos 600 MB de memoria en vez de 800 y la mitad de CPU. Todas las ventanas comparten un proceso, y la ventana de la isla cerrada se reduce a la píldora mientras no pasa nada.",
+ "fixes.v1111_2": "Un arranque más tranquilo: las ventanas se abren una tras otra, los widgets un par de segundos después de la isla y la barra de tareas.",
+ "fixes.v1111_3": "Los detalles vivos (la respiración de PoDy, el punto de Órbita, la mascota) se detienen tras 20 segundos de calma y despiertan con cualquier acción. PoDee corre con prioridad superior a la normal: la isla y la barra no se traban con la CPU ocupada.",
+ "n1111.light": "Más ligero",
+ "n1111.light_text": "Menos memoria y CPU en reposo, un arranque más tranquilo."
 }

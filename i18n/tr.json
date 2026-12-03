@@ -957,5 +957,10 @@
  "n1110.themes": "Dört yeni tema ve bir galeri",
  "n1110.themes_text": "Çizim, Terminal, Jel ve Kayısı. Tüm pencerede bir galeri: tıklayın, tema hazır.",
  "n1110.more": "Ekstralar",
- "n1110.more_text": "Uygulama başına ses, etkin köşeler, çubukta indirmeler ve Boşluk ile önizleme. Siz açana kadar hepsi kapalı."
+ "n1110.more_text": "Uygulama başına ses, etkin köşeler, çubukta indirmeler ve Boşluk ile önizleme. Siz açana kadar hepsi kapalı.",
+ "fixes.v1111_1": "PoDee daha hafif: boştayken 800 yerine yaklaşık 600 MB bellek ve yarı yarıya CPU. Tüm pencereler tek bir süreci paylaşıyor, kapalı adanın penceresi bir şey olmadığında hap boyutuna küçülüyor.",
+ "fixes.v1111_2": "Daha sakin açılış: pencereler sırayla açılıyor, widget'lar adadan ve görev çubuğundan birkaç saniye sonra.",
+ "fixes.v1111_3": "Canlı ayrıntılar (PoDy'nin nefesi, Yörünge noktası, evcil hayvan) 20 saniye sessizlikten sonra durur, herhangi bir işlemde uyanır. PoDee normalin üstünde öncelikle çalışır: CPU meşgulken ada ve görev çubuğu takılmaz.",
+ "n1111.light": "Daha hafif",
+ "n1111.light_text": "Boştayken daha az bellek ve CPU, daha sakin açılış."
 }

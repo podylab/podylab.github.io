@@ -957,5 +957,10 @@
  "n1110.themes": "Cztery nowe motywy i galeria",
  "n1110.themes_text": "Rysowany, Terminal, Żel i Morela. Galeria na całe okno: jedno kliknięcie i motyw gotowy.",
  "n1110.more": "Dodatki",
- "n1110.more_text": "Głośność każdej aplikacji, aktywne narożniki, pobrane pliki na pasku i podgląd spacją. Wszystko wyłączone, dopóki nie włączysz."
+ "n1110.more_text": "Głośność każdej aplikacji, aktywne narożniki, pobrane pliki na pasku i podgląd spacją. Wszystko wyłączone, dopóki nie włączysz.",
+ "fixes.v1111_1": "PoDee jest lżejszy: w spoczynku około 600 MB pamięci zamiast 800 i o połowę mniej procesora. Wszystkie okna dzielą jeden proces, a okno zamkniętej wyspy kurczy się do pigułki, gdy nic się nie dzieje.",
+ "fixes.v1111_2": "Spokojniejsze uruchamianie: okna otwierają się po kolei, widżety kilka sekund po wyspie i pasku zadań.",
+ "fixes.v1111_3": "Żywe drobiazgi (oddech PoDy, kropka Orbity, zwierzak) zatrzymują się po 20 sekundach ciszy i budzą się przy każdej akcji. PoDee działa z priorytetem wyższym niż normalny, więc wyspa i pasek nie przycinają się przy zajętym procesorze.",
+ "n1111.light": "Lżej",
+ "n1111.light_text": "Mniej pamięci i procesora w spoczynku, spokojniejsze uruchamianie."
 }

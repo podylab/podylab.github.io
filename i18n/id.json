@@ -957,5 +957,10 @@
  "n1110.themes": "Empat tema baru dan galeri",
  "n1110.themes_text": "Gambar Tangan, Terminal, Gel, dan Aprikot. Galeri selebar jendela: klik, tema langsung terpasang.",
  "n1110.more": "Ekstra",
- "n1110.more_text": "Volume per aplikasi, sudut aktif, unduhan di taskbar, dan pratinjau dengan Spasi. Semua mati sampai Anda nyalakan."
+ "n1110.more_text": "Volume per aplikasi, sudut aktif, unduhan di taskbar, dan pratinjau dengan Spasi. Semua mati sampai Anda nyalakan.",
+ "fixes.v1111_1": "PoDee lebih ringan: saat diam sekitar 600 MB memori, bukan 800, dan separuh CPU. Semua jendela berbagi satu proses, dan jendela pulau yang tertutup mengecil seukuran pil selama tidak ada apa-apa.",
+ "fixes.v1111_2": "Mulai lebih tenang: jendela terbuka satu per satu, widget beberapa detik setelah pulau dan taskbar.",
+ "fixes.v1111_3": "Detail hidup (napas PoDy, titik Orbit, hewan peliharaan) berhenti setelah 20 detik sepi dan bangun pada aksi apa pun. PoDee berjalan dengan prioritas di atas normal, jadi pulau dan taskbar tidak tersendat saat CPU sibuk.",
+ "n1111.light": "Lebih ringan",
+ "n1111.light_text": "Lebih sedikit memori dan CPU saat diam, mulai lebih tenang."
 }

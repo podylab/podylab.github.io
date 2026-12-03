@@ -957,5 +957,10 @@
  "n1110.themes": "Quatro temas novos e uma galeria",
  "n1110.themes_text": "Desenhado, Terminal, Gel e Damasco. Uma galeria na janela inteira: um clique e o tema está aplicado.",
  "n1110.more": "Extras",
- "n1110.more_text": "Volume por app, cantos ativos, downloads na barra e prévia com Espaço. Tudo desligado até você ligar."
+ "n1110.more_text": "Volume por app, cantos ativos, downloads na barra e prévia com Espaço. Tudo desligado até você ligar.",
+ "fixes.v1111_1": "O PoDee ficou mais leve: em repouso, cerca de 600 MB de memória em vez de 800 e metade da CPU. Todas as janelas dividem um processo, e a janela da ilha fechada encolhe até a pílula enquanto nada acontece.",
+ "fixes.v1111_2": "Uma inicialização mais calma: as janelas abrem uma após a outra, os widgets alguns segundos depois da ilha e da barra de tarefas.",
+ "fixes.v1111_3": "Os detalhes vivos (a respiração do PoDy, o ponto da Órbita, o bichinho) param após 20 segundos de calma e acordam com qualquer ação. O PoDee roda com prioridade acima do normal: a ilha e a barra não travam com a CPU ocupada.",
+ "n1111.light": "Mais leve",
+ "n1111.light_text": "Menos memória e CPU em repouso, uma inicialização mais calma."
 }

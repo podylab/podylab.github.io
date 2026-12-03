@@ -957,5 +957,10 @@
  "n1110.themes": "Quatre nouveaux thèmes et une galerie",
  "n1110.themes_text": "Dessiné, Terminal, Gel et Abricot. Une galerie sur toute la fenêtre : un clic, et le thème est appliqué.",
  "n1110.more": "Extras",
- "n1110.more_text": "Volume par appli, coins actifs, téléchargements dans la barre et aperçu avec Espace. Tout est éteint jusqu’à ce que vous l’activiez."
+ "n1110.more_text": "Volume par appli, coins actifs, téléchargements dans la barre et aperçu avec Espace. Tout est éteint jusqu’à ce que vous l’activiez.",
+ "fixes.v1111_1": "PoDee est plus léger : au repos, environ 600 Mo de mémoire au lieu de 800 et deux fois moins de processeur. Toutes les fenêtres partagent un processus, et la fenêtre de l'île fermée se réduit à la pilule tant qu'il ne se passe rien.",
+ "fixes.v1111_2": "Un démarrage plus calme : les fenêtres s'ouvrent l'une après l'autre, les widgets quelques secondes après l'île et la barre des tâches.",
+ "fixes.v1111_3": "Les détails vivants (la respiration de PoDy, le point d'Orbite, l'animal) s'arrêtent après 20 secondes de calme et se réveillent à la moindre action. PoDee tourne en priorité supérieure à la normale : l'île et la barre ne saccadent pas quand le processeur est occupé.",
+ "n1111.light": "Plus léger",
+ "n1111.light_text": "Moins de mémoire et de processeur au repos, un démarrage plus calme."
 }

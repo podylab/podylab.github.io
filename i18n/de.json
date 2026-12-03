@@ -957,5 +957,10 @@
  "n1110.themes": "Vier neue Themes und eine Galerie",
  "n1110.themes_text": "Handgezeichnet, Terminal, Gel und Aprikose. Eine Galerie im ganzen Fenster: ein Klick, und das Theme ist da.",
  "n1110.more": "Extras",
- "n1110.more_text": "Lautstärke pro App, heiße Ecken, Downloads in der Taskleiste und Vorschau per Leertaste. Alles aus, bis du es einschaltest."
+ "n1110.more_text": "Lautstärke pro App, heiße Ecken, Downloads in der Taskleiste und Vorschau per Leertaste. Alles aus, bis du es einschaltest.",
+ "fixes.v1111_1": "PoDee ist leichter: im Leerlauf etwa 600 MB Speicher statt 800 und halb so viel CPU. Alle Fenster teilen sich einen Prozess, und das Fenster der geschlossenen Insel schrumpft auf die Pille, solange nichts passiert.",
+ "fixes.v1111_2": "Ruhigerer Start: Die Fenster öffnen nacheinander, Widgets ein paar Sekunden nach Insel und Taskleiste.",
+ "fixes.v1111_3": "Lebendige Details (PoDys Atmen, der Orbit-Punkt, das Haustier) halten nach 20 ruhigen Sekunden an und erwachen bei jeder Aktion. PoDee läuft mit höherer Priorität, damit Insel und Taskleiste bei voller CPU nicht ruckeln.",
+ "n1111.light": "Leichter",
+ "n1111.light_text": "Weniger Speicher und CPU im Leerlauf, ein ruhigerer Start."
 }
